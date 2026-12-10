@@ -9,19 +9,20 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-page: #F7F8F7;
+      --bg-page: #FCFBF8;
       --bg-surface: #FFFFFF;
-      --bg-tint: #EEF2EF;
-      --forest: #14211D;
-      --forest-mid: #233831;
-      --accent: #B4833E;
-      --accent-soft: #FBF4E8;
-      --text-primary: #18201D;
-      --text-secondary: #58635E;
-      --line: #E1E6E3;
+      --bg-soft-mint: #EFF5F1;
+      --bg-soft-warm: #FDF6EC;
+      --brand-main: #2E6F56;
+      --brand-hover: #245844;
+      --accent: #C58936;
+      --accent-hover: #B0772A;
+      --text-primary: #262D2A;
+      --text-secondary: #5F6B66;
+      --line: #E5E8E4;
       --font-display: 'Cormorant Garamond', 'Noto Sans JP', serif;
       --font-body: 'Noto Sans JP', sans-serif;
-      --radius: 10px;
+      --radius: 12px;
     }
 
     * {
@@ -52,7 +53,7 @@
       position: sticky;
       top: 0;
       z-index: 90;
-      background: rgba(255, 255, 255, 0.94);
+      background: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--line);
     }
@@ -75,11 +76,8 @@
 
     .logo-mark {
       font-family: var(--font-display);
-      font-size: 1.35rem;
+      font-size: 1.38rem;
       font-weight: 700;
-      color: var(--forest);
+      color: var(--brand-main);
       letter-spacing: 0.04em;
     }
-
-    .logo-sub {
-      font-size: 0.75
