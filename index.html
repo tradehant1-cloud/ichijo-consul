@@ -90,8 +90,18 @@
     }
     .hero h1 { font-size: 1.9rem; line-height: 1.36; margin-bottom: 12px; }
     .hero h1 span { color: #2E6F56; background: #DDF0E7; padding: 0 4px; }
-    .hero p { color: #5F6B66; font-size: 0.92rem; margin-bottom: 20px; }
-    .hero-btns { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
+    .hero p { color: #5F6B66; font-size: 0.92rem; margin-bottom: 16px; }
+    .free-banner {
+      background: #FFF9EE;
+      border: 1px solid #E7C488;
+      border-left: 4px solid #C58936;
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin-bottom: 18px;
+      font-size: 0.85rem;
+    }
+    .free-banner strong { color: #9A6722; font-size: 0.92rem; }
+    .hero-btns { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
     .hero-note { font-size: 0.82rem; color: #5F6B66; }
 
     .hero-photo {
@@ -238,7 +248,7 @@
   <header>
     <div class="nav">
       <div class="brand">一条工務店 本音相談室 <small>家を全部見れる・なんでも質問できる</small></div>
-      <button class="btn-green" onclick="openModal('30分オンライン相談', '一律 ¥3,000 / 30分')">今すぐ予約する</button>
+      <button class="btn-green" onclick="openModal('30分オンライン相談', '通常 ¥3,000（紹介制度のご利用で無料）')">今すぐ予約する</button>
     </div>
   </header>
 
@@ -248,11 +258,15 @@
         <div class="tag">営業なし・完全1対1・見たい場所リクエストOK</div>
         <h1><span>一条の家を全部見れる！</span><br>だから、<span>なんでも質問できる。</span></h1>
         <p>営業がいないから遠慮なく聞けます。実際に暮らす一条の家を画面で映しながら、気になる場所も本音も、30分でぜんぶお答えします。</p>
+        <div class="free-banner">
+          <strong>【特典】一条工務店の「紹介制度」を利用させていただける方は無料（0円）！</strong><br>
+          ※まだ展示場へ来場前・担当営業がついていない方が対象です。すでに商談中の方は通常料金（¥3,000 / 30分）でご相談いただけます。
+        </div>
         <div class="hero-btns">
-          <button class="btn-gold" onclick="openModal('30分オンライン相談', '一律 ¥3,000 / 30分')">家を見て・なんでも質問する</button>
+          <button class="btn-gold" onclick="openModal('30分オンライン相談', '通常 ¥3,000（紹介制度のご利用で無料）')">家を見て・なんでも質問する</button>
           <a href="#menu" class="btn-sub">相談テーマを見る</a>
         </div>
-        <div class="hero-note">料金：パパ・ママどちらも ¥3,000 / 30分・営業への報告なし・カメラオフOK</div>
+        <div class="hero-note">料金：¥3,000 / 30分（紹介利用なら無料）・営業への報告なし・カメラオフOK</div>
       </div>
       <div class="hero-photo">
         <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=900&q=80" alt="明るいリビングのイメージ" />
@@ -285,7 +299,7 @@
           <div>
             <h3>パパ担当</h3>
             <div style="font-size:0.78rem; color:#5F6B66;">家づくり主導 / FP資格 / 100坪外構DIY</div>
-            <span class="price papa">¥3,000 / 30分</span>
+            <span class="price papa">¥3,000 / 30分（紹介利用で無料）</span>
           </div>
         </div>
         <ul class="points">
@@ -293,7 +307,7 @@
           <li>100万円超の外構・人工芝DIYの進め方</li>
           <li>打合せ記録の残し方・トラブル回避のコツ</li>
         </ul>
-        <button class="btn-green" style="width:100%; padding:11px;" onclick="openModal('パパ担当 相談（30分）', '¥3,000 / 30分')">パパに質問して家を見る</button>
+        <button class="btn-green" style="width:100%; padding:11px;" onclick="openModal('パパ担当 相談（30分）', '¥3,000 / 30分（紹介利用で無料）')">パパに質問して家を見る</button>
       </div>
 
       <div class="card">
@@ -303,7 +317,7 @@
           <div>
             <h3>ママ担当</h3>
             <div style="font-size:0.78rem; color:#5F6B66;">子育て世帯 / 家事・掃除・住み心地視点</div>
-            <span class="price mama">¥3,000 / 30分</span>
+            <span class="price mama">¥3,000 / 30分（紹介利用で無料）</span>
           </div>
         </div>
         <ul class="points">
@@ -311,53 +325,54 @@
           <li>日々の掃除のしやすさ・汚れの目立ち方</li>
           <li>専門的な仕様などその場で回答できなかった部分は、Zoom後に確認してメールで返信します</li>
         </ul>
-        <button class="btn-gold" style="width:100%; padding:11px;" onclick="openModal('ママ担当 相談（30分）', '¥3,000 / 30分')">ママに質問して家を見る</button>
+        <button class="btn-gold" style="width:100%; padding:11px;" onclick="openModal('ママ担当 相談（30分）', '¥3,000 / 30分（紹介利用で無料）')">ママに質問して家を見る</button>
       </div>
     </div>
   </section>
 
   <section id="menu">
-    <h2>相談メニュー（各30分・一律¥3,000）</h2>
+    <h2>相談メニュー（各30分・¥3,000 / 紹介利用で無料）</h2>
     <p class="lead">家を見ながら、気になるテーマをなんでも聞いてください。</p>
     <div class="grid-3">
       <div class="card menu-card">
         <h3>家づくり本音相談</h3>
         <p>家をまるごと映しながら、良かった点・後悔点・質問に答えます。</p>
-        <div class="menu-foot"><b>¥3,000 / 30分</b><button class="btn-pick" onclick="openModal('家づくり本音相談', '¥3,000 / 30分')">質問する</button></div>
+        <div class="menu-foot"><b>¥3,000（紹介で無料）</b><button class="btn-pick" onclick="openModal('家づくり本音相談', '¥3,000 / 30分（紹介利用で無料）')">質問する</button></div>
       </div>
       <div class="card menu-card">
         <h3>照明・リンクプラス</h3>
         <p>実際の明るさやスイッチ位置、スマホ連携を映しながら解説。</p>
-        <div class="menu-foot"><b>¥3,000 / 30分</b><button class="btn-pick" onclick="openModal('照明・リンクプラス相談', '¥3,000 / 30分')">質問する</button></div>
+        <div class="menu-foot"><b>¥3,000（紹介で無料）</b><button class="btn-pick" onclick="openModal('照明・リンクプラス相談', '¥3,000 / 30分（紹介利用で無料）')">質問する</button></div>
       </div>
       <div class="card menu-card">
         <h3>壁紙・クロス選び</h3>
         <p>広い壁面の見え方や、汚れ・傷のつきやすさを実物で確認。</p>
-        <div class="menu-foot"><b>¥3,000 / 30分</b><button class="btn-pick" onclick="openModal('壁紙・クロス選び相談', '¥3,000 / 30分')">質問する</button></div>
+        <div class="menu-foot"><b>¥3,000（紹介で無料）</b><button class="btn-pick" onclick="openModal('壁紙・クロス選び相談', '¥3,000 / 30分（紹介利用で無料）')">質問する</button></div>
       </div>
       <div class="card menu-card">
         <h3>外構・人工芝DIY</h3>
         <p>100坪の庭や人工芝を映しながら、手順や費用を抑えるコツを共有。</p>
-        <div class="menu-foot"><b>¥3,000 / 30分</b><button class="btn-pick" onclick="openModal('外構・人工芝DIY相談', '¥3,000 / 30分')">質問する</button></div>
+        <div class="menu-foot"><b>¥3,000（紹介で無料）</b><button class="btn-pick" onclick="openModal('外構・人工芝DIY相談', '¥3,000 / 30分（紹介利用で無料）')">質問する</button></div>
       </div>
       <div class="card menu-card">
         <h3>打合せ・トラブル対策</h3>
         <p>記録の残し方や不具合・交渉時の進め方を本音でお話しします。</p>
-        <div class="menu-foot"><b>¥3,000 / 30分</b><button class="btn-pick" onclick="openModal('打合せ・トラブル対策相談', '¥3,000 / 30分')">質問する</button></div>
+        <div class="menu-foot"><b>¥3,000（紹介で無料）</b><button class="btn-pick" onclick="openModal('打合せ・トラブル対策相談', '¥3,000 / 30分（紹介利用で無料）')">質問する</button></div>
       </div>
       <div class="card menu-card">
         <h3>住宅資金・NISA/株</h3>
         <p>ローンと両立する新NISA・株の基本や制度活用を気軽に相談。</p>
-        <div class="menu-foot"><b>¥3,000 / 30分</b><button class="btn-pick" onclick="openModal('住宅資金・NISA/株相談', '¥3,000 / 30分')">質問する</button></div>
+        <div class="menu-foot"><b>¥3,000（紹介で無料）</b><button class="btn-pick" onclick="openModal('住宅資金・NISA/株相談', '¥3,000 / 30分（紹介利用で無料）')">質問する</button></div>
       </div>
     </div>
   </section>
 
   <section>
     <h2>よくある質問</h2>
+    <details><summary>相談料が無料になる条件を教えてください。</summary><p>一条工務店の住宅展示場へまだ来場されておらず、担当営業がついていない方で、当方からの「紹介制度」をご利用いただける場合は30分の相談料が無料になります。すでに展示場来場済み・商談中の方は通常料金（¥3,000）にて承ります。</p></details>
     <details><summary>本当に見たい場所を何でも見せてもらえますか？</summary><p>個人情報やプライバシーに関わる部分を除き、ご希望の場所をできる限り映してお見せします。</p></details>
     <details><summary>その場で答えられない質問があった場合はどうなりますか？</summary><p>仕様の細かい数字や確認が必要な事項など、その場で回答できなかった部分は、Zoom終了後に確認してメールにて返信いたします。</p></details>
-    <details><summary>営業担当に相談したことが伝わりますか？</summary><p>伝わりません。営業報告や勧誘は一切ありません。</p></details>
+    <details><summary>営業担当に相談したことが伝わりますか？</summary><p>伝わりません（紹介制度をご希望の場合のみ、ご本人の同意のうえで正式な紹介手続きを行います）。</p></details>
     <details><summary>相談側はカメラオフ（音声のみ）でも大丈夫ですか？</summary><p>大丈夫です。ご夫婦一緒の参加も歓迎します。</p></details>
   </section>
 
@@ -371,8 +386,8 @@
   <div class="modal" id="modal" onclick="if(event.target.id==='modal') closeModal()">
     <div class="modal-box">
       <h3 id="mTitle" style="margin-bottom:4px;">相談の予約リクエスト</h3>
-      <div id="mMeta" style="color:#C58936; font-weight:bold; font-size:0.84rem; margin-bottom:10px;">一律 ¥3,000 / 30分</div>
-      <div class="form-hint">「予約フォームへ進む」を押すとGoogleフォームが開きます。そちらから入力・送信すると予約一覧に記録されます。</div>
+      <div id="mMeta" style="color:#C58936; font-weight:bold; font-size:0.84rem; margin-bottom:10px;">通常 ¥3,000（紹介制度のご利用で無料）</div>
+      <div class="form-hint">「予約フォームへ進む」を押すとGoogleフォームが開きます。展示場来場前で「紹介制度」をご希望の方は、フォームの質問欄にその旨をご記入ください。</div>
       <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:12px;">
         <button type="button" class="btn-sub" style="padding:7px 14px;" onclick="closeModal()">閉じる</button>
         <a href="https://docs.google.com/forms/d/e/1FAIpQLScIUvhDPCzfS50LexNjvsVxQB7WO-EbwRJyGT16eWzPzTa_zg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn-gold" style="padding:8px 16px; display:inline-block;" onclick="closeModal()">予約フォームへ進む</a>
