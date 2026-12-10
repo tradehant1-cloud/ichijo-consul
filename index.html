@@ -175,26 +175,8 @@
     ul.points li { padding-left: 14px; position: relative; margin-bottom: 6px; }
     ul.points li::before { content: "・"; position: absolute; left: 0; color: #2E6F56; font-weight: bold; }
 
-    .menu-card h3 { font-size: 1.02rem; margin-bottom: 6px; }
-    .menu-card p { font-size: 0.84rem; color: #5F6B66; margin-bottom: 14px; }
-    .menu-foot {
-      border-top: 1px solid #E5E8E4;
-      padding-top: 10px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.85rem;
-    }
-    .btn-pick {
-      background: #EFF5F1;
-      color: #2E6F56;
-      border: 1px solid #C6DDD2;
-      padding: 6px 12px;
-      border-radius: 6px;
-      font-weight: bold;
-      font-size: 0.8rem;
-      cursor: pointer;
-    }
+    .menu-card h3 { font-size: 1.02rem; margin-bottom: 6px; color: #2E6F56; }
+    .menu-card p { font-size: 0.84rem; color: #5F6B66; margin: 0; }
 
     details {
       background: #FFFFFF;
@@ -255,7 +237,7 @@
   <header>
     <div class="nav">
       <div class="brand">一条工務店 リアル公開相談室 <small>後悔ポイント＆生データ全部見せます</small></div>
-      <button class="btn-green" onclick="openModal('30分オンライン相談', '通常 ¥3,000（紹介制度のご利用で無料）')">今すぐ予約する</button>
+      <a href="#staff" class="btn-green">担当を選んで予約</a>
     </div>
   </header>
 
@@ -270,7 +252,7 @@
           ※まだ展示場へ来場前・担当営業がついていない方が対象です。すでに商談中の方は通常料金（¥3,000 / 30分）でご相談いただけます。
         </div>
         <div class="hero-btns">
-          <button class="btn-gold" onclick="openModal('30分オンライン相談', '通常 ¥3,000（紹介制度のご利用で無料）')">後悔ポイント＆家を見る</button>
+          <a href="#staff" class="btn-gold">パパ・ママを選んで予約する</a>
           <a href="#menu" class="btn-sub">見れる内容・テーマ一覧</a>
         </div>
         <div class="hero-note">料金：¥3,000 / 30分（紹介利用なら無料）・営業への報告なし・カメラオフOK</div>
@@ -299,8 +281,8 @@
     </div>
   </section>
 
-  <section>
-    <h2>相談できる2人</h2>
+  <section id="staff">
+    <h2>相談できる2人（どちらか選んで予約）</h2>
     <p class="lead">家を見せながら、それぞれの得意分野でお答えします。その場で回答できなかった部分は、Zoom後に確認してメールにて返信いたします。</p>
     <div class="grid-2">
       <div class="card">
@@ -318,7 +300,7 @@
           <li>リアルな費用・電気代データ・100坪外構DIYの実費</li>
           <li>打合せ記録の残し方・トラブル回避のコツ</li>
         </ul>
-        <button class="btn-green" style="width:100%; padding:11px;" onclick="openModal('パパ担当 相談（30分）', '¥3,000 / 30分（紹介利用で無料）')">パパに質問して家とデータを見る</button>
+        <button class="btn-green" style="width:100%; padding:12px; font-size:0.92rem;" onclick="openModal('パパ担当 相談（30分）', '¥3,000 / 30分（紹介利用で無料）')">パパに質問して家とデータを見る</button>
       </div>
 
       <div class="card">
@@ -336,45 +318,42 @@
           <li>日々の掃除のしやすさ・汚れの目立ち方</li>
           <li>専門的な仕様などその場で回答できなかった部分は、Zoom後に確認してメールで返信します</li>
         </ul>
-        <button class="btn-gold" style="width:100%; padding:11px;" onclick="openModal('ママ担当 相談（30分）', '¥3,000 / 30分（紹介利用で無料）')">ママに質問して家を見る</button>
+        <button class="btn-gold" style="width:100%; padding:12px; font-size:0.92rem;" onclick="openModal('ママ担当 相談（30分）', '¥3,000 / 30分（紹介利用で無料）')">ママに質問して家を見る</button>
       </div>
     </div>
   </section>
 
   <section id="menu">
-    <h2>相談メニュー（各30分・¥3,000 / 紹介利用で無料）</h2>
-    <p class="lead">家とリアルなデータを見ながら、気になるテーマをなんでも聞いてください。</p>
+    <h2>相談できるテーマ例（各30分・¥3,000 / 紹介利用で無料）</h2>
+    <p class="lead">時間内であれば、以下のテーマを組み合わせて何でも質問・リクエストいただけます。</p>
     <div class="grid-3">
       <div class="card menu-card">
         <h3>後悔ポイント＆本音相談</h3>
         <p>家をまるごと映しながら、失敗した点・良かった点・質問に答えます。</p>
-        <div class="menu-foot"><b>¥3,000（紹介で無料）</b><button class="btn-pick" onclick="openModal('後悔ポイント＆本音相談', '¥3,000 / 30分（紹介利用で無料）')">質問する</button></div>
       </div>
       <div class="card menu-card">
         <h3>リアルデータ・照明・リンクプラス</h3>
         <p>実際の電気代・費用感や、照明の明るさ・スマホ連携を実物で解説。</p>
-        <div class="menu-foot"><b>¥3,000（紹介で無料）</b><button class="btn-pick" onclick="openModal('リアルデータ・照明・リンクプラス相談', '¥3,000 / 30分（紹介利用で無料）')">質問する</button></div>
       </div>
       <div class="card menu-card">
         <h3>壁紙・クロス選び</h3>
         <p>広い壁面の見え方や、汚れ・傷のつきやすさ・後悔箇所を実物で確認。</p>
-        <div class="menu-foot"><b>¥3,000（紹介で無料）</b><button class="btn-pick" onclick="openModal('壁紙・クロス選び相談', '¥3,000 / 30分（紹介利用で無料）')">質問する</button></div>
       </div>
       <div class="card menu-card">
         <h3>外構・人工芝DIY</h3>
         <p>100坪の庭や人工芝を映しながら、実際にかかった費用や手順を共有。</p>
-        <div class="menu-foot"><b>¥3,000（紹介で無料）</b><button class="btn-pick" onclick="openModal('外構・人工芝DIY相談', '¥3,000 / 30分（紹介利用で無料）')">質問する</button></div>
       </div>
       <div class="card menu-card">
         <h3>打合せ・トラブル対策</h3>
         <p>記録の残し方や不具合・交渉時の進め方を本音でお話しします。</p>
-        <div class="menu-foot"><b>¥3,000（紹介で無料）</b><button class="btn-pick" onclick="openModal('打合せ・トラブル対策相談', '¥3,000 / 30分（紹介利用で無料）')">質問する</button></div>
       </div>
       <div class="card menu-card">
         <h3>住宅資金・NISA/株</h3>
         <p>ローンと両立する新NISA・株の基本や制度活用を気軽に相談。</p>
-        <div class="menu-foot"><b>¥3,000（紹介で無料）</b><button class="btn-pick" onclick="openModal('住宅資金・NISA/株相談', '¥3,000 / 30分（紹介利用で無料）')">質問する</button></div>
       </div>
+    </div>
+    <div style="text-align:center; margin-top:22px;">
+      <a href="#staff" class="btn-sub">↑ パパ・ママを選んで予約へ進む</a>
     </div>
   </section>
 
@@ -398,7 +377,7 @@
     <div class="modal-box">
       <h3 id="mTitle" style="margin-bottom:4px;">相談の予約リクエスト</h3>
       <div id="mMeta" style="color:#C58936; font-weight:bold; font-size:0.84rem; margin-bottom:10px;">通常 ¥3,000（紹介制度のご利用で無料）</div>
-      <div class="form-hint">「予約フォームへ進む」を押すとGoogleフォームが開きます。展示場来場前で「紹介制度」をご希望の方は、フォームの質問欄にその旨をご記入ください。</div>
+      <div class="form-hint">「予約フォームへ進む」を押すとGoogleフォームが開きます。フォーム内で希望の担当（パパ／ママ）や聞きたいテーマをご記入ください。</div>
       <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:12px;">
         <button type="button" class="btn-sub" style="padding:7px 14px;" onclick="closeModal()">閉じる</button>
         <a href="https://docs.google.com/forms/d/e/1FAIpQLScIUvhDPCzfS50LexNjvsVxQB7WO-EbwRJyGT16eWzPzTa_zg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn-gold" style="padding:8px 16px; display:inline-block;" onclick="closeModal()">予約フォームへ進む</a>
