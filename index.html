@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>一条工務店 本音相談室 | 一条の家を全部見れる・なんでも質問できる30分</title>
+  <title>一条工務店 リアル公開相談室 | 後悔しまくった家を全部見せます・リアルデータ公開</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -30,7 +30,7 @@
       align-items: center;
       gap: 12px;
     }
-    .brand { font-weight: bold; font-size: 1.1rem; color: #2E6F56; }
+    .brand { font-weight: bold; font-size: 1.15rem; color: #2E6F56; }
     .brand small { font-weight: normal; font-size: 0.78rem; color: #5F6B66; margin-left: 8px; }
 
     .btn-green {
@@ -47,17 +47,17 @@
       background: #C58936;
       color: #FFFFFF;
       border: none;
-      padding: 13px 22px;
+      padding: 14px 24px;
       border-radius: 8px;
       font-weight: bold;
-      font-size: 0.94rem;
+      font-size: 0.96rem;
       cursor: pointer;
     }
     .btn-sub {
       background: #FFFFFF;
       color: #2E6F56;
       border: 1px solid #C6DDD2;
-      padding: 12px 18px;
+      padding: 13px 18px;
       border-radius: 8px;
       font-weight: bold;
       font-size: 0.88rem;
@@ -67,13 +67,13 @@
     .hero-wrap {
       background: linear-gradient(180deg, #F2F8F4 0%, #FCFBF8 100%);
       border-bottom: 1px solid #E5E8E4;
-      padding: 46px 20px;
+      padding: 48px 20px;
     }
     .hero {
       max-width: 980px;
       margin: 0 auto;
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-columns: 1.2fr 0.8fr;
       gap: 28px;
       align-items: center;
     }
@@ -82,15 +82,21 @@
       background: #FFFFFF;
       color: #9A6722;
       border: 1px solid #EBD5B3;
-      padding: 4px 12px;
+      padding: 5px 14px;
       border-radius: 999px;
-      font-size: 0.78rem;
+      font-size: 0.8rem;
       font-weight: bold;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
-    .hero h1 { font-size: 1.9rem; line-height: 1.36; margin-bottom: 12px; }
-    .hero h1 span { color: #2E6F56; background: #DDF0E7; padding: 0 4px; }
-    .hero p { color: #5F6B66; font-size: 0.92rem; margin-bottom: 16px; }
+    .hero h1 {
+      font-size: 2.45rem;
+      line-height: 1.28;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+    .hero h1 span.green { color: #2E6F56; background: #DDF0E7; padding: 0 6px; border-radius: 4px; }
+    .hero h1 span.warn { color: #9A6722; background: #FBEBD3; padding: 0 6px; border-radius: 4px; }
+    .hero p { color: #4A5450; font-size: 0.95rem; margin-bottom: 16px; }
     .free-banner {
       background: #FFF9EE;
       border: 1px solid #E7C488;
@@ -110,11 +116,11 @@
       border-radius: 12px;
       overflow: hidden;
     }
-    .hero-photo img { width: 100%; height: 250px; object-fit: cover; display: block; }
+    .hero-photo img { width: 100%; height: 260px; object-fit: cover; display: block; }
     .hero-photo div { padding: 12px 16px; font-size: 0.84rem; font-weight: bold; color: #2E6F56; }
 
     section { max-width: 980px; margin: 0 auto; padding: 44px 20px; }
-    h2 { font-size: 1.42rem; margin-bottom: 6px; }
+    h2 { font-size: 1.45rem; margin-bottom: 6px; }
     .lead { color: #5F6B66; font-size: 0.88rem; margin-bottom: 22px; }
 
     .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
@@ -130,14 +136,14 @@
       background: #EFF5F1;
       border: 1px solid #C5DDD1;
       border-radius: 12px;
-      padding: 22px;
+      padding: 20px;
     }
     .highlight-card.warm {
       background: #FDF6EC;
       border-color: #EAD2AE;
     }
-    .highlight-card h3 { font-size: 1.12rem; margin-bottom: 6px; color: #262D2A; }
-    .highlight-card p { font-size: 0.88rem; color: #4A5450; }
+    .highlight-card h3 { font-size: 1.06rem; margin-bottom: 6px; color: #262D2A; }
+    .highlight-card p { font-size: 0.86rem; color: #4A5450; }
 
     .card-top { display: flex; align-items: center; gap: 14px; margin-bottom: 12px; }
 
@@ -239,6 +245,7 @@
 
     @media (max-width: 760px) {
       .hero, .grid-2, .grid-3 { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 1.75rem; }
       .brand small { display: none; }
     }
   </style>
@@ -247,7 +254,7 @@
 
   <header>
     <div class="nav">
-      <div class="brand">一条工務店 本音相談室 <small>家を全部見れる・なんでも質問できる</small></div>
+      <div class="brand">一条工務店 リアル公開相談室 <small>後悔ポイント＆生データ全部見せます</small></div>
       <button class="btn-green" onclick="openModal('30分オンライン相談', '通常 ¥3,000（紹介制度のご利用で無料）')">今すぐ予約する</button>
     </div>
   </header>
@@ -255,35 +262,39 @@
   <div class="hero-wrap">
     <div class="hero">
       <div>
-        <div class="tag">営業なし・完全1対1・見たい場所リクエストOK</div>
-        <h1><span>一条の家を全部見れる！</span><br>だから、<span>なんでも質問できる。</span></h1>
-        <p>営業がいないから遠慮なく聞けます。実際に暮らす一条の家を画面で映しながら、気になる場所も本音も、30分でぜんぶお答えします。</p>
+        <div class="tag">営業なし・失敗した家を見てから決めよう</div>
+        <h1><span class="warn">「後悔しまくった一条の家」</span><br><span class="green">全部見せます。</span>データも出します。</h1>
+        <p>失敗しないためには、先に失敗した家を見るのが一番です。モデルルームでは絶対に見られない「後悔ポイント」「リアルな費用・電気代データ」「生活感丸出しの室内」まで、30分でぜんぶ公開します。</p>
         <div class="free-banner">
           <strong>【特典】一条工務店の「紹介制度」を利用させていただける方は無料（0円）！</strong><br>
           ※まだ展示場へ来場前・担当営業がついていない方が対象です。すでに商談中の方は通常料金（¥3,000 / 30分）でご相談いただけます。
         </div>
         <div class="hero-btns">
-          <button class="btn-gold" onclick="openModal('30分オンライン相談', '通常 ¥3,000（紹介制度のご利用で無料）')">家を見て・なんでも質問する</button>
-          <a href="#menu" class="btn-sub">相談テーマを見る</a>
+          <button class="btn-gold" onclick="openModal('30分オンライン相談', '通常 ¥3,000（紹介制度のご利用で無料）')">後悔ポイント＆家を見る</button>
+          <a href="#menu" class="btn-sub">見れる内容・テーマ一覧</a>
         </div>
         <div class="hero-note">料金：¥3,000 / 30分（紹介利用なら無料）・営業への報告なし・カメラオフOK</div>
       </div>
       <div class="hero-photo">
         <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=900&q=80" alt="明るいリビングのイメージ" />
-        <div>「ここ見せて！」「これどうなの？」にリアルタイムで答えます</div>
+        <div>「ここ失敗した！」「リアルな数字はこれ」を画面でそのまま公開</div>
       </div>
     </div>
   </div>
 
   <section style="padding-bottom: 12px;">
-    <div class="grid-2">
-      <div class="highlight-card">
-        <h3>1. 一条の家を全部見れる</h3>
-        <p>モデルルームや限られた見学会と違い、実際に暮らす空間をそのまま映せます。収納の中や細かい使い勝手など、見たい場所をどんどんリクエストしてください。</p>
-      </div>
+    <div class="grid-3">
       <div class="highlight-card warm">
-        <h3>2. なんでも質問できる</h3>
-        <p>営業担当が同席しないから気をつかう必要なし。お金やオプション、外構DIY、打合せで困ったことまで、聞きにくいこともストレートに質問できます。</p>
+        <h3>1. 後悔ポイントを全部見せる</h3>
+        <p>間取り・オプション・照明・収納など、「こうすればよかった…」というリアルな失敗箇所を実物を映しながら隠さず公開します。</p>
+      </div>
+      <div class="highlight-card">
+        <h3>2. リアルな生データを公開</h3>
+        <p>実際のオプション見積もり感、電気代・売電のリアルな数字、100坪外構DIYにかかった実費など、営業トークではない現実の数字をお見せします。</p>
+      </div>
+      <div class="highlight-card">
+        <h3>3. 一条の家を丸ごと＆質問OK</h3>
+        <p>営業担当がいない完全1対1だから気をつかう必要なし。見たい収納の中や細かい使い勝手まで、リクエストに応じて何でもお答えします。</p>
       </div>
     </div>
   </section>
@@ -303,11 +314,11 @@
           </div>
         </div>
         <ul class="points">
-          <li>仕様・オプション・照明・リンクプラスの本音</li>
-          <li>100万円超の外構・人工芝DIYの進め方</li>
+          <li>オプション・照明・リンクプラスの後悔＆本音</li>
+          <li>リアルな費用・電気代データ・100坪外構DIYの実費</li>
           <li>打合せ記録の残し方・トラブル回避のコツ</li>
         </ul>
-        <button class="btn-green" style="width:100%; padding:11px;" onclick="openModal('パパ担当 相談（30分）', '¥3,000 / 30分（紹介利用で無料）')">パパに質問して家を見る</button>
+        <button class="btn-green" style="width:100%; padding:11px;" onclick="openModal('パパ担当 相談（30分）', '¥3,000 / 30分（紹介利用で無料）')">パパに質問して家とデータを見る</button>
       </div>
 
       <div class="card">
@@ -321,7 +332,7 @@
           </div>
         </div>
         <ul class="points">
-          <li>キッチン・洗面・収納のリアルな使い勝手</li>
+          <li>キッチン・洗面・収納のリアルな使い勝手と失敗点</li>
           <li>日々の掃除のしやすさ・汚れの目立ち方</li>
           <li>専門的な仕様などその場で回答できなかった部分は、Zoom後に確認してメールで返信します</li>
         </ul>
@@ -332,26 +343,26 @@
 
   <section id="menu">
     <h2>相談メニュー（各30分・¥3,000 / 紹介利用で無料）</h2>
-    <p class="lead">家を見ながら、気になるテーマをなんでも聞いてください。</p>
+    <p class="lead">家とリアルなデータを見ながら、気になるテーマをなんでも聞いてください。</p>
     <div class="grid-3">
       <div class="card menu-card">
-        <h3>家づくり本音相談</h3>
-        <p>家をまるごと映しながら、良かった点・後悔点・質問に答えます。</p>
-        <div class="menu-foot"><b>¥3,000（紹介で無料）</b><button class="btn-pick" onclick="openModal('家づくり本音相談', '¥3,000 / 30分（紹介利用で無料）')">質問する</button></div>
+        <h3>後悔ポイント＆本音相談</h3>
+        <p>家をまるごと映しながら、失敗した点・良かった点・質問に答えます。</p>
+        <div class="menu-foot"><b>¥3,000（紹介で無料）</b><button class="btn-pick" onclick="openModal('後悔ポイント＆本音相談', '¥3,000 / 30分（紹介利用で無料）')">質問する</button></div>
       </div>
       <div class="card menu-card">
-        <h3>照明・リンクプラス</h3>
-        <p>実際の明るさやスイッチ位置、スマホ連携を映しながら解説。</p>
-        <div class="menu-foot"><b>¥3,000（紹介で無料）</b><button class="btn-pick" onclick="openModal('照明・リンクプラス相談', '¥3,000 / 30分（紹介利用で無料）')">質問する</button></div>
+        <h3>リアルデータ・照明・リンクプラス</h3>
+        <p>実際の電気代・費用感や、照明の明るさ・スマホ連携を実物で解説。</p>
+        <div class="menu-foot"><b>¥3,000（紹介で無料）</b><button class="btn-pick" onclick="openModal('リアルデータ・照明・リンクプラス相談', '¥3,000 / 30分（紹介利用で無料）')">質問する</button></div>
       </div>
       <div class="card menu-card">
         <h3>壁紙・クロス選び</h3>
-        <p>広い壁面の見え方や、汚れ・傷のつきやすさを実物で確認。</p>
+        <p>広い壁面の見え方や、汚れ・傷のつきやすさ・後悔箇所を実物で確認。</p>
         <div class="menu-foot"><b>¥3,000（紹介で無料）</b><button class="btn-pick" onclick="openModal('壁紙・クロス選び相談', '¥3,000 / 30分（紹介利用で無料）')">質問する</button></div>
       </div>
       <div class="card menu-card">
         <h3>外構・人工芝DIY</h3>
-        <p>100坪の庭や人工芝を映しながら、手順や費用を抑えるコツを共有。</p>
+        <p>100坪の庭や人工芝を映しながら、実際にかかった費用や手順を共有。</p>
         <div class="menu-foot"><b>¥3,000（紹介で無料）</b><button class="btn-pick" onclick="openModal('外構・人工芝DIY相談', '¥3,000 / 30分（紹介利用で無料）')">質問する</button></div>
       </div>
       <div class="card menu-card">
@@ -370,7 +381,7 @@
   <section>
     <h2>よくある質問</h2>
     <details><summary>相談料が無料になる条件を教えてください。</summary><p>一条工務店の住宅展示場へまだ来場されておらず、担当営業がついていない方で、当方からの「紹介制度」をご利用いただける場合は30分の相談料が無料になります。すでに展示場来場済み・商談中の方は通常料金（¥3,000）にて承ります。</p></details>
-    <details><summary>本当に見たい場所を何でも見せてもらえますか？</summary><p>個人情報やプライバシーに関わる部分を除き、ご希望の場所をできる限り映してお見せします。</p></details>
+    <details><summary>本当に見たい場所やリアルなデータを何でも見せてもらえますか？</summary><p>個人情報やプライバシーに関わる部分を除き、ご希望の場所や実際の費用・光熱費データなどをできる限りお見せします。</p></details>
     <details><summary>その場で答えられない質問があった場合はどうなりますか？</summary><p>仕様の細かい数字や確認が必要な事項など、その場で回答できなかった部分は、Zoom終了後に確認してメールにて返信いたします。</p></details>
     <details><summary>営業担当に相談したことが伝わりますか？</summary><p>伝わりません（紹介制度をご希望の場合のみ、ご本人の同意のうえで正式な紹介手続きを行います）。</p></details>
     <details><summary>相談側はカメラオフ（音声のみ）でも大丈夫ですか？</summary><p>大丈夫です。ご夫婦一緒の参加も歓迎します。</p></details>
@@ -378,7 +389,7 @@
 
   <footer>
     <div class="foot-in">
-      <strong>一条工務店 本音相談室</strong>（個人オーナーによる情報共有・相談サービス）<br>
+      <strong>一条工務店 リアル公開相談室</strong>（個人オーナーによる情報共有・相談サービス）<br>
       ※メーカー公式ではありません。トラブル相談は個人の経験共有であり法的代理・法律事務は行いません。投資相談は制度・経験の共有であり投資助言・売買推奨を行うものではありません。
     </div>
   </footer>
