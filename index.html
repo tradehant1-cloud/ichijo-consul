@@ -1,17 +1,1507 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ja">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>一条工務店コンサル | 五十嵐</title>
-    <style>
-      * { box-sizing: border-box; margin: 0; padding: 0; }
-      html, body, #root { width: 100%; min-height: 100vh; overflow-x: hidden; }
-    </style>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>家づくり対策室 | 一条工務店 忖度なしの本音相談</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #F5F2EC;
+      --bg-card: #FAF8F5;
+      --bg-white: #FFFFFF;
+      --navy: #1B2230;
+      --navy-light: #2A3447;
+      --gold: #B8925A;
+      --gold-light: #D4B27D;
+      --gold-pale: #EFE7D8;
+      --text-main: #22252A;
+      --text-sub: #666A73;
+      --border: #E5E0D5;
+      --font-serif: 'Shippori Mincho', serif;
+      --font-sans: 'Noto Sans JP', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Header */
+    header {
+      background-color: var(--navy);
+      color: #FFFFFF;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand {
+      text-align: center;
+    }
+
+    .brand-title {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: #FFFFFF;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      letter-spacing: 0.25em;
+      color: #B4BAC4;
+      margin-top: 2px;
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+      font-size: 0.85rem;
+      color: #E2E6ED;
+    }
+
+    .nav-bar a:hover {
+      color: var(--gold-light);
+    }
+
+    .nav-ig {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+      color: #fff;
+    }
+
+    .btn-header-reserve {
+      background-color: var(--gold);
+      color: var(--navy);
+      font-weight: 700;
+      padding: 7px 18px;
+      border-radius: 4px;
+      font-size: 0.82rem;
+      transition: background 0.2s;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-header-reserve:hover {
+      background-color: var(--gold-light);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 64px 24px;
+      background-image: linear-gradient(rgba(20, 26, 36, 0.62), rgba(20, 26, 36, 0.72)),
+        url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+      color: #FFFFFF;
+    }
+
+    .hero-container {
+      max-width: 1080px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 180px 1fr 180px;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .hero-center {
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      border: 1px solid rgba(212, 178, 125, 0.7);
+      color: var(--gold-light);
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      padding: 4px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+      background: rgba(27, 34, 48, 0.55);
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 4.4vw, 3.2rem);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      line-height: 1.3;
+      text-shadow: 0 2px 16px rgba(0, 0, 0, 0.55);
+      margin-bottom: 14px;
+    }
+
+    .hero-subtitle {
+      font-family: var(--font-serif);
+      font-size: clamp(1rem, 2vw, 1.3rem);
+      color: #F3EFE6;
+      letter-spacing: 0.08em;
+      margin-bottom: 28px;
+      text-shadow: 0 1px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    .hero-lead {
+      max-width: 580px;
+      margin: 0 auto 30px;
+      background: rgba(27, 34, 48, 0.68);
+      backdrop-filter: blur(4px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 18px 24px;
+      border-radius: 6px;
+      font-size: 0.92rem;
+      line-height: 1.85;
+      color: #F8F6F2;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background-color: var(--gold);
+      color: var(--navy);
+      font-weight: 700;
+      padding: 13px 28px;
+      border-radius: 4px;
+      font-size: 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.15s, background 0.2s;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--gold-light);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline-light {
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      color: #FFFFFF;
+      padding: 13px 24px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      background: rgba(255, 255, 255, 0.08);
+      transition: background 0.2s;
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    /* Side Bubbles in Hero */
+    .hero-bubble-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .speech-bubble {
+      position: relative;
+      background: rgba(27, 34, 48, 0.92);
+      border: 1px solid rgba(212, 178, 125, 0.55);
+      color: #FFFFFF;
+      font-size: 0.78rem;
+      line-height: 1.6;
+      padding: 14px 14px;
+      border-radius: 10px;
+      margin-bottom: 14px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    .speech-bubble::after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 50%;
+      transform: translateX(-50%);
+      border-width: 8px 7px 0;
+      border-style: solid;
+      border-color: rgba(27, 34, 48, 0.92) transparent transparent;
+    }
+
+    .avatar-circle {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: #E8E3D9;
+      border: 2px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .avatar-label {
+      font-size: 0.76rem;
+      color: #F3EFE6;
+      font-weight: 500;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
+    }
+
+    /* Main Section Layout */
+    section {
+      padding: 76px 24px;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .section-heading {
+      font-family: var(--font-serif);
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 10px;
+      letter-spacing: 0.06em;
+    }
+
+    .section-desc {
+      font-size: 0.92rem;
+      color: var(--text-sub);
+      margin-bottom: 34px;
+    }
+
+    /* Consultants Section */
+    .consultants-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .consultant-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 4px 16px rgba(27, 34, 48, 0.04);
+    }
+
+    .consultant-card.papa {
+      border-top: 4px solid var(--navy);
+    }
+
+    .consultant-card.mama {
+      border-top: 4px solid var(--gold);
+    }
+
+    .consultant-body {
+      padding: 30px 28px 24px;
+    }
+
+    .consultant-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .consultant-avatar {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: #ECE7DC;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--navy);
+      flex-shrink: 0;
+    }
+
+    .consultant-name {
+      font-family: var(--font-serif);
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .consultant-role {
+      font-size: 0.8rem;
+      color: var(--text-sub);
+      margin-top: 2px;
+    }
+
+    .consultant-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .tag {
+      font-size: 0.74rem;
+      padding: 3px 10px;
+      border-radius: 3px;
+      background: var(--bg-cream);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+    }
+
+    .consultant-bio {
+      font-size: 0.88rem;
+      color: var(--text-sub);
+      line-height: 1.75;
+    }
+
+    .consultant-footer {
+      padding: 0 28px 26px;
+      text-align: center;
+    }
+
+    .btn-consult-papa,
+    .btn-consult-mama {
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      cursor: pointer;
+      border: none;
+      transition: opacity 0.2s;
+    }
+
+    .btn-consult-papa {
+      background-color: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .btn-consult-mama {
+      background-color: var(--gold);
+      color: var(--navy);
+    }
+
+    .btn-consult-papa:hover,
+    .btn-consult-mama:hover {
+      opacity: 0.92;
+    }
+
+    .limited-note {
+      font-size: 0.74rem;
+      color: var(--text-sub);
+      margin-top: 8px;
+      letter-spacing: 0.06em;
+    }
+
+    /* Services Accordion */
+    .service-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .service-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+      transition: box-shadow 0.2s;
+    }
+
+    .service-item:hover {
+      box-shadow: 0 4px 14px rgba(27, 34, 48, 0.05);
+    }
+
+    .service-summary {
+      padding: 22px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .service-left {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      flex: 1;
+    }
+
+    .service-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 6px;
+      background: var(--bg-cream);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--navy);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .service-title {
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .service-short {
+      font-size: 0.85rem;
+      color: var(--text-sub);
+      margin-bottom: 6px;
+    }
+
+    .service-toggle-hint {
+      font-size: 0.76rem;
+      color: var(--gold);
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .service-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .price-pill {
+      padding: 8px 14px;
+      border-radius: 4px;
+      text-align: center;
+      min-width: 92px;
+    }
+
+    .price-pill.papa {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .price-pill.mama {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    .price-pill-label {
+      display: block;
+      font-size: 0.68rem;
+      opacity: 0.88;
+      line-height: 1.2;
+      margin-bottom: 2px;
+    }
+
+    .price-pill-amount {
+      font-size: 1.05rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .chevron {
+      color: var(--text-sub);
+      transition: transform 0.25s;
+      margin-left: 4px;
+    }
+
+    .service-item.open .chevron {
+      transform: rotate(180deg);
+    }
+
+    .service-detail {
+      display: none;
+      padding: 0 24px 24px 76px;
+      border-top: 1px dashed var(--border);
+      background: #FCFBF9;
+    }
+
+    .service-item.open .service-detail {
+      display: block;
+    }
+
+    .detail-grid {
+      padding-top: 18px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 20px;
+      align-items: end;
+    }
+
+    .detail-list {
+      list-style: none;
+      font-size: 0.87rem;
+      color: var(--text-main);
+    }
+
+    .detail-list li {
+      position: relative;
+      padding-left: 16px;
+      margin-bottom: 6px;
+    }
+
+    .detail-list li::before {
+      content: '・';
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .detail-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-mini {
+      padding: 9px 16px;
+      border-radius: 4px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-mini.papa {
+      background: var(--navy);
+      color: #fff;
+    }
+
+    .btn-mini.mama {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    /* Flow Section */
+    .flow-wrap {
+      margin-top: 56px;
+    }
+
+    .flow-title {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 16px;
+    }
+
+    .flow-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: 4px;
+    }
+
+    .flow-step {
+      padding: 20px 16px;
+      border-right: 1px solid var(--border);
+    }
+
+    .flow-step:last-child {
+      border-right: none;
+    }
+
+    .flow-num {
+      font-family: var(--font-serif);
+      font-size: 0.85rem;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .flow-text {
+      font-size: 0.83rem;
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    /* Referral Banner */
+    .referral-box {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-radius: 8px;
+      padding: 40px 36px;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 28px;
+      align-items: center;
+      border: 1px solid rgba(212, 178, 125, 0.35);
+    }
+
+    .referral-tag {
+      display: inline-block;
+      background: rgba(184, 146, 90, 0.22);
+      color: var(--gold-light);
+      font-size: 0.76rem;
+      padding: 3px 12px;
+      border-radius: 3px;
+      margin-bottom: 10px;
+      letter-spacing: 0.08em;
+    }
+
+    .referral-box h3 {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+      letter-spacing: 0.05em;
+    }
+
+    .referral-box p {
+      font-size: 0.88rem;
+      color: #D6DBE4;
+      line-height: 1.8;
+    }
+
+    .referral-card-right {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 22px;
+      border-radius: 6px;
+      text-align: center;
+    }
+
+    .referral-card-right p {
+      font-size: 0.82rem;
+      color: #F3EFE6;
+      margin-bottom: 14px;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 20px 24px;
+    }
+
+    .faq-q {
+      font-weight: 700;
+      color: var(--navy);
+      font-size: 0.95rem;
+      margin-bottom: 8px;
+      display: flex;
+      gap: 10px;
+    }
+
+    .faq-q span {
+      color: var(--gold);
+      font-family: var(--font-serif);
+    }
+
+    .faq-a {
+      font-size: 0.87rem;
+      color: var(--text-sub);
+      padding-left: 24px;
+      line-height: 1.75;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy);
+      color: #A8B0BD;
+      padding: 48px 24px 32px;
+      font-size: 0.82rem;
+    }
+
+    .footer-inner {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-brand {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+
+    .disclaimer {
+      margin-top: 22px;
+      font-size: 0.75rem;
+      color: #8891A0;
+      line-height: 1.7;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(16, 20, 28, 0.7);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.active {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--bg-card);
+      border-radius: 8px;
+      max-width: 480px;
+      width: 100%;
+      padding: 28px;
+      border-top: 4px solid var(--gold);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .modal-title {
+      font-family: var(--font-serif);
+      font-size: 1.3rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .modal-sub {
+      font-size: 0.85rem;
+      color: var(--text-sub);
+      margin-bottom: 18px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+      color: var(--navy);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      background: #fff;
+    }
+
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .btn-cancel {
+      padding: 10px 18px;
+      border: 1px solid var(--border);
+      background: #fff;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .hero-container {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-bubble-card {
+        display: none;
+      }
+
+      .consultants-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-summary {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .service-right {
+        width: 100%;
+        justify-content: flex-start;
+        padding-left: 52px;
+      }
+
+      .service-detail {
+        padding-left: 24px;
+      }
+
+      .detail-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .flow-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .flow-step {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .referral-box {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-title">家づくり対策室</div>
+        <div class="brand-sub">一条工務店 オーナー直通相談</div>
+      </div>
+      <nav class="nav-bar">
+        <a href="#consultants">担当紹介</a>
+        <a href="#services">サービス・料金</a>
+        <a href="#referral">紹介制度</a>
+        <a href="#faq">よくある質問</a>
+        <a href="#contact">お問い合わせ</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" class="nav-ig" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <button class="btn-header-reserve" onclick="openBookingModal('家づくり相談', 'パパ（¥3,000 / 30分）')">予約する</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-container">
+      <!-- Left Bubble -->
+      <div class="hero-bubble-card">
+        <div class="speech-bubble">
+          一条で建てるなら<br>契約・打合せ前に<br>絶対やって欲しいこと<br>全部教えます。
+        </div>
+        <div class="avatar-circle">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/>
+          </svg>
+        </div>
+        <div class="avatar-label">こだわりパパ</div>
+      </div>
+
+      <!-- Center Copy -->
+      <div class="hero-center">
+        <div class="hero-badge">営業同席なし・完全1対1のオンライン相談</div>
+        <h1 class="hero-title">忖度なしの家づくり相談</h1>
+        <p class="hero-subtitle">〜 入居宅訪問では聞けない本音、全部話します 〜</p>
+        <div class="hero-lead">
+          公式の入居宅訪問や体験会では、営業担当が同席するためどうしても建前の話になりがちです。<br>
+          一生に一度の家づくりで後悔やモヤモヤを残してほしくないから、<br>
+          利害関係ゼロの先輩オーナーとして、我が家をリアルタイムで映しながら本音でお答えします。
+        </div>
+        <div class="hero-cta-group">
+          <a href="#services" class="btn-primary">相談メニュー・料金を見る</a>
+          <a href="#referral" class="btn-outline-light">紹介制度について</a>
+        </div>
+      </div>
+
+      <!-- Right Bubble -->
+      <div class="hero-bubble-card">
+        <div class="speech-bubble">
+          「この収納見たい！」<br>などリクエストOK。<br>リアルな生活感ごと<br>お見せします。
+        </div>
+        <div class="avatar-circle">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/>
+          </svg>
+        </div>
+        <div class="avatar-label">おおらかママ</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Consultants -->
+  <section id="consultants">
+    <div class="container">
+      <h2 class="section-heading">担当コンサルタント</h2>
+      <p class="section-desc">ご相談内容に合わせて、パパ・ママどちらかお好きな方をお選びいただけます。</p>
+
+      <div class="consultants-grid">
+        <!-- Papa -->
+        <div class="consultant-card papa">
+          <div class="consultant-body">
+            <div class="consultant-header">
+              <div class="consultant-avatar">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/>
+                </svg>
+              </div>
+              <div>
+                <div class="consultant-name">こだわりパパ（五十嵐）</div>
+                <div class="consultant-role">FP資格 / 個人投資家 / 外構DIY施工</div>
+              </div>
+            </div>
+            <div class="consultant-tags">
+              <span class="tag">間取り・仕様徹底比較</span>
+              <span class="tag">照明・リンクプラス</span>
+              <span class="tag">100坪外構DIY</span>
+              <span class="tag">契約・トラブル防衛</span>
+            </div>
+            <p class="consultant-bio">
+              間取り・オプション選定から照明計画、100坪の外構DIY（人工芝施工）まで一人でやり切りました。打合せの進め方や記録の残し方、資金計画まで実体験ベースで具体的にお伝えします。
+            </p>
+          </div>
+          <div class="consultant-footer">
+            <button class="btn-consult-papa" onclick="openBookingModal('家づくり相談', 'パパ（¥3,000 / 30分）')">
+              パパに相談する — ¥3,000 / 30分
+            </button>
+            <div class="limited-note">＼ 期間限定の特別価格 ／</div>
+          </div>
+        </div>
+
+        <!-- Mama -->
+        <div class="consultant-card mama">
+          <div class="consultant-body">
+            <div class="consultant-header">
+              <div class="consultant-avatar">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/>
+                </svg>
+              </div>
+              <div>
+                <div class="consultant-name">おおらかママ</div>
+                <div class="consultant-role">主婦 / 4歳・6歳子育て中</div>
+              </div>
+            </div>
+            <div class="consultant-tags">
+              <span class="tag">リアルルームツアー</span>
+              <span class="tag">家事動線・収納</span>
+              <span class="tag">掃除・メンテナンス</span>
+              <span class="tag">子育て世帯の住み心地</span>
+            </div>
+            <p class="consultant-bio">
+              「営業さんには聞きづらい日常の使い勝手や掃除のしやすさを知りたい」「まずは気軽に家の中を見てみたい」という方向け。カメラで気になる場所を映しながら楽しくお話しします。
+            </p>
+          </div>
+          <div class="consultant-footer">
+            <button class="btn-consult-mama" onclick="openBookingModal('家づくり相談', 'ママ（¥2,000 / 30分）')">
+              ママに相談する — ¥2,000 / 30分
+            </button>
+            <div class="limited-note">＼ 期間限定の特別価格 ／</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services & Pricing -->
+  <section id="services" style="padding-top: 20px;">
+    <div class="container">
+      <h2 class="section-heading">サービス内容・料金</h2>
+      <p class="section-desc">各メニューをクリックすると、相談できる具体的な内容と予約ボタンが開きます。</p>
+
+      <div class="service-list">
+        <!-- Item 1 -->
+        <div class="service-item open">
+          <div class="service-summary" onclick="toggleService(this)">
+            <div class="service-left">
+              <div class="service-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                  <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+              </div>
+              <div>
+                <div class="service-title">家づくり相談</div>
+                <div class="service-short">忖度なし。我が家をまるごと見せながら、本音でお答えします。</div>
+                <div class="service-toggle-hint">▼ 詳細・予約を見る</div>
+              </div>
+            </div>
+            <div class="service-right">
+              <div class="price-pill papa">
+                <span class="price-pill-label">パパ / 30分</span>
+                <span class="price-pill-amount">¥3,000</span>
+              </div>
+              <div class="price-pill mama">
+                <span class="price-pill-label">ママ / 30分</span>
+                <span class="price-pill-amount">¥2,000</span>
+              </div>
+              <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="service-detail">
+            <div class="detail-grid">
+              <ul class="detail-list">
+                <li>Zoomでリアルタイムに室内を案内（キッチン・収納・水回り・吹き抜け等）</li>
+                <li>採用して正解だったオプション、正直いらなかったオプションの仕分け</li>
+                <li>契約前・打合せ初期に知っておくべきスケジュールと準備のコツ</li>
+              </ul>
+              <div class="detail-actions">
+                <button class="btn-mini papa" onclick="openBookingModal('家づくり相談', 'パパ（¥3,000 / 30分）')">パパで予約</button>
+                <button class="btn-mini mama" onclick="openBookingModal('家づくり相談', 'ママ（¥2,000 / 30分）')">ママで予約</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="service-item">
+          <div class="service-summary" onclick="toggleService(this)">
+            <div class="service-left">
+              <div class="service-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M9 18h6"></path>
+                  <path d="M10 22h4"></path>
+                  <path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"></path>
+                </svg>
+              </div>
+              <div>
+                <div class="service-title">照明計画・リンクプラス相談</div>
+                <div class="service-short">後悔しやすい照明計画を、経験者と一緒に考えよう。</div>
+                <div class="service-toggle-hint">▼ 詳細・予約を見る</div>
+              </div>
+            </div>
+            <div class="service-right">
+              <div class="price-pill papa">
+                <span class="price-pill-label">パパ / 30分</span>
+                <span class="price-pill-amount">¥3,000</span>
+              </div>
+              <div class="price-pill mama">
+                <span class="price-pill-label">ママ / 30分</span>
+                <span class="price-pill-amount">¥2,000</span>
+              </div>
+              <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="service-detail">
+            <div class="detail-grid">
+              <ul class="detail-list">
+                <li>ダウンライトの配置・眩しさ対策・調光調色のリアルな見え方を実演</li>
+                <li>リンクプラスのスイッチ配置やスマホ連携の使い勝手・注意点</li>
+                <li>電気図面を見ながら「ここはスイッチを分けるべき」などの改善チェック</li>
+              </ul>
+              <div class="detail-actions">
+                <button class="btn-mini papa" onclick="openBookingModal('照明計画・リンクプラス相談', 'パパ（¥3,000 / 30分）')">パパで予約</button>
+                <button class="btn-mini mama" onclick="openBookingModal('照明計画・リンクプラス相談', 'ママ（¥2,000 / 30分）')">ママで予約</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="service-item">
+          <div class="service-summary" onclick="toggleService(this)">
+            <div class="service-left">
+              <div class="service-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                  <line x1="3" y1="15" x2="21" y2="15"></line>
+                  <line x1="9" y1="3" x2="9" y2="21"></line>
+                  <line x1="15" y1="3" x2="15" y2="21"></line>
+                </svg>
+              </div>
+              <div>
+                <div class="service-title">壁紙・クロス計画相談</div>
+                <div class="service-short">選びすぎて沼にはまる前に、経験者に相談しよう。</div>
+                <div class="service-toggle-hint">▼ 詳細・予約を見る</div>
+              </div>
+            </div>
+            <div class="service-right">
+              <div class="price-pill papa">
+                <span class="price-pill-label">パパ / 30分</span>
+                <span class="price-pill-amount">¥3,000</span>
+              </div>
+              <div class="price-pill mama">
+                <span class="price-pill-label">ママ / 30分</span>
+                <span class="price-pill-amount">¥2,000</span>
+              </div>
+              <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="service-detail">
+            <div class="detail-grid">
+              <ul class="detail-list">
+                <li>小さなサンプル帳と実際に広い壁に貼った時の色味・質感のギャップを共有</li>
+                <li>標準クロスとオプションクロスの使い分け、アクセントクロスの失敗回避</li>
+                <li>傷つきやすさ・汚れの目立ちにくさなど住んでからのリアルな評価</li>
+              </ul>
+              <div class="detail-actions">
+                <button class="btn-mini papa" onclick="openBookingModal('壁紙・クロス計画相談', 'パパ（¥3,000 / 30分）')">パパで予約</button>
+                <button class="btn-mini mama" onclick="openBookingModal('壁紙・クロス計画相談', 'ママ（¥2,000 / 30分）')">ママで予約</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="service-item">
+          <div class="service-summary" onclick="toggleService(this)">
+            <div class="service-left">
+              <div class="service-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+              </div>
+              <div>
+                <div class="service-title">外構・DIY相談</div>
+                <div class="service-short">業者選びからDIYまで。100坪の外構を自分で作り上げた経験者が教える。</div>
+                <div class="service-toggle-hint">▼ 詳細・予約を見る</div>
+              </div>
+            </div>
+            <div class="service-right">
+              <div class="price-pill papa">
+                <span class="price-pill-label">パパ / 30分</span>
+                <span class="price-pill-amount">¥3,000</span>
+              </div>
+              <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="service-detail">
+            <div class="detail-grid">
+              <ul class="detail-list">
+                <li>業者見積もり100万円超の人工芝・庭づくりを自力施工した手順と資材選び</li>
+                <li>ハウスメーカー提携外構と外部業者の相見積もりの取り方・削れるポイント</li>
+                <li>実際の庭をZoomで映しながら、整地・防草シート・仕上げのコツを解説</li>
+              </ul>
+              <div class="detail-actions">
+                <button class="btn-mini papa" onclick="openBookingModal('外構・DIY相談', 'パパ（¥3,000 / 30分）')">パパで予約</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="service-item">
+          <div class="service-summary" onclick="toggleService(this)">
+            <div class="service-left">
+              <div class="service-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="12"></line>
+                  <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                </svg>
+              </div>
+              <div>
+                <div class="service-title">トラブル対応・契約防衛相談</div>
+                <div class="service-short">不具合・対応不備から交渉・調停経験まで。一人で抱え込まないで。</div>
+                <div class="service-toggle-hint">▼ 詳細・予約を見る</div>
+              </div>
+            </div>
+            <div class="service-right">
+              <div class="price-pill papa">
+                <span class="price-pill-label">パパ / 30分</span>
+                <span class="price-pill-amount">¥3,000</span>
+              </div>
+              <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="service-detail">
+            <div class="detail-grid">
+              <ul class="detail-list">
+                <li>「言った・言わない」を防ぐ打合せ記録・書面・エビデンスの残し方</li>
+                <li>施工中の気になる点や引き渡し後の不具合に対する冷静な伝え方・進め方</li>
+                <li>施主としての実体験に基づく相談（※法的代理・法律事務は行いません）</li>
+              </ul>
+              <div class="detail-actions">
+                <button class="btn-mini papa" onclick="openBookingModal('トラブル対応・契約防衛相談', 'パパ（¥3,000 / 30分）')">パパで予約</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="service-item">
+          <div class="service-summary" onclick="toggleService(this)">
+            <div class="service-left">
+              <div class="service-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                  <polyline points="17 6 23 6 23 12"></polyline>
+                </svg>
+              </div>
+              <div>
+                <div class="service-title">株・NISA・優待相談</div>
+                <div class="service-short">株の始め方からNISA・株主優待まで。FP資格保有の投資家が教えます。</div>
+                <div class="service-toggle-hint">▼ 詳細・予約を見る</div>
+              </div>
+            </div>
+            <div class="service-right">
+              <div class="price-pill papa">
+                <span class="price-pill-label">パパ / 30分</span>
+                <span class="price-pill-amount">¥3,000</span>
+              </div>
+              <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="service-detail">
+            <div class="detail-grid">
+              <ul class="detail-list">
+                <li>住宅ローンと並行しながら無理なく資産形成を進める家計・投資の考え方</li>
+                <li>新NISAの口座選び・積立設定の基本から株主優待の楽しみ方まで</li>
+                <li>特定銘柄の売買推奨ではなく、仕組み理解と制度活用の基礎レクチャー</li>
+              </ul>
+              <div class="detail-actions">
+                <button class="btn-mini papa" onclick="openBookingModal('株・NISA・優待相談', 'パパ（¥3,000 / 30分）')">パパで予約</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Flow -->
+      <div class="flow-wrap">
+        <h3 class="flow-title">相談の流れ</h3>
+        <div class="flow-grid">
+          <div class="flow-step">
+            <div class="flow-num">01</div>
+            <div class="flow-text">希望メニュー・日時を選んで予約申し込み</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-num">02</div>
+            <div class="flow-text">予約確認メールが届く</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-num">03</div>
+            <div class="flow-text">PayPay / カードでお支払い（¥2,000〜¥3,000）</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-num">04</div>
+            <div class="flow-text">支払い確認後、相談用URLをメールでお送りします</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-num">05</div>
+            <div class="flow-text">当日 Zoom / Google Meet で相談（30分）</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Referral -->
+  <section id="referral" style="padding-top: 20px;">
+    <div class="container">
+      <div class="referral-box">
+        <div>
+          <div class="referral-tag">展示場に行く前の必須チェック</div>
+          <h3>一条工務店の「知人紹介制度」について</h3>
+          <p>
+            一条工務店では、展示場へ初めて来場する前（または資料請求前）に既存オーナーからの紹介登録を行うことで、オプション特典や優秀な営業担当の案内など大きなメリットを受けられます。<br>
+            「まずは相談で話を聞いてみて、納得できたら紹介してほしい」という方も大歓迎です。展示場へ行く前にぜひ一度ご相談ください。
+          </p>
+        </div>
+        <div class="referral-card-right">
+          <p>展示場来場前・資料請求前の方が対象となります。タイミングが不安な方もお気軽にお問い合わせください。</p>
+          <button class="btn-primary" style="width: 100%; justify-content: center;" onclick="openBookingModal('紹介制度・展示場来場前の相談', 'パパ（¥3,000 / 30分）')">
+            紹介制度について相談する
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="padding-top: 20px;">
+    <div class="container">
+      <h2 class="section-heading">よくある質問</h2>
+      <p class="section-desc">お申し込み前によくいただく疑問にお答えします。</p>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-q"><span>Q.</span>メーカーの営業担当に相談したことが伝わることはありませんか？</div>
+          <div class="faq-a">一切ありません。当サービスはメーカーとは無関係の個人オーナーが運営する完全プライベート相談ですので、営業担当への報告や営業電話などは一切発生しません。</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span>Q.</span>相談する側もカメラをオン（顔出し）にする必要がありますか？</div>
+          <div class="faq-a">いいえ、相談者様はカメラオフ（音声のみ）でも全く問題ありません。ご自宅からリラックスしてご参加ください。</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span>Q.</span>夫婦2人で一緒に画面を見て参加しても料金は変わりませんか？</div>
+          <div class="faq-a">はい、1枠（30分）あたりの料金ですので、ご夫婦やご家族で一緒にご参加いただいても追加料金はかかりません。</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span>Q.</span>まだ一条工務店と他社で迷っている段階でも相談できますか？</div>
+          <div class="faq-a">もちろん大歓迎です。契約前の比較段階だからこそお伝えできるメリット・デメリットがありますので、判断材料としてご活用ください。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">家づくり対策室</div>
+          <div>一条工務店 オーナー直通の忖度なしオンライン相談</div>
+        </div>
+        <div style="display: flex; gap: 20px; align-items: center;">
+          <a href="#services">サービス・料金</a>
+          <a href="#referral">紹介制度</a>
+          <a href="#faq">よくある質問</a>
+          <button class="btn-header-reserve" onclick="openBookingModal('お問い合わせ・事前相談', '希望メニューを選択')">予約・お問い合わせ</button>
+        </div>
+      </div>
+      <div class="disclaimer">
+        ※当サイトは一条工務店の公式サイトではなく、個人オーナーが実体験に基づく情報共有・相談を行うサービスです。<br>
+        ※トラブル対応相談は個人の経験に基づく一般的なアドバイス・記録整理の共有であり、弁護士法に定める法律事務・代理交渉は行いません。<br>
+        ※投資相談は制度解説・経験共有を目的としており、特定銘柄の売買推奨・投資助言業に該当する行為は行いません。
+      </div>
+    </div>
+  </footer>
+
+  <!-- Booking Modal -->
+  <div class="modal-backdrop" id="bookingModal" onclick="closeModalOnBackdrop(event)">
+    <div class="modal-box">
+      <h3 class="modal-title" id="modalMenuTitle">相談の予約リクエスト</h3>
+      <p class="modal-sub" id="modalConsultantLabel">担当：パパ（¥3,000 / 30分）</p>
+
+      <form onsubmit="submitBooking(event)">
+        <div class="form-group">
+          <label>お名前（ニックネーム可）</label>
+          <input type="text" required placeholder="例：たなか" />
+        </div>
+        <div class="form-group">
+          <label>メールアドレス（Zoom URL送付先）</label>
+          <input type="email" required placeholder="example@email.com" />
+        </div>
+        <div class="form-group">
+          <label>現在の検討状況</label>
+          <select>
+            <option>展示場に行く前・検討初期</option>
+            <option>仮契約・本契約前</option>
+            <option>間取り・仕様打合せ中</option>
+            <option>着工中・引き渡し後・外構検討中</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>当日聞きたいこと・見たい場所（任意）</label>
+          <textarea rows="3" placeholder="例：キッチンの収納量、リンクプラスの使い勝手、契約前の注意点など"></textarea>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn-cancel" onclick="closeBookingModal()">閉じる</button>
+          <button type="submit" class="btn-primary">予約リクエストを送信</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function toggleService(summaryEl) {
+      const item = summaryEl.closest('.service-item');
+      item.classList.toggle('open');
+    }
+
+    function openBookingModal(menuName, consultantText) {
+      document.getElementById('modalMenuTitle').textContent = menuName;
+      document.getElementById('modalConsultantLabel').textContent = '担当：' + consultantText;
+      document.getElementById('bookingModal').classList.add('active');
+    }
+
+    function closeBookingModal() {
+      document.getElementById('bookingModal').classList.remove('active');
+    }
+
+    function closeModalOnBackdrop(e) {
+      if (e.target.id === 'bookingModal') {
+        closeBookingModal();
+      }
+    }
+
+    function submitBooking(e) {
+      e.preventDefault();
+      alert('予約リクエストを受け付けました！\n（※実際の公開時はここにGoogleカレンダーURLや決済案内を連携できます）');
+      closeBookingModal();
+    }
+  </script>
+</body>
 </html>
