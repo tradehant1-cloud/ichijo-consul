@@ -267,4 +267,134 @@
     <div class="grid-2">
       <div class="highlight-card">
         <h3>1. 一条の家を全部見れる</h3>
-        <p>モデルルームや限られた見学会と違い、実際に暮らす空間をそのまま映せます。収納の中や細かい使い勝手など、見
+        <p>モデルルームや限られた見学会と違い、実際に暮らす空間をそのまま映せます。収納の中や細かい使い勝手など、見たい場所をどんどんリクエストしてください。</p>
+      </div>
+      <div class="highlight-card warm">
+        <h3>2. なんでも質問できる</h3>
+        <p>営業担当が同席しないから気をつかう必要なし。お金やオプション、外構DIY、打合せで困ったことまで、聞きにくいこともストレートに質問できます。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>相談できる2人</h2>
+    <p class="lead">家を見せながら、それぞれの得意分野でなんでもお答えします（顔写真はあとから追加できます）。</p>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-top">
+          <!-- 顔写真を入れる場合: <div class="avatar"><img src="写真URL" alt="パパ"></div> -->
+          <div class="avatar">パパ写真<br>（後日追加）</div>
+          <div>
+            <h3>パパ担当</h3>
+            <div style="font-size:0.78rem; color:#5F6B66;">FP資格 / 100坪外構DIY / 契約・交渉経験</div>
+            <span class="price papa">¥3,000 / 30分</span>
+          </div>
+        </div>
+        <ul class="points">
+          <li>オプション・照明・リンクプラスの本音</li>
+          <li>100万円超の外構・人工芝DIYの進め方</li>
+          <li>打合せ記録の残し方・トラブル回避のコツ</li>
+        </ul>
+        <button class="btn-green" style="width:100%; padding:11px;" onclick="openModal('パパ担当 相談（30分）', '¥3,000 / 30分')">パパに質問して家を見る</button>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <!-- 顔写真を入れる場合: <div class="avatar mama"><img src="写真URL" alt="ママ"></div> -->
+          <div class="avatar mama">ママ写真<br>（後日追加）</div>
+          <div>
+            <h3>ママ担当</h3>
+            <div style="font-size:0.78rem; color:#5F6B66;">子育て世帯 / 家事・掃除・住み心地視点</div>
+            <span class="price mama">¥2,000 / 30分</span>
+          </div>
+        </div>
+        <ul class="points">
+          <li>キッチン・洗面・収納のリアルな使い勝手</li>
+          <li>日々の掃除のしやすさ・汚れの目立ち方</li>
+          <li>まずは気軽に家の中を見てみたい方向け</li>
+        </ul>
+        <button class="btn-gold" style="width:100%; padding:11px;" onclick="openModal('ママ担当 相談（30分）', '¥2,000 / 30分')">ママに質問して家を見る</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu">
+    <h2>相談メニュー（各30分）</h2>
+    <p class="lead">家を見ながら、気になるテーマをなんでも聞いてください。</p>
+    <div class="grid-3">
+      <div class="card menu-card">
+        <h3>家づくり本音相談</h3>
+        <p>家をまるごと映しながら、良かった点・後悔点・質問に答えます。</p>
+        <div class="menu-foot"><b>¥2,000〜¥3,000</b><button class="btn-pick" onclick="openModal('家づくり本音相談', 'パパ ¥3,000 / ママ ¥2,000')">質問する</button></div>
+      </div>
+      <div class="card menu-card">
+        <h3>照明・リンクプラス</h3>
+        <p>実際の明るさやスイッチ位置、スマホ連携を映しながら解説。</p>
+        <div class="menu-foot"><b>¥2,000〜¥3,000</b><button class="btn-pick" onclick="openModal('照明・リンクプラス相談', 'パパ ¥3,000 / ママ ¥2,000')">質問する</button></div>
+      </div>
+      <div class="card menu-card">
+        <h3>壁紙・クロス選び</h3>
+        <p>広い壁面の見え方や、汚れ・傷のつきやすさを実物で確認。</p>
+        <div class="menu-foot"><b>¥2,000〜¥3,000</b><button class="btn-pick" onclick="openModal('壁紙・クロス選び相談', 'パパ ¥3,000 / ママ ¥2,000')">質問する</button></div>
+      </div>
+      <div class="card menu-card">
+        <h3>外構・人工芝DIY</h3>
+        <p>100坪の庭や人工芝を映しながら、手順や費用を抑えるコツを共有。</p>
+        <div class="menu-foot"><b>¥3,000</b><button class="btn-pick" onclick="openModal('外構・人工芝DIY相談', 'パパ ¥3,000 / 30分')">質問する</button></div>
+      </div>
+      <div class="card menu-card">
+        <h3>打合せ・トラブル対策</h3>
+        <p>記録の残し方や不具合・交渉時の進め方を本音でお話しします。</p>
+        <div class="menu-foot"><b>¥3,000</b><button class="btn-pick" onclick="openModal('打合せ・トラブル対策相談', 'パパ ¥3,000 / 30分')">質問する</button></div>
+      </div>
+      <div class="card menu-card">
+        <h3>住宅資金・NISA/株</h3>
+        <p>ローンと両立する新NISA・株の基本や制度活用を気軽に相談。</p>
+        <div class="menu-foot"><b>¥3,000</b><button class="btn-pick" onclick="openModal('住宅資金・NISA/株相談', 'パパ ¥3,000 / 30分')">質問する</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>よくある質問</h2>
+    <details><summary>本当に見たい場所を何でも見せてもらえますか？</summary><p>個人情報やプライバシーに関わる部分を除き、ご希望の場所をできる限り映してお見せします。</p></details>
+    <details><summary>営業担当に相談したことが伝わりますか？</summary><p>伝わりません。営業報告や勧誘は一切ありません。</p></details>
+    <details><summary>相談側はカメラオフ（音声のみ）でも大丈夫ですか？</summary><p>大丈夫です。ご夫婦一緒の参加も歓迎します。</p></details>
+  </section>
+
+  <footer>
+    <div class="foot-in">
+      <strong>一条工務店 本音相談室</strong>（個人オーナーによる情報共有・相談サービス）<br>
+      ※メーカー公式ではありません。トラブル相談は個人の経験共有であり法的代理・法律事務は行いません。投資相談は制度・経験の共有であり投資助言・売買推奨を行うものではありません。
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" onclick="if(event.target.id==='modal') closeModal()">
+    <div class="modal-box">
+      <h3 id="mTitle" style="margin-bottom:4px;">相談の予約リクエスト</h3>
+      <div id="mMeta" style="color:#C58936; font-weight:bold; font-size:0.84rem; margin-bottom:12px;">パパ ¥3,000 / ママ ¥2,000</div>
+      <form onsubmit="event.preventDefault(); alert('予約リクエストを受け付けました！'); closeModal();">
+        <div class="field"><label>お名前（ニックネーム可）</label><input type="text" required placeholder="例：さとう" /></div>
+        <div class="field"><label>メールアドレス</label><input type="email" required placeholder="name@example.com" /></div>
+        <div class="field"><label>希望の担当</label><select><option>パパ（¥3,000）</option><option>ママ（¥2,000）</option><option>どちらでもよい</option></select></div>
+        <div class="field"><label>見たい場所・質問したいこと</label><textarea rows="2" placeholder="例：キッチン収納を見たい、人工芝DIYの費用を聞きたいなど"></textarea></div>
+        <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:12px;">
+          <button type="button" class="btn-sub" style="padding:7px 14px;" onclick="closeModal()">閉じる</button>
+          <button type="submit" class="btn-gold" style="padding:8px 16px;">送信する</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function openModal(t, m) {
+      document.getElementById("mTitle").textContent = t;
+      document.getElementById("mMeta").textContent = m;
+      document.getElementById("modal").classList.add("open");
+    }
+    function closeModal() {
+      document.getElementById("modal").classList.remove("open");
+    }
+  </script>
+</body>
+</html>
