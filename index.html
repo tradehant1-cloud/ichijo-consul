@@ -3,180 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>一条工務店 本音相談室 | 営業不在の30分オンライン相談</title>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #FCFBF8;
-      --card: #FFFFFF;
-      --mint: #EFF5F1;
-      --warm: #FDF6EC;
-      --green: #2E6F56;
-      --gold: #C58936;
-      --text: #262D2A;
-      --sub: #5F6B66;
-      --line: #E5E8E4;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Noto Sans JP', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
-    a { text-decoration: none; color: inherit; }
-
-    header { background: #FFF; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 50; }
-    .nav { max-width: 1020px; margin: 0 auto; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-    .logo { font-weight: 700; font-size: 1.15rem; color: var(--green); }
-    .logo small { font-size: 0.76rem; color: var(--sub); font-weight: 400; margin-left: 8px; }
-    .btn-green { background: var(--green); color: #FFF; border: none; padding: 9px 18px; border-radius: 7px; font-weight: 700; font-size: 0.85rem; cursor: pointer; }
-    .btn-gold { background: var(--gold); color: #FFF; border: none; padding: 12px 22px; border-radius: 8px; font-weight: 700; font-size: 0.9rem; cursor: pointer; }
-
-    .hero-bg { background: linear-gradient(180deg, #F2F8F4 0%, #FCFBF8 100%); border-bottom: 1px solid var(--line); }
-    .hero { max-width: 1020px; margin: 0 auto; padding: 48px 20px; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 32px; align-items: center; }
-    .badge { display: inline-block; background: #FFF; color: #9A6722; border: 1px solid #EBD5B3; font-size: 0.76rem; font-weight: 700; padding: 4px 12px; border-radius: 999px; margin-bottom: 12px; }
-    .hero h1 { font-size: clamp(1.7rem, 3.2vw, 2.35rem); line-height: 1.32; margin-bottom: 14px; }
-    .hero h1 span { color: var(--green); background: linear-gradient(transparent 62%, #D7ECE2 62%); }
-    .hero p { color: var(--sub); font-size: 0.92rem; margin-bottom: 22px; }
-    .hero-btns { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
-    .btn-white { background: #FFF; color: var(--green); border: 1px solid #CBE0D6; padding: 12px 18px; border-radius: 8px; font-weight: 700; font-size: 0.88rem; }
-    .metrics { display: flex; gap: 24px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 14px; font-size: 0.82rem; color: var(--sub); }
-    .metrics strong { color: var(--green); font-size: 1rem; margin-right: 4px; }
-    .hero-img { background: #FFF; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 12px 24px rgba(46,111,86,0.07); }
-    .hero-img img { width: 100%; height: 290px; object-fit: cover; display: block; }
-    .hero-cap { padding: 12px 16px; font-size: 0.82rem; color: var(--sub); }
-
-    section { padding: 52px 20px; max-width: 1020px; margin: 0 auto; }
-    h2 { font-size: 1.45rem; margin-bottom: 6px; }
-    .lead { color: var(--sub); font-size: 0.88rem; margin-bottom: 24px; }
-
-    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 22px; }
-    .card h3 { font-size: 1.05rem; margin-bottom: 6px; }
-    .card p { font-size: 0.85rem; color: var(--sub); }
-
-    /* Photo Placeholder */
-    .profile-head { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
-    .photo-slot {
-      width: 76px;
-      height: 76px;
-      border-radius: 50%;
-      background: var(--mint);
-      border: 2px dashed #A8C8B8;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      font-size: 0.68rem;
-      color: var(--green);
-      font-weight: 700;
-      flex-shrink: 0;
-      overflow: hidden;
-    }
-    .photo-slot.warm { background: var(--warm); border-color: #E3C18D; color: #9A6722; }
-    .photo-slot img { width: 100%; height: 100%; object-fit: cover; display: block; }
-
-    .pill-green { background: var(--mint); color: var(--green); font-weight: 700; padding: 4px 10px; border-radius: 6px; font-size: 0.82rem; display: inline-block; margin-top: 4px; }
-    .pill-gold { background: var(--warm); color: #9A6722; font-weight: 700; padding: 4px 10px; border-radius: 6px; font-size: 0.82rem; display: inline-block; margin-top: 4px; }
-
-    ul.list { list-style: none; margin: 12px 0 18px; font-size: 0.85rem; }
-    ul.list li { padding-left: 16px; position: relative; margin-bottom: 6px; }
-    ul.list li::before { content: '・'; position: absolute; left: 0; color: var(--green); font-weight: 700; }
-
-    .menu-foot { border-top: 1px solid var(--line); padding-top: 12px; margin-top: 12px; display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; }
-    .btn-pick { background: var(--mint); color: var(--green); border: 1px solid #C8DFD4; padding: 6px 12px; border-radius: 6px; font-weight: 700; font-size: 0.8rem; cursor: pointer; }
-
-    details { background: #FFF; border: 1px solid var(--line); border-radius: 8px; padding: 14px 18px; margin-bottom: 10px; }
-    summary { font-weight: 700; cursor: pointer; font-size: 0.9rem; }
-    details p { margin-top: 8px; font-size: 0.85rem; color: var(--sub); }
-
-    footer { background: #F3F5F3; border-top: 1px solid var(--line); padding: 26px 20px; font-size: 0.76rem; color: var(--sub); }
-    .foot-in { max-width: 1020px; margin: 0 auto; }
-
-    .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.45); align-items: center; justify-content: center; padding: 16px; z-index: 100; }
-    .modal.open { display: flex; }
-    .modal-box { background: #FFF; border-radius: 12px; max-width: 420px; width: 100%; padding: 22px; border-top: 4px solid var(--green); }
-    .field { margin-bottom: 12px; }
-    .field label { display: block; font-size: 0.78rem; font-weight: 700; margin-bottom: 4px; }
-    .field input, .field select, .field textarea { width: 100%; padding: 8px; border: 1px solid var(--line); border-radius: 6px; font-family: inherit; font-size: 0.86rem; }
-
-    @media (max-width: 780px) {
-      .hero, .grid-2, .grid-3 { grid-template-columns: 1fr; }
-      .logo small { display: none; }
-    }
-  </style>
+  <title>一条工務店 本音相談室</title>
 </head>
-<body>
-
-  <header>
-    <div class="nav">
-      <div class="logo">一条工務店 本音相談室 <small>営業不在の30分相談</small></div>
-      <button class="btn-green" onclick="openModal('30分オンライン相談', 'パパ ¥3,000 / ママ ¥2,000')">予約する</button>
-    </div>
-  </header>
-
-  <div class="hero-bg">
-    <div class="hero">
-      <div>
-        <div class="badge">営業同席なし・完全1対1</div>
-        <h1>入居宅訪問では聞けない<span>「本音」</span>を、30分で。</h1>
-        <p>営業がいないから遠慮なく聞けます。実際に建てて暮らす施主が、画面越しに家や庭を見せながら本音でお答えします。</p>
-        <div class="hero-btns">
-          <button class="btn-gold" onclick="openModal('30分オンライン相談', 'パパ ¥3,000 / ママ ¥2,000')">30分相談を予約する</button>
-          <a href="#menu" class="btn-white">相談メニューを見る</a>
-        </div>
-        <div class="metrics">
-          <div><strong>¥2,000〜¥3,000</strong>/ 30分</div>
-          <div><strong>営業報告なし</strong>完全プライベート</div>
-          <div><strong>実物ライブ</strong>室内・外構を映します</div>
-        </div>
-      </div>
-      <div class="hero-img">
-        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1000&q=80" alt="明るいリビングのイメージ" />
-        <div class="hero-cap">見たい場所をリクエストOK。リアルな暮らしをお見せします。</div>
-      </div>
-    </div>
-  </div>
-
-  <section>
-    <h2>相談できる2人</h2>
-    <p class="lead">聞きたい内容に合わせてお選びください（顔写真はあとから追加できます）。</p>
-    <div class="grid-2">
-      <div class="card" style="border-top: 4px solid var(--green);">
-        <div class="profile-head">
-          <!-- 顔写真を入れる場合は下の div を <img src="パパの写真URL" alt="パパ"> に差し替え -->
-          <div class="photo-slot">パパ写真<br>（後日追加）</div>
-          <div>
-            <h3>パパ担当</h3>
-            <p style="font-size:0.78rem;">FP資格 / 100坪外構DIY / 契約・交渉経験</p>
-            <span class="pill-green">¥3,000 / 30分</span>
-          </div>
-        </div>
-        <ul class="list">
-          <li>オプション・照明・リンクプラスの本音</li>
-          <li>100万円超の外構・人工芝DIYの進め方</li>
-          <li>打合せ記録の残し方・トラブル回避のコツ</li>
-        </ul>
-        <button class="btn-green" style="width:100%; padding:11px;" onclick="openModal('パパ担当 相談（30分）', '¥3,000 / 30分')">パパで予約する</button>
-      </div>
-
-      <div class="card" style="border-top: 4px solid var(--gold);">
-        <div class="profile-head">
-          <!-- 顔写真を入れる場合は下の div を <img src="ママの写真URL" alt="ママ"> に差し替え -->
-          <div class="photo-slot warm">ママ写真<br>（後日追加）</div>
-          <div>
-            <h3>ママ担当</h3>
-            <p style="font-size:0.78rem;">子育て世帯 / 家事・掃除・住み心地視点</p>
-            <span class="pill-gold">¥2,000 / 30分</span>
-          </div>
-        </div>
-        <ul class="list">
-          <li>キッチン・洗面・収納のリアルな使い勝手</li>
-          <li>日々の掃除のしやすさ・汚れの目立ち方</li>
-          <li>まずは気軽に家の中を見てみたい方向け</li>
-        </ul>
-        <button class="btn-gold" style="width:100%; padding:11px;" onclick="openModal('ママ担当 相談（30分）', '¥2,000 / 30分')">ママで予約する</button>
-      </div>
-    </div>
-  </section>
-
-  <section id="menu" style="padding-top: 8px;">
-    <h2>相談メニュー（各30分）</h2>
-    <p class="lead
+<body style="background:#FCFBF8; color:#262D2A; font-family:sans-serif; padding:24px; line-height:1.7;">
+  <h1 style="color:#2E6F56;">一条工務店 本音相談室</h1>
+  <p>営業同席なし・完全1対1の30分オンライン相談</p>
+  <hr style="margin:20px 0;">
+  <h2>相談できる2人</h2>
+  <p><strong>パパ担当（¥3,000 / 30分）</strong>：仕様・照明・外構DIY・契約/トラブル経験</p>
+  <p><strong>ママ担当（¥2,000 / 30分）</strong>：暮らし・家事・掃除のリアルな感想</p>
+  <hr style="margin:20px 0;">
+  <h2>相談メニュー（各30分）</h2>
+  <ul>
+    <li>家づくり本音相談（¥2,000〜¥3,000）</li>
+    <li>照明・リンクプラス相談（¥2,000〜¥3,000）</li>
+    <li>壁紙・クロス選び相談（¥2,000〜¥3,000）</li>
+    <li>外構・人工芝DIY相談（¥3,000）</li>
+    <li>打合せ・トラブル対策相談（¥3,000）</li>
+    <li>住宅資金・NISA/株相談（¥3,000）</li>
+  </ul>
+</body>
+</html>
