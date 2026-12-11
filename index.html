@@ -6,6 +6,7 @@
   <title>一条工務店 リアル公開相談室 | 一条の家 全部見せます</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       font-family: "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
       background: #D6D1C4;
@@ -17,7 +18,7 @@
     header {
       background: #1B4736;
       color: #FFFFFF;
-      padding: 14px 20px;
+      padding: 12px 20px;
       position: sticky;
       top: 0;
       z-index: 20;
@@ -29,17 +30,48 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 12px;
     }
-    .brand { font-weight: bold; font-size: 1.15rem; color: #FFFFFF; letter-spacing: 0.03em; }
+    .brand { font-weight: bold; font-size: 1.12rem; color: #FFFFFF; letter-spacing: 0.03em; }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 0.85rem;
+      font-weight: bold;
+    }
+    .nav-links a.link-item {
+      color: #E2ECE7;
+      transition: opacity 0.2s;
+    }
+    .nav-links a.link-item:hover {
+      opacity: 0.8;
+      text-decoration: underline;
+    }
+    .insta-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      color: #FFFFFF;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+    }
+    .insta-link:hover {
+      background: rgba(255, 255, 255, 0.24);
+    }
 
     .btn-header {
       background: #D99B3C;
       color: #FFFFFF;
-      padding: 8px 18px;
+      padding: 8px 16px;
       border-radius: 6px;
       font-weight: bold;
       font-size: 0.85rem;
       box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+      white-space: nowrap;
     }
     .btn-green {
       background: #235843;
@@ -220,6 +252,9 @@
     @media (max-width: 760px) {
       .hero, .grid-2, .grid-3 { grid-template-columns: 1fr; }
       .hero h1 { font-size: 1.85rem; }
+      .nav { flex-wrap: wrap; }
+      .brand { font-size: 1rem; }
+      .nav-links { gap: 10px; font-size: 0.78rem; }
     }
   </style>
 </head>
@@ -228,7 +263,16 @@
   <header>
     <div class="nav">
       <div class="brand">一条工務店 リアル公開相談室</div>
-      <a href="#staff" class="btn-header">予約する</a>
+      <div class="nav-links">
+        <a href="#menu" class="link-item">相談テーマ</a>
+        <a href="#faq" class="link-item">よくある質問</a>
+        <!-- ↓ご自身のInstagramアカウントURLに書き換えてください -->
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="insta-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          Instagram
+        </a>
+        <a href="#staff" class="btn-header">予約する</a>
+      </div>
     </div>
   </header>
 
@@ -346,7 +390,7 @@
     </div>
   </div>
 
-  <div class="band-mint">
+  <div class="band-mint" id="faq">
     <div class="inner">
       <h2>よくある質問</h2>
       <details><summary>無料になる条件は？</summary><p>展示場への来場前・担当営業がついていない方で、当方の「紹介制度」をご利用いただける場合は無料です。</p></details>
