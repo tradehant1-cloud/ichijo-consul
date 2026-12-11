@@ -183,6 +183,12 @@
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
     }
 
+    .house-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 22px;
+      align-items: center;
+    }
     .house-box {
       background: #FAF8F5;
       border: 1px solid #B8B2A6;
@@ -190,25 +196,32 @@
       padding: 24px;
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
     }
-    .spec-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 14px;
-    }
-    .spec-tag {
-      background: #E8F0EC;
-      color: #1B4736;
-      border: 1px solid #9EB8AA;
-      padding: 4px 12px;
-      border-radius: 6px;
-      font-size: 0.82rem;
-      font-weight: bold;
-    }
     .house-desc {
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       color: #2A332F;
-      line-height: 1.8;
+      line-height: 1.85;
+    }
+    .house-desc p + p {
+      margin-top: 12px;
+    }
+    .house-photo {
+      background: #FAF8F5;
+      border: 1px solid #B8B2A6;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+    .house-photo img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+    .house-photo div {
+      padding: 10px 14px;
+      font-size: 0.8rem;
+      color: #3B4540;
+      background: #FAF8F5;
     }
 
     .card-top { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
@@ -264,7 +277,7 @@
     .foot-in { max-width: 940px; margin: 0 auto; }
 
     @media (max-width: 760px) {
-      .hero, .grid-2, .grid-3 { grid-template-columns: 1fr; }
+      .hero, .house-grid, .grid-2, .grid-3 { grid-template-columns: 1fr; }
       .hero h1 { font-size: 1.85rem; }
       .nav { flex-wrap: wrap; }
       .brand { font-size: 1rem; }
@@ -314,18 +327,18 @@
   <div class="band-base">
     <div class="inner">
       <h2>相談で見られる一条の家はこちら</h2>
-      <div class="house-box">
-        <div class="spec-tags">
-          <span class="spec-tag">i-cube</span>
-          <span class="spec-tag">33坪</span>
-          <span class="spec-tag">土地100坪</span>
-          <span class="spec-tag">4人家族（子7歳・5歳）</span>
-          <span class="spec-tag">太陽光13kW・蓄電池7kW</span>
-          <span class="spec-tag">照明リンクプラス</span>
+      <div class="house-grid">
+        <div class="house-box">
+          <div class="house-desc">
+            <p>i-cube・33坪・100坪の土地に、7歳と5歳の子どもを含む4人家族で暮らしています。太陽光13kW・蓄電池7kWや照明リンクプラスも採用しました。</p>
+            <p>我が家は移住と家づくりを同時に行いました。正直・・・移住も家づくりも後悔してる部分があります。だからこそ、これから家づくりをされるみなさんの同じような後悔が少しでもなくせるようにお手伝いできたらと思っています。</p>
+          </div>
         </div>
-        <p class="house-desc">
-          我が家は移住と家づくりを同時に行いました。正直・・・移住も家づくりも後悔してる部分があります。だからこそ、これから家づくりをされるみなさんの同じような後悔が少しでもなくせるようにお手伝いできたらと思っています。
-        </p>
+        <div class="house-photo">
+          <!-- ↓ご自身の家の写真URLに差し替えてください -->
+          <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80" alt="相談で見られる一条の家の写真" />
+          <div>i-cube・33坪・土地100坪の住まい（写真差し替え可）</div>
+        </div>
       </div>
     </div>
   </div>
