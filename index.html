@@ -182,20 +182,35 @@
       padding: 22px;
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
     }
-    .highlight-card {
+
+    /* 我が家の紹介ボックス用 */
+    .house-box {
       background: #FAF8F5;
-      border: 2px solid #7CA18E;
+      border: 1px solid #B8B2A6;
       border-radius: 12px;
-      padding: 20px;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+      padding: 24px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
     }
-    .highlight-card.warm {
-      background: #FAF8F5;
-      border-color: #C58936;
+    .spec-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
     }
-    .highlight-card h3 { font-size: 1.05rem; margin-bottom: 8px; color: #1B4736; }
-    .highlight-card.warm h3 { color: #8A5516; }
-    .highlight-card p { font-size: 0.86rem; color: #333D38; }
+    .spec-tag {
+      background: #E8F0EC;
+      color: #1B4736;
+      border: 1px solid #9EB8AA;
+      padding: 4px 12px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: bold;
+    }
+    .house-desc {
+      font-size: 0.9rem;
+      color: #2A332F;
+      line-height: 1.75;
+    }
 
     .card-top { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
 
@@ -266,7 +281,6 @@
       <div class="nav-links">
         <a href="#menu" class="link-item">相談テーマ</a>
         <a href="#faq" class="link-item">よくある質問</a>
-        <!-- ↓ご自身のInstagramアカウントURLに書き換えてください -->
         <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="insta-link">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
           Instagram
@@ -281,7 +295,7 @@
       <div>
         <div class="tag">30分 ZOOMでお家見学</div>
         <h1>一条の家 全部見せます。</h1>
-        <p>画面越しに一条の家の見たい所をリクエスト<br>気になる費用、電気代や体感などなんでも質問して</p>
+        <p>画面越しに一条の家の見たい所をリクエスト<br>電気代などの費用もチェック</p>
         <div class="free-banner">
           <strong>【特典】一条工務店の「紹介制度」利用なら無料（0円）！</strong><br>
           ※展示場来場前の方が対象。
@@ -298,21 +312,23 @@
     </div>
   </div>
 
+  <!-- ★ここを我が家の紹介セクションに変更 -->
   <div class="band-base">
     <div class="inner">
-      <div class="grid-3">
-        <div class="highlight-card warm">
-          <h3>1. 後悔ポイントを公開</h3>
-          <p>間取り・オプション・照明・収納など、住んでわかった失敗箇所を実物でお見せします。</p>
+      <h2>お見せする我が家について</h2>
+      <p class="lead">子育て世帯のリアルな住まいと、家づくり計画のこだわり</p>
+      <div class="house-box">
+        <div class="spec-tags">
+          <span class="spec-tag">【商品】グラン・スマート（仮）</span>
+          <span class="spec-tag">【延床】〇〇坪・〇〇LDK</span>
+          <span class="spec-tag">【土地】約100坪（外構・人工芝DIY）</span>
+          <span class="spec-tag">【家族】夫婦＋子ども（子育て世帯）</span>
+          <span class="spec-tag">【設備】太陽光・蓄電池 / リンクプラス</span>
         </div>
-        <div class="highlight-card">
-          <h3>2. 生データをそのまま公開</h3>
-          <p>オプション費用、電気代・売電実績、外構DIYの実費などリアルな数字をお見せします。</p>
-        </div>
-        <div class="highlight-card">
-          <h3>3. 見たい所を何でも案内</h3>
-          <p>完全1対1で気遣い不要。収納の中や細かい使い勝手もリクエスト通りにご案内します。</p>
-        </div>
+        <p class="house-desc">
+          「無理のない資金計画で、家事ラク＆快適さを両立する」をテーマに計画した我が家です。<br>
+          間取り・照明・オプションはとことん比較検討し、100坪の庭や人工芝はDIYでコストを抑えました。Zoomでは完成した綺麗な状態だけでなく、実際に住んで感じた後悔ポイントまで隠さずお見せします。
+        </p>
       </div>
     </div>
   </div>
