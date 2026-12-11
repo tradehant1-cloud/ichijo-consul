@@ -4,346 +4,467 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>一条工務店 リアル公開相談室 | 30分ZOOMお家見学</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
-      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
-      background: #E6E2D8;
-      color: #1D2421;
-      line-height: 1.75;
+      font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      background: #F8F7F4;
+      color: #242725;
+      line-height: 1.85;
+      letter-spacing: 0.03em;
+      -webkit-font-smoothing: antialiased;
     }
     a { color: inherit; text-decoration: none; }
 
+    /* 見出し用明朝体 */
+    .serif {
+      font-family: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+    }
+    .en-label {
+      display: block;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      color: #8C6D46;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    /* ヘッダー */
     header {
-      background: #173E2F;
-      color: #FFFFFF;
-      padding: 13px 20px;
+      background: rgba(248, 247, 244, 0.94);
+      backdrop-filter: blur(8px);
+      color: #1D201E;
+      padding: 16px 24px;
       position: sticky;
       top: 0;
       z-index: 20;
-      border-bottom: 1px solid rgba(255,255,255,0.12);
+      border-bottom: 1px solid #E2DFD7;
     }
     .nav {
-      max-width: 960px;
+      max-width: 1020px;
       margin: 0 auto;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 14px;
+      gap: 16px;
     }
     .brand {
-      font-weight: 700;
-      font-size: 1.08rem;
-      color: #FFFFFF;
-      letter-spacing: 0.04em;
+      font-family: "Shippori Mincho", serif;
+      font-weight: 600;
+      font-size: 1.15rem;
+      color: #1A1D1B;
+      letter-spacing: 0.08em;
     }
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 18px;
-      font-size: 0.84rem;
-      font-weight: 600;
+      gap: 24px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: #4A4E4B;
     }
     .nav-links a.link-item {
-      color: #E3ECE8;
-      transition: opacity 0.2s;
+      transition: color 0.25s;
     }
     .nav-links a.link-item:hover {
-      opacity: 0.75;
+      color: #8C6D46;
     }
     .insta-link {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: rgba(255, 255, 255, 0.1);
-      border: 1px solid rgba(255, 255, 255, 0.28);
-      color: #FFFFFF;
-      padding: 6px 12px;
-      border-radius: 4px;
-      font-size: 0.8rem;
-      transition: background 0.2s;
+      color: #4A4E4B;
+      font-size: 0.82rem;
+      transition: color 0.25s;
     }
     .insta-link:hover {
-      background: rgba(255, 255, 255, 0.18);
+      color: #8C6D46;
     }
 
+    /* ボタン類 */
     .btn-header {
-      background: #C88A2E;
+      background: #1E2421;
       color: #FFFFFF;
-      padding: 8px 16px;
-      border-radius: 4px;
-      font-weight: 700;
-      font-size: 0.84rem;
+      padding: 9px 20px;
+      border-radius: 2px;
+      font-weight: 500;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
       white-space: nowrap;
-      transition: background 0.2s;
+      transition: background 0.25s;
     }
-    .btn-header:hover { background: #B37924; }
+    .btn-header:hover { background: #37403B; }
 
-    .btn-green {
-      background: #1E4E3B;
+    .btn-primary {
+      background: #1E2421;
       color: #FFFFFF;
-      border: none;
-      padding: 13px 18px;
-      border-radius: 6px;
-      font-weight: 700;
-      font-size: 0.9rem;
-      cursor: pointer;
-      transition: background 0.2s;
-    }
-    .btn-green:hover { background: #163C2D; }
-
-    .btn-gold {
-      background: #C28429;
-      color: #FFFFFF;
-      border: none;
-      padding: 14px 24px;
-      border-radius: 6px;
-      font-weight: 700;
-      font-size: 0.94rem;
-      cursor: pointer;
-      display: inline-block;
-      transition: background 0.2s;
-    }
-    .btn-gold:hover { background: #AB721F; }
-
-    .btn-sub {
-      background: #FCFBF8;
-      color: #173E2F;
-      border: 1.5px solid #1E4E3B;
-      padding: 12px 18px;
-      border-radius: 6px;
-      font-weight: 700;
+      border: 1px solid #1E2421;
+      padding: 15px 30px;
+      border-radius: 2px;
+      font-weight: 500;
       font-size: 0.88rem;
+      letter-spacing: 0.08em;
+      cursor: pointer;
       display: inline-block;
-      transition: background 0.2s;
+      text-align: center;
+      transition: all 0.25s;
     }
-    .btn-sub:hover { background: #EFF4F1; }
+    .btn-primary:hover {
+      background: #363F3A;
+      border-color: #363F3A;
+    }
 
+    .btn-bronze {
+      background: #8C6D46;
+      color: #FFFFFF;
+      border: 1px solid #8C6D46;
+      padding: 15px 30px;
+      border-radius: 2px;
+      font-weight: 500;
+      font-size: 0.88rem;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      display: inline-block;
+      text-align: center;
+      transition: all 0.25s;
+    }
+    .btn-bronze:hover {
+      background: #755A38;
+      border-color: #755A38;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #1E2421;
+      border: 1px solid #B8B3A8;
+      padding: 14px 26px;
+      border-radius: 2px;
+      font-weight: 500;
+      font-size: 0.86rem;
+      letter-spacing: 0.06em;
+      display: inline-block;
+      transition: all 0.25s;
+    }
+    .btn-outline:hover {
+      border-color: #1E2421;
+      background: #FFFFFF;
+    }
+
+    /* ファーストビュー */
     .hero-wrap {
-      background: linear-gradient(135deg, #CADAD1 0%, #E7DEC9 100%);
-      border-bottom: 1px solid #B5C2B9;
-      padding: 52px 20px;
+      background: #F2EFE9;
+      border-bottom: 1px solid #E2DFD7;
+      padding: 72px 24px;
     }
     .hero {
-      max-width: 960px;
+      max-width: 1020px;
       margin: 0 auto;
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 32px;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 48px;
       align-items: center;
     }
     .tag {
       display: inline-block;
-      background: #FCFBF8;
-      color: #173E2F;
-      border: 1px solid #9CB0A4;
-      padding: 4px 12px;
-      border-radius: 4px;
-      font-size: 0.76rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      margin-bottom: 14px;
+      color: #8C6D46;
+      border-bottom: 1px solid #8C6D46;
+      padding-bottom: 3px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      margin-bottom: 20px;
     }
     .hero h1 {
-      font-size: 2.35rem;
-      line-height: 1.32;
-      margin-bottom: 14px;
-      color: #15382B;
-      letter-spacing: -0.01em;
+      font-family: "Shippori Mincho", serif;
+      font-size: 2.55rem;
+      font-weight: 600;
+      line-height: 1.38;
+      margin-bottom: 18px;
+      color: #181B19;
+      letter-spacing: 0.05em;
     }
     .hero p {
-      color: #2B3430;
-      font-size: 0.95rem;
-      font-weight: 500;
-      margin-bottom: 18px;
+      color: #4D524E;
+      font-size: 0.94rem;
+      font-weight: 400;
+      margin-bottom: 26px;
+      line-height: 1.9;
     }
 
     .free-banner {
-      background: #FFF9EE;
-      border: 1px solid #D8A452;
-      border-left: 4px solid #B8791E;
-      border-radius: 4px;
-      padding: 12px 14px;
-      margin-bottom: 22px;
-      font-size: 0.85rem;
+      background: #FFFFFF;
+      border: 1px solid #DDD7CB;
+      border-left: 3px solid #8C6D46;
+      padding: 14px 18px;
+      margin-bottom: 28px;
+      font-size: 0.84rem;
+      color: #454946;
     }
-    .free-banner strong { color: #875511; font-size: 0.9rem; }
-    .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+    .free-banner strong {
+      color: #1E2421;
+      font-weight: 700;
+      font-size: 0.9rem;
+      display: block;
+      margin-bottom: 2px;
+    }
+    .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
 
     .hero-photo {
-      background: #FCFBF8;
-      border: 1px solid #B6C2BA;
-      border-radius: 8px;
-      overflow: hidden;
-      box-shadow: 0 8px 20px rgba(20, 38, 30, 0.08);
+      background: #FFFFFF;
+      padding: 12px;
+      border: 1px solid #E2DFD7;
+      box-shadow: 0 14px 34px rgba(24, 27, 25, 0.06);
     }
-    .hero-photo img { width: 100%; height: 245px; object-fit: cover; display: block; }
+    .hero-photo img { width: 100%; height: 290px; object-fit: cover; display: block; }
     .hero-photo div {
-      padding: 11px 14px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: #173E2F;
-      background: #FCFBF8;
-      border-top: 1px solid #E4E1D8;
+      padding: 12px 4px 2px;
+      font-size: 0.78rem;
+      color: #5C615D;
+      letter-spacing: 0.04em;
     }
 
-    .band-base { background: #EAE6DC; border-bottom: 1px solid #CFC9BC; }
-    .band-warm { background: #E3D1BA; border-bottom: 1px solid #C8B49A; }
-    .band-mint { background: #CADAD0; border-bottom: 1px solid #AEBFB4; }
+    /* セクション共通 */
+    .sec-light { background: #F8F7F4; border-bottom: 1px solid #E6E3DC; }
+    .sec-stone { background: #F1EFEA; border-bottom: 1px solid #E2DFD7; }
 
-    .inner { max-width: 960px; margin: 0 auto; padding: 52px 20px; }
+    .inner { max-width: 1020px; margin: 0 auto; padding: 76px 24px; }
+    .sec-head { margin-bottom: 36px; }
     h2 {
-      font-size: 1.38rem;
-      margin-bottom: 20px;
-      color: #15382B;
-      border-left: 4px solid #1E4E3B;
-      padding-left: 12px;
-      letter-spacing: 0.02em;
+      font-family: "Shippori Mincho", serif;
+      font-size: 1.65rem;
+      font-weight: 600;
+      color: #181B19;
+      letter-spacing: 0.06em;
     }
     .lead {
-      color: #3B4540;
+      color: #555A56;
       font-size: 0.88rem;
-      margin-top: -12px;
-      margin-bottom: 22px;
-      padding-left: 16px;
+      margin-top: 8px;
     }
 
-    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 
-    .card {
-      background: #FCFBF8;
-      border: 1px solid #C7C1B4;
-      border-radius: 8px;
-      padding: 22px;
-      box-shadow: 0 3px 10px rgba(20, 38, 30, 0.04);
-    }
-
+    /* 我が家の紹介 */
     .house-grid {
       display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 24px;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 36px;
       align-items: center;
     }
     .house-box {
-      background: #FCFBF8;
-      border: 1px solid #C7C1B4;
-      border-radius: 8px;
-      padding: 24px;
-      box-shadow: 0 3px 10px rgba(20, 38, 30, 0.04);
+      background: #FFFFFF;
+      border: 1px solid #E2DFD7;
+      padding: 34px;
     }
     .house-desc {
-      font-size: 0.92rem;
-      color: #252E2A;
-      line-height: 1.85;
+      font-size: 0.94rem;
+      color: #2C302D;
+      line-height: 2.0;
     }
     .house-photo {
-      background: #FCFBF8;
-      border: 1px solid #C7C1B4;
-      border-radius: 8px;
-      overflow: hidden;
-      box-shadow: 0 3px 10px rgba(20, 38, 30, 0.05);
+      background: #FFFFFF;
+      padding: 12px;
+      border: 1px solid #E2DFD7;
+      box-shadow: 0 10px 28px rgba(24, 27, 25, 0.05);
     }
     .house-photo img {
       width: 100%;
-      height: 220px;
+      height: 245px;
       object-fit: cover;
       display: block;
     }
     .house-photo div {
-      padding: 10px 14px;
-      font-size: 0.8rem;
-      color: #38423D;
-      background: #FCFBF8;
-      border-top: 1px solid #E4E1D8;
+      padding: 12px 4px 2px;
+      font-size: 0.78rem;
+      color: #5C615D;
     }
 
-    .card-top { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+    /* テーマカード */
+    .menu-card {
+      background: #FFFFFF;
+      border: 1px solid #E2DFD7;
+      padding: 26px 24px;
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .menu-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(24, 27, 25, 0.05);
+    }
+    .menu-num {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 1.1rem;
+      color: #8C6D46;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      margin-bottom: 6px;
+      display: block;
+    }
+    .menu-card h3 {
+      font-family: "Shippori Mincho", serif;
+      font-size: 1.08rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #181B19;
+    }
+    .menu-card p {
+      font-size: 0.84rem;
+      color: #555A56;
+      line-height: 1.8;
+    }
 
+    /* プランカード */
+    .plan-card {
+      background: #FFFFFF;
+      border: 1px solid #DDD7CB;
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #ECE9E2;
+      margin-bottom: 20px;
+    }
     .avatar {
-      width: 60px;
-      height: 60px;
+      width: 62px;
+      height: 62px;
       border-radius: 50%;
-      background: #DCE8E1;
-      border: 1.5px solid #1E4E3B;
+      background: #EFECE6;
+      border: 1px solid #C9C2B4;
       display: flex;
       align-items: center;
       justify-content: center;
-      text-align: center;
-      font-size: 0.72rem;
-      font-weight: 700;
-      color: #173E2F;
+      font-family: "Cormorant Garamond", serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: #2C302D;
       flex-shrink: 0;
       overflow: hidden;
     }
     .avatar.mama {
-      background: #F4E4CE;
-      border-color: #B06D19;
-      color: #875511;
+      background: #F5EFE6;
+      border-color: #C4A984;
+      color: #7A5C38;
     }
     .avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
-    .price {
-      display: inline-block;
-      margin-top: 6px;
-      padding: 3px 10px;
-      border-radius: 4px;
-      font-size: 0.8rem;
-      font-weight: 700;
+    .plan-title {
+      font-family: "Shippori Mincho", serif;
+      font-size: 1.18rem;
+      font-weight: 600;
+      color: #181B19;
     }
-    .price.papa { background: #1E4E3B; color: #FFFFFF; }
-    .price.mama { background: #B06D19; color: #FFFFFF; }
+    .plan-sub {
+      font-size: 0.78rem;
+      color: #666B67;
+      margin-top: 2px;
+    }
+    .price-row {
+      margin-bottom: 18px;
+    }
+    .price-val {
+      font-family: "Shippori Mincho", serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #181B19;
+    }
+    .price-note {
+      display: inline-block;
+      margin-left: 8px;
+      font-size: 0.78rem;
+      color: #8C6D46;
+      background: #F7F3EC;
+      border: 1px solid #E0D3BF;
+      padding: 2px 10px;
+    }
 
-    ul.points { list-style: none; margin: 14px 0 18px; font-size: 0.86rem; }
+    ul.points { list-style: none; margin-bottom: 26px; font-size: 0.86rem; }
     ul.points li {
-      padding-left: 16px;
+      padding-left: 18px;
       position: relative;
-      margin-bottom: 7px;
-      color: #262F2B;
+      margin-bottom: 10px;
+      color: #363A37;
     }
     ul.points li::before {
-      content: "・";
+      content: "—";
       position: absolute;
-      left: 2px;
-      color: #1E4E3B;
-      font-weight: 700;
+      left: 0;
+      color: #8C6D46;
     }
 
-    .menu-card { border-top: 3px solid #1E4E3B; }
-    .menu-card h3 { font-size: 0.98rem; margin-bottom: 6px; color: #15382B; }
-    .menu-card p { font-size: 0.84rem; color: #3B4540; }
-
+    /* FAQ */
     details {
-      background: #FCFBF8;
-      border: 1px solid #AEBFB4;
-      border-radius: 6px;
-      padding: 14px 18px;
-      margin-bottom: 10px;
+      background: #FFFFFF;
+      border: 1px solid #E2DFD7;
+      padding: 18px 22px;
+      margin-bottom: 12px;
     }
-    summary { font-weight: 700; cursor: pointer; font-size: 0.9rem; color: #15382B; }
+    summary {
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.92rem;
+      color: #181B19;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: "+";
+      font-family: "Cormorant Garamond", serif;
+      font-size: 1.3rem;
+      color: #8C6D46;
+    }
+    details[open] summary::after {
+      content: "−";
+    }
     details p {
-      margin-top: 10px;
-      font-size: 0.85rem;
-      color: #333D38;
-      border-top: 1px solid #E2E8E4;
-      padding-top: 10px;
+      margin-top: 14px;
+      font-size: 0.86rem;
+      color: #4D524E;
+      border-top: 1px solid #EFECE6;
+      padding-top: 14px;
+      line-height: 1.85;
     }
 
+    /* フッター */
     footer {
-      background: #173E2F;
-      color: #D4E3DA;
-      padding: 28px 20px;
-      font-size: 0.78rem;
+      background: #1A1D1B;
+      color: #B4B8B5;
+      padding: 40px 24px;
+      font-size: 0.76rem;
     }
-    .foot-in { max-width: 960px; margin: 0 auto; line-height: 1.8; }
+    .foot-in { max-width: 1020px; margin: 0 auto; line-height: 1.9; }
+    .foot-brand {
+      font-family: "Shippori Mincho", serif;
+      color: #FFFFFF;
+      font-size: 0.98rem;
+      letter-spacing: 0.08em;
+      display: block;
+      margin-bottom: 8px;
+    }
 
     @media (max-width: 760px) {
       .hero, .house-grid, .grid-2, .grid-3 { grid-template-columns: 1fr; }
-      .hero h1 { font-size: 1.85rem; }
+      .hero-wrap { padding: 48px 20px; }
+      .hero h1 { font-size: 1.95rem; }
+      .inner { padding: 54px 20px; }
       .nav { flex-wrap: wrap; }
       .brand { font-size: 1rem; }
-      .nav-links { gap: 10px; font-size: 0.78rem; }
+      .nav-links { gap: 12px; font-size: 0.78rem; }
     }
   </style>
 </head>
@@ -354,9 +475,10 @@
       <div class="brand">一条工務店 リアル公開相談室</div>
       <div class="nav-links">
         <a href="#menu" class="link-item">相談テーマ</a>
+        <a href="#staff" class="link-item">相談プラン</a>
         <a href="#faq" class="link-item">よくある質問</a>
         <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="insta-link">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
           Instagram
         </a>
         <a href="#staff" class="btn-header">予約する</a>
@@ -367,28 +489,31 @@
   <div class="hero-wrap">
     <div class="hero">
       <div>
-        <div class="tag">30分 ZOOMお家見学</div>
+        <div class="tag">30 MIN ZOOM HOUSE TOUR</div>
         <h1>一条の家 全部見せます。</h1>
         <p>画面越しに一条の家の見たい所をリクエスト<br>電気代などの費用もチェック</p>
         <div class="free-banner">
-          <strong>【特典】一条工務店の「紹介制度」利用なら無料（0円）</strong><br>
-          ※展示場来場前の方が対象です。
+          <strong>一条工務店の「紹介制度」ご利用で相談料無料（0円）</strong>
+          ※展示場ご来場前の方が対象となります。
         </div>
         <div class="hero-btns">
-          <a href="#staff" class="btn-gold">予約枠を見る</a>
-          <a href="#menu" class="btn-sub">相談テーマを見る</a>
+          <a href="#staff" class="btn-primary">予約枠を確認する</a>
+          <a href="#menu" class="btn-outline">相談テーマを見る</a>
         </div>
       </div>
       <div class="hero-photo">
         <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=900&q=80" alt="リビングのイメージ" />
-        <div>後悔ポイントやリアルな費用データを公開</div>
+        <div>後悔ポイントやリアルな費用データをそのまま公開</div>
       </div>
     </div>
   </div>
 
-  <div class="band-base">
+  <div class="sec-light">
     <div class="inner">
-      <h2>相談で見られる一条の家はこちら</h2>
+      <div class="sec-head">
+        <span class="en-label">OUR HOME</span>
+        <h2>相談で見られる一条の家はこちら</h2>
+      </div>
       <div class="house-grid">
         <div class="house-box">
           <p class="house-desc">
@@ -404,32 +529,41 @@
     </div>
   </div>
 
-  <div class="band-warm" id="menu">
+  <div class="sec-stone" id="menu">
     <div class="inner">
-      <h2>相談できるテーマ例</h2>
-      <p class="lead">30分の枠内で、気になるテーマを自由に組み合わせてリクエストいただけます。</p>
+      <div class="sec-head">
+        <span class="en-label">CONSULTATION THEMES</span>
+        <h2>相談できるテーマ例</h2>
+        <p class="lead">30分の枠内で、気になるテーマを自由に組み合わせてリクエストいただけます。</p>
+      </div>
       <div class="grid-3">
         <div class="card menu-card">
+          <span class="menu-num">01</span>
           <h3>後悔ポイント＆本音相談</h3>
           <p>住んでわかった失敗点・良かった点を、実物を映しながら率直にお伝えします。</p>
         </div>
         <div class="card menu-card">
+          <span class="menu-num">02</span>
           <h3>電気代・照明・リンクプラス</h3>
           <p>実際の光熱費データや照明の明るさ、スマホ連携の使い勝手を解説します。</p>
         </div>
         <div class="card menu-card">
+          <span class="menu-num">03</span>
           <h3>壁紙・クロス選び</h3>
           <p>広い壁面での見え方や、汚れ・傷のつきやすさを実物でご確認いただけます。</p>
         </div>
         <div class="card menu-card">
+          <span class="menu-num">04</span>
           <h3>外構・人工芝DIY</h3>
           <p>100坪の庭や人工芝を映しながら、実際にかかった費用や工夫を共有します。</p>
         </div>
         <div class="card menu-card">
+          <span class="menu-num">05</span>
           <h3>打合せ・トラブル対策</h3>
           <p>記録の残し方や不具合・交渉時の進め方を実体験ベースでお話しします。</p>
         </div>
         <div class="card menu-card">
+          <span class="menu-num">06</span>
           <h3>住宅資金・投資の経験共有</h3>
           <p>個人投資家・FP3級としての実体験や資金面の考え方を共有します。</p>
         </div>
@@ -437,49 +571,65 @@
     </div>
   </div>
 
-  <div class="band-base" id="staff">
+  <div class="sec-light" id="staff">
     <div class="inner">
-      <h2>相談プラン（各30分・ZOOM）</h2>
-      <p class="lead">基本は平日昼間にママ枠をご案内しています。その場で答えられなかった点は確認後メールで返信します。</p>
+      <div class="sec-head">
+        <span class="en-label">PLANS &amp; RESERVATION</span>
+        <h2>相談プラン（各30分・ZOOM）</h2>
+        <p class="lead">基本は平日昼間にママ枠をご案内しています。その場で答えられなかった点は確認後メールで返信します。</p>
+      </div>
       <div class="grid-2">
-        <div class="card">
-          <div class="card-top">
-            <div class="avatar mama">MAMA</div>
-            <div>
-              <h3>ママ枠（平日昼間メイン）</h3>
-              <div style="font-size:0.8rem; color:#4A5450;">子育て世帯 / 家事・収納・住み心地</div>
-              <span class="price mama">¥3,000（紹介利用で無料）</span>
+        <div class="plan-card">
+          <div>
+            <div class="card-top">
+              <div class="avatar mama">MAMA</div>
+              <div>
+                <div class="plan-title">ママ枠（平日昼間メイン）</div>
+                <div class="plan-sub">子育て世帯 / 家事動線・収納・住み心地</div>
+              </div>
             </div>
+            <div class="price-row">
+              <span class="price-val">¥3,000</span>
+              <span class="price-note">紹介制度利用で無料</span>
+            </div>
+            <ul class="points">
+              <li>平日昼間中心で予約しやすいメインプラン</li>
+              <li>キッチン・洗面・収納のリアルな使い勝手と失敗点</li>
+            </ul>
           </div>
-          <ul class="points">
-            <li>平日昼間中心で予約しやすいメインプラン</li>
-            <li>キッチン・洗面・収納のリアルな使い勝手と失敗点</li>
-          </ul>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLScIUvhDPCzfS50LexNjvsVxQB7WO-EbwRJyGT16eWzPzTa_zg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn-gold" style="width:100%; text-align:center; padding:13px;">予約する</a>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLScIUvhDPCzfS50LexNjvsVxQB7WO-EbwRJyGT16eWzPzTa_zg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn-bronze" style="width:100%;">予約する</a>
         </div>
 
-        <div class="card">
-          <div class="card-top">
-            <div class="avatar">PAPA</div>
-            <div>
-              <h3>パパ枠（限定枠・要相談）</h3>
-              <div style="font-size:0.8rem; color:#4A5450;">家づくり主導 / 個人投資家 / FP3級 / 100坪外構DIY</div>
-              <span class="price papa">¥5,000（紹介利用で無料）</span>
+        <div class="plan-card">
+          <div>
+            <div class="card-top">
+              <div class="avatar">PAPA</div>
+              <div>
+                <div class="plan-title">パパ枠（限定枠・要相談）</div>
+                <div class="plan-sub">家づくり主導 / 個人投資家 / FP3級 / 100坪外構DIY</div>
+              </div>
             </div>
+            <div class="price-row">
+              <span class="price-val">¥5,000</span>
+              <span class="price-note">紹介制度利用で無料</span>
+            </div>
+            <ul class="points">
+              <li>オプション・照明・リンクプラス・外構DIYの実費公開</li>
+              <li>打ち合わせ記録・トラブル対策・資金経験の共有</li>
+            </ul>
           </div>
-          <ul class="points">
-            <li>オプション・照明・リンクプラス・外構DIYの実費公開</li>
-            <li>打ち合わせ記録・トラブル対策・資金経験の共有</li>
-          </ul>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLScIUvhDPCzfS50LexNjvsVxQB7WO-EbwRJyGT16eWzPzTa_zg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn-green" style="width:100%; display:block; text-align:center; padding:13px;">パパ枠を予約する（フォームその他欄へ）</a>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLScIUvhDPCzfS50LexNjvsVxQB7WO-EbwRJyGT16eWzPzTa_zg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width:100%;">パパ枠を予約する（フォームその他欄へ）</a>
         </div>
       </div>
     </div>
   </div>
 
-  <div class="band-mint" id="faq">
+  <div class="sec-stone" id="faq">
     <div class="inner">
-      <h2>よくある質問</h2>
+      <div class="sec-head">
+        <span class="en-label">FAQ</span>
+        <h2>よくある質問</h2>
+      </div>
       <details><summary>無料になる条件は？</summary><p>展示場への来場前・担当営業がついていない方で、当方の「紹介制度」をご利用いただける場合は無料です。</p></details>
       <details><summary>その場で答えられない質問があったら？</summary><p>仕様の細かい数字など確認が必要な点は、ZOOM後に調べてメールでお返事します。</p></details>
       <details><summary>営業担当に相談したことが伝わりますか？</summary><p>伝わりません（紹介制度をご希望の場合のみ、ご本人の同意のうえで手続きします）。</p></details>
@@ -489,8 +639,9 @@
 
   <footer>
     <div class="foot-in">
-      <strong>一条工務店 リアル公開相談室</strong>（個人オーナーによる情報共有・相談サービス）<br>
-      ※メーカー公式ではありません。トラブル相談は個人の経験共有であり法的代理・法律事務は行いません。投資・資金に関する話題は個人の経験共有であり、投資助言・売買推奨を行うものではありません。
+      <span class="foot-brand">一条工務店 リアル公開相談室</span>
+      個人オーナーによる情報共有・相談サービスです。メーカー公式ではありません。<br>
+      ※トラブル相談は個人の経験共有であり法的代理・法律事務は行いません。投資・資金に関する話題は個人の経験共有であり、投資助言・売買推奨を行うものではありません。
     </div>
   </footer>
 
