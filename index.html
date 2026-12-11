@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>一条工務店 リアル公開相談室 | 後悔しまくった家を全部見せます・リアルデータ公開</title>
+  <title>一条工務店 リアル公開相談室 | 後悔ポイント＆生データ公開</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
       background: #FCFBF8;
       color: #262D2A;
-      line-height: 1.75;
+      line-height: 1.7;
     }
     a { color: inherit; text-decoration: none; }
 
@@ -23,15 +23,13 @@
       z-index: 20;
     }
     .nav {
-      max-width: 980px;
+      max-width: 940px;
       margin: 0 auto;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 12px;
     }
-    .brand { font-weight: bold; font-size: 1.15rem; color: #2E6F56; }
-    .brand small { font-weight: normal; font-size: 0.78rem; color: #5F6B66; margin-left: 8px; }
+    .brand { font-weight: bold; font-size: 1.1rem; color: #2E6F56; }
 
     .btn-green {
       background: #2E6F56;
@@ -47,33 +45,34 @@
       background: #C58936;
       color: #FFFFFF;
       border: none;
-      padding: 14px 24px;
+      padding: 13px 24px;
       border-radius: 8px;
       font-weight: bold;
-      font-size: 0.96rem;
+      font-size: 0.95rem;
       cursor: pointer;
+      display: inline-block;
     }
     .btn-sub {
       background: #FFFFFF;
       color: #2E6F56;
       border: 1px solid #C6DDD2;
-      padding: 13px 18px;
+      padding: 12px 18px;
       border-radius: 8px;
       font-weight: bold;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       display: inline-block;
     }
 
     .hero-wrap {
       background: linear-gradient(180deg, #F2F8F4 0%, #FCFBF8 100%);
       border-bottom: 1px solid #E5E8E4;
-      padding: 48px 20px;
+      padding: 44px 20px;
     }
     .hero {
-      max-width: 980px;
+      max-width: 940px;
       margin: 0 auto;
       display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
+      grid-template-columns: 1.15fr 0.85fr;
       gap: 28px;
       align-items: center;
     }
@@ -82,21 +81,20 @@
       background: #FFFFFF;
       color: #9A6722;
       border: 1px solid #EBD5B3;
-      padding: 5px 14px;
+      padding: 4px 12px;
       border-radius: 999px;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: bold;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
     .hero h1 {
-      font-size: 2.45rem;
-      line-height: 1.28;
-      letter-spacing: -0.02em;
-      margin-bottom: 14px;
+      font-size: 2.3rem;
+      line-height: 1.3;
+      margin-bottom: 12px;
     }
     .hero h1 span.green { color: #2E6F56; background: #DDF0E7; padding: 0 6px; border-radius: 4px; }
     .hero h1 span.warn { color: #9A6722; background: #FBEBD3; padding: 0 6px; border-radius: 4px; }
-    .hero p { color: #4A5450; font-size: 0.95rem; margin-bottom: 16px; }
+    .hero p { color: #4A5450; font-size: 0.94rem; margin-bottom: 16px; }
     .free-banner {
       background: #FFF9EE;
       border: 1px solid #E7C488;
@@ -104,11 +102,10 @@
       border-radius: 8px;
       padding: 10px 14px;
       margin-bottom: 18px;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
     }
-    .free-banner strong { color: #9A6722; font-size: 0.92rem; }
-    .hero-btns { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
-    .hero-note { font-size: 0.82rem; color: #5F6B66; }
+    .free-banner strong { color: #9A6722; }
+    .hero-btns { display: flex; gap: 10px; flex-wrap: wrap; }
 
     .hero-photo {
       background: #FFFFFF;
@@ -116,12 +113,12 @@
       border-radius: 12px;
       overflow: hidden;
     }
-    .hero-photo img { width: 100%; height: 260px; object-fit: cover; display: block; }
-    .hero-photo div { padding: 12px 16px; font-size: 0.84rem; font-weight: bold; color: #2E6F56; }
+    .hero-photo img { width: 100%; height: 240px; object-fit: cover; display: block; }
+    .hero-photo div { padding: 10px 14px; font-size: 0.82rem; font-weight: bold; color: #2E6F56; }
 
-    section { max-width: 980px; margin: 0 auto; padding: 44px 20px; }
-    h2 { font-size: 1.45rem; margin-bottom: 6px; }
-    .lead { color: #5F6B66; font-size: 0.88rem; margin-bottom: 22px; }
+    section { max-width: 940px; margin: 0 auto; padding: 40px 20px; }
+    h2 { font-size: 1.35rem; margin-bottom: 6px; }
+    .lead { color: #5F6B66; font-size: 0.86rem; margin-bottom: 20px; }
 
     .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
@@ -136,21 +133,20 @@
       background: #EFF5F1;
       border: 1px solid #C5DDD1;
       border-radius: 12px;
-      padding: 20px;
+      padding: 18px;
     }
     .highlight-card.warm {
       background: #FDF6EC;
       border-color: #EAD2AE;
     }
-    .highlight-card h3 { font-size: 1.06rem; margin-bottom: 6px; color: #262D2A; }
-    .highlight-card p { font-size: 0.86rem; color: #4A5450; }
+    .highlight-card h3 { font-size: 1.02rem; margin-bottom: 6px; }
+    .highlight-card p { font-size: 0.85rem; color: #4A5450; }
 
     .card-top { display: flex; align-items: center; gap: 14px; margin-bottom: 12px; }
 
-    /* 後から顔写真を入れる枠 */
     .avatar {
-      width: 72px;
-      height: 72px;
+      width: 68px;
+      height: 68px;
       border-radius: 50%;
       background: #EFF5F1;
       border: 2px dashed #9EC2B0;
@@ -158,7 +154,7 @@
       align-items: center;
       justify-content: center;
       text-align: center;
-      font-size: 0.7rem;
+      font-size: 0.68rem;
       font-weight: bold;
       color: #2E6F56;
       flex-shrink: 0;
@@ -167,68 +163,39 @@
     .avatar.mama { background: #FDF6EC; border-color: #E3C18D; color: #9A6722; }
     .avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
-    .price { display: inline-block; margin-top: 4px; padding: 3px 10px; border-radius: 6px; font-size: 0.82rem; font-weight: bold; }
+    .price { display: inline-block; margin-top: 4px; padding: 3px 10px; border-radius: 6px; font-size: 0.8rem; font-weight: bold; }
     .price.papa { background: #EFF5F1; color: #2E6F56; }
     .price.mama { background: #FDF6EC; color: #9A6722; }
 
-    ul.points { list-style: none; margin: 10px 0 16px; font-size: 0.86rem; }
+    ul.points { list-style: none; margin: 10px 0 16px; font-size: 0.85rem; }
     ul.points li { padding-left: 14px; position: relative; margin-bottom: 6px; }
     ul.points li::before { content: "・"; position: absolute; left: 0; color: #2E6F56; font-weight: bold; }
 
-    .menu-card h3 { font-size: 1.02rem; margin-bottom: 6px; color: #2E6F56; }
-    .menu-card p { font-size: 0.84rem; color: #5F6B66; margin: 0; }
+    .menu-card h3 { font-size: 0.98rem; margin-bottom: 4px; color: #2E6F56; }
+    .menu-card p { font-size: 0.83rem; color: #5F6B66; }
 
     details {
       background: #FFFFFF;
       border: 1px solid #E5E8E4;
       border-radius: 8px;
-      padding: 14px 16px;
+      padding: 13px 16px;
       margin-bottom: 10px;
     }
     summary { font-weight: bold; cursor: pointer; font-size: 0.9rem; }
-    details p { margin-top: 8px; font-size: 0.85rem; color: #5F6B66; }
+    details p { margin-top: 8px; font-size: 0.84rem; color: #5F6B66; }
 
     footer {
       background: #F3F5F3;
       border-top: 1px solid #E5E8E4;
-      padding: 24px 20px;
-      font-size: 0.76rem;
+      padding: 22px 20px;
+      font-size: 0.75rem;
       color: #5F6B66;
     }
-    .foot-in { max-width: 980px; margin: 0 auto; }
-
-    .modal {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.45);
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-      z-index: 50;
-    }
-    .modal.open { display: flex; }
-    .modal-box {
-      background: #FFFFFF;
-      border-radius: 12px;
-      max-width: 420px;
-      width: 100%;
-      padding: 22px;
-      border-top: 4px solid #2E6F56;
-    }
-    .form-hint {
-      font-size: 0.82rem;
-      color: #5F6B66;
-      background: #F4F7F5;
-      padding: 10px 12px;
-      border-radius: 6px;
-      margin-bottom: 12px;
-    }
+    .foot-in { max-width: 940px; margin: 0 auto; }
 
     @media (max-width: 760px) {
       .hero, .grid-2, .grid-3 { grid-template-columns: 1fr; }
-      .hero h1 { font-size: 1.75rem; }
-      .brand small { display: none; }
+      .hero h1 { font-size: 1.7rem; }
     }
   </style>
 </head>
@@ -236,165 +203,4 @@
 
   <header>
     <div class="nav">
-      <div class="brand">一条工務店 リアル公開相談室 <small>後悔ポイント＆生データ全部見せます</small></div>
-      <a href="#staff" class="btn-green">担当を選んで予約</a>
-    </div>
-  </header>
-
-  <div class="hero-wrap">
-    <div class="hero">
-      <div>
-        <div class="tag">営業なし・失敗した家を見てから決めよう</div>
-        <h1><span class="warn">「後悔しまくった一条の家」</span><br><span class="green">全部見せます。</span>データも出します。</h1>
-        <p>失敗しないためには、先に失敗した家を見るのが一番です。モデルルームでは絶対に見られない「後悔ポイント」「リアルな費用・電気代データ」「生活感丸出しの室内」まで、30分でぜんぶ公開します。</p>
-        <div class="free-banner">
-          <strong>【特典】一条工務店の「紹介制度」を利用させていただける方は無料（0円）！</strong><br>
-          ※まだ展示場へ来場前・担当営業がついていない方が対象です。すでに商談中の方は通常料金でご相談いただけます。
-        </div>
-        <div class="hero-btns">
-          <a href="#staff" class="btn-gold">ママ・パパを選んで予約する</a>
-          <a href="#menu" class="btn-sub">見れる内容・テーマ一覧</a>
-        </div>
-        <div class="hero-note">基本は平日昼間（ママ枠 ¥3,000）・パパは限定枠（¥5,000）・紹介利用なら無料</div>
-      </div>
-      <div class="hero-photo">
-        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=900&q=80" alt="明るいリビングのイメージ" />
-        <div>「ここ失敗した！」「リアルな数字はこれ」を画面でそのまま公開</div>
-      </div>
-    </div>
-  </div>
-
-  <section style="padding-bottom: 12px;">
-    <div class="grid-3">
-      <div class="highlight-card warm">
-        <h3>1. 後悔ポイントを全部見せる</h3>
-        <p>間取り・オプション・照明・収納など、「こうすればよかった…」というリアルな失敗箇所を実物を映しながら隠さず公開します。</p>
-      </div>
-      <div class="highlight-card">
-        <h3>2. リアルな生データを公開</h3>
-        <p>実際のオプション見積もり感、電気代・売電のリアルな数字、100坪外構DIYにかかった実費など、営業トークではない現実の数字をお見せします。</p>
-      </div>
-      <div class="highlight-card">
-        <h3>3. 一条の家を丸ごと＆質問OK</h3>
-        <p>営業担当がいない完全1対1だから気をつかう必要なし。見たい収納の中や細かい使い勝手まで、リクエストに応じて何でもお答えします。</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="staff">
-    <h2>相談できる2人（どちらか選んで予約）</h2>
-    <p class="lead">基本は平日昼間にママがご案内します。その場で回答できなかった部分は、Zoom後に確認してメールにて返信いたします。</p>
-    <div class="grid-2">
-      <div class="card">
-        <div class="card-top">
-          <!-- 顔写真を入れる場合: <div class="avatar mama"><img src="写真URL" alt="ママ"></div> -->
-          <div class="avatar mama">ママ写真<br>（後日追加）</div>
-          <div>
-            <h3>ママ担当（平日昼間メイン）</h3>
-            <div style="font-size:0.78rem; color:#5F6B66;">子育て世帯 / 家事・掃除・住み心地視点</div>
-            <span class="price mama">¥3,000 / 30分（紹介利用で無料）</span>
-          </div>
-        </div>
-        <ul class="points">
-          <li>平日昼間中心で一番予約しやすいメイン枠</li>
-          <li>キッチン・洗面・収納のリアルな使い勝手と失敗点</li>
-          <li>専門的な仕様などその場で回答できなかった部分は、Zoom後に確認してメールで返信します</li>
-        </ul>
-        <button class="btn-gold" style="width:100%; padding:12px; font-size:0.92rem;" onclick="openModal('ママ担当 相談（平日昼間メイン・30分）', '¥3,000 / 30分（紹介利用で無料）')">ママに質問して家を見る（¥3,000）</button>
-      </div>
-
-      <div class="card">
-        <div class="card-top">
-          <!-- 顔写真を入れる場合: <div class="avatar"><img src="写真URL" alt="パパ"></div> -->
-          <div class="avatar">パパ写真<br>（後日追加）</div>
-          <div>
-            <h3>パパ担当（限定枠）</h3>
-            <div style="font-size:0.78rem; color:#5F6B66;">家づくり主導 / 個人投資家 / FP3級 / 100坪外構DIY</div>
-            <span class="price papa">¥5,000 / 30分（紹介利用で無料）</span>
-          </div>
-        </div>
-        <ul class="points">
-          <li>土日・夜間など限定枠での深掘り相談（要日程調整）</li>
-          <li>オプション・照明・リンクプラスの後悔＆生データ公開</li>
-          <li>100坪外構DIYの実費・打合せ記録・投資/資金経験の共有</li>
-        </ul>
-        <button class="btn-green" style="width:100%; padding:12px; font-size:0.92rem;" onclick="openModal('パパ担当 相談（限定枠・30分）', '¥5,000 / 30分（紹介利用で無料）')">パパに質問して家とデータを見る（¥5,000）</button>
-      </div>
-    </div>
-  </section>
-
-  <section id="menu">
-    <h2>相談できるテーマ例（各30分・紹介利用で無料）</h2>
-    <p class="lead">時間内であれば、以下のテーマを組み合わせて何でも質問・リクエストいただけます。</p>
-    <div class="grid-3">
-      <div class="card menu-card">
-        <h3>後悔ポイント＆本音相談</h3>
-        <p>家をまるごと映しながら、失敗した点・良かった点・質問に答えます。</p>
-      </div>
-      <div class="card menu-card">
-        <h3>リアルデータ・照明・リンクプラス</h3>
-        <p>実際の電気代・費用感や、照明の明るさ・スマホ連携を実物で解説。</p>
-      </div>
-      <div class="card menu-card">
-        <h3>壁紙・クロス選び</h3>
-        <p>広い壁面の見え方や、汚れ・傷のつきやすさ・後悔箇所を実物で確認。</p>
-      </div>
-      <div class="card menu-card">
-        <h3>外構・人工芝DIY</h3>
-        <p>100坪の庭や人工芝を映しながら、実際にかかった費用や手順を共有。</p>
-      </div>
-      <div class="card menu-card">
-        <h3>打合せ・トラブル対策</h3>
-        <p>記録の残し方や不具合・交渉時の進め方を本音でお話しします。</p>
-      </div>
-      <div class="card menu-card">
-        <h3>住宅資金・投資/NISAの経験共有</h3>
-        <p>個人投資家としての実体験や制度活用など、ざっくばらんに共有。</p>
-      </div>
-    </div>
-    <div style="text-align:center; margin-top:22px;">
-      <a href="#staff" class="btn-sub">↑ ママ・パパを選んで予約へ進む</a>
-    </div>
-  </section>
-
-  <section>
-    <h2>よくある質問</h2>
-    <details><summary>相談料が無料になる条件を教えてください。</summary><p>一条工務店の住宅展示場へまだ来場されておらず、担当営業がついていない方で、当方からの「紹介制度」をご利用いただける場合は30分の相談料が無料になります。すでに展示場来場済み・商談中の方は通常料金（ママ ¥3,000 / パパ限定枠 ¥5,000）にて承ります。</p></details>
-    <details><summary>受付時間の目安はありますか？</summary><p>基本は平日昼間を中心にママ枠でご案内しています。パパ枠は日程を絞った限定枠でのご案内となります。</p></details>
-    <details><summary>本当に見たい場所やリアルなデータを何でも見せてもらえますか？</summary><p>個人情報やプライバシーに関わる部分を除き、ご希望の場所や実際の費用・光熱費データなどをできる限りお見せします。</p></details>
-    <details><summary>その場で答えられない質問があった場合はどうなりますか？</summary><p>仕様の細かい数字や確認が必要な事項など、その場で回答できなかった部分は、Zoom後に確認してメールにて返信いたします。</p></details>
-    <details><summary>営業担当に相談したことが伝わりますか？</summary><p>伝わりません（紹介制度をご希望の場合のみ、ご本人の同意のうえで正式な紹介手続きを行います）。</p></details>
-    <details><summary>相談側はカメラオフ（音声のみ）でも大丈夫ですか？</summary><p>大丈夫です。ご夫婦一緒の参加も歓迎します。</p></details>
-  </section>
-
-  <footer>
-    <div class="foot-in">
-      <strong>一条工務店 リアル公開相談室</strong>（個人オーナーによる情報共有・相談サービス）<br>
-      ※メーカー公式ではありません。トラブル相談は個人の経験共有であり法的代理・法律事務は行いません。投資・資金に関する話題は個人の経験や制度の共有であり、投資助言・売買推奨を行うものではありません。
-    </div>
-  </footer>
-
-  <div class="modal" id="modal" onclick="if(event.target.id==='modal') closeModal()">
-    <div class="modal-box">
-      <h3 id="mTitle" style="margin-bottom:4px;">相談の予約リクエスト</h3>
-      <div id="mMeta" style="color:#C58936; font-weight:bold; font-size:0.84rem; margin-bottom:10px;">¥3,000 / 30分（紹介利用で無料）</div>
-      <div class="form-hint">「予約フォームへ進む」を押すとGoogleフォームが開きます。フォーム内で希望の担当（ママ／パパ）や聞きたいテーマをご記入ください。</div>
-      <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:12px;">
-        <button type="button" class="btn-sub" style="padding:7px 14px;" onclick="closeModal()">閉じる</button>
-        <a href="https://docs.google.com/forms/d/e/1FAIpQLScIUvhDPCzfS50LexNjvsVxQB7WO-EbwRJyGT16eWzPzTa_zg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn-gold" style="padding:8px 16px; display:inline-block;" onclick="closeModal()">予約フォームへ進む</a>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    function openModal(t, m) {
-      document.getElementById("mTitle").textContent = t;
-      document.getElementById("mMeta").textContent = m;
-      document.getElementById("modal").classList.add("open");
-    }
-    function closeModal() {
-      document.getElementById("modal").classList.remove("open");
-    }
-  </script>
-</body>
-</html>
+      <div class="brand
