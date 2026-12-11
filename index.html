@@ -8,7 +8,6 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
-      /* ベース背景を思い切って濃いアースベージュに変更 */
       background: #D6D1C4;
       color: #1F2623;
       line-height: 1.7;
@@ -76,9 +75,8 @@
       display: inline-block;
     }
 
-    /* ファーストビュー：しっかり色味のある濃いミント・ベージュ */
     .hero-wrap {
-      background: linear-gradient(135deg, #B8CEC2 0%, #D8CBB8 100%);
+      background: linear-gradient(135deg, #C7D8CF 0%, #E2D8C8 100%);
       border-bottom: 2px solid #A3B8AC;
       padding: 48px 20px;
     }
@@ -92,22 +90,31 @@
     }
     .tag {
       display: inline-block;
-      background: #1B4736;
-      color: #FFFFFF;
-      padding: 5px 14px;
-      border-radius: 999px;
-      font-size: 0.8rem;
+      background: rgba(255, 255, 255, 0.85);
+      color: #1B4736;
+      border: 1px solid #1B4736;
+      padding: 4px 14px;
+      border-radius: 6px;
+      font-size: 0.78rem;
       font-weight: bold;
-      margin-bottom: 14px;
+      letter-spacing: 0.04em;
+      margin-bottom: 16px;
     }
     .hero h1 {
       font-size: 2.35rem;
-      line-height: 1.3;
-      margin-bottom: 14px;
-      color: #151C19;
+      line-height: 1.38;
+      margin-bottom: 16px;
+      color: #16221D;
+      letter-spacing: -0.02em;
     }
-    .hero h1 span.green { color: #FFFFFF; background: #235843; padding: 2px 8px; border-radius: 4px; }
-    .hero h1 span.warn { color: #FFFFFF; background: #B06D19; padding: 2px 8px; border-radius: 4px; }
+    .hero h1 span.warn {
+      color: #8A4F08;
+      background: linear-gradient(transparent 62%, rgba(217, 155, 60, 0.45) 62%);
+      padding: 0 4px;
+    }
+    .hero h1 span.green {
+      color: #1B4736;
+    }
     .hero p { color: #2A332F; font-size: 0.96rem; font-weight: 500; margin-bottom: 18px; }
     
     .free-banner {
@@ -133,7 +140,6 @@
     .hero-photo img { width: 100%; height: 240px; object-fit: cover; display: block; }
     .hero-photo div { padding: 12px 14px; font-size: 0.85rem; font-weight: bold; color: #1B4736; background: #FAF8F5; }
 
-    /* セクションごとに濃いめの背景帯を交互配置 */
     .band-base  { background: #E3DFD5; border-bottom: 1px solid #C7C1B4; }
     .band-warm  { background: #DFCBB2; border-bottom: 1px solid #C4AE93; }
     .band-mint  { background: #C2D4C9; border-bottom: 1px solid #A4B8AC; }
@@ -145,7 +151,6 @@
     .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 
-    /* カードはオフホワイトにして枠線と影でくっきり浮かせる */
     .card {
       background: #FAF8F5;
       border: 1px solid #B8B2A6;
