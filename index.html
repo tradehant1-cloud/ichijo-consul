@@ -8,19 +8,21 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
-      background: #F4F1EA;
-      color: #242B28;
+      /* ベース背景を思い切って濃いアースベージュに変更 */
+      background: #D6D1C4;
+      color: #1F2623;
       line-height: 1.7;
     }
     a { color: inherit; text-decoration: none; }
 
     header {
-      background: #235843;
+      background: #1B4736;
       color: #FFFFFF;
       padding: 14px 20px;
       position: sticky;
       top: 0;
       z-index: 20;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.15);
     }
     .nav {
       max-width: 940px;
@@ -29,53 +31,56 @@
       justify-content: space-between;
       align-items: center;
     }
-    .brand { font-weight: bold; font-size: 1.1rem; color: #FFFFFF; }
+    .brand { font-weight: bold; font-size: 1.15rem; color: #FFFFFF; letter-spacing: 0.03em; }
 
     .btn-header {
       background: #D99B3C;
       color: #FFFFFF;
-      padding: 8px 16px;
-      border-radius: 7px;
+      padding: 8px 18px;
+      border-radius: 6px;
       font-weight: bold;
       font-size: 0.85rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.2);
     }
     .btn-green {
-      background: #2E6F56;
+      background: #235843;
       color: #FFFFFF;
       border: none;
-      padding: 12px 18px;
+      padding: 13px 18px;
       border-radius: 8px;
       font-weight: bold;
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       cursor: pointer;
+      box-shadow: 0 3px 6px rgba(35, 88, 67, 0.25);
     }
     .btn-gold {
       background: #C58936;
       color: #FFFFFF;
       border: none;
-      padding: 13px 24px;
+      padding: 14px 24px;
       border-radius: 8px;
       font-weight: bold;
-      font-size: 0.95rem;
+      font-size: 0.96rem;
       cursor: pointer;
       display: inline-block;
+      box-shadow: 0 3px 6px rgba(197, 137, 54, 0.3);
     }
     .btn-sub {
-      background: #FFFFFF;
-      color: #2E6F56;
-      border: 1px solid #9EC2B0;
+      background: #FAF8F5;
+      color: #1B4736;
+      border: 2px solid #235843;
       padding: 12px 18px;
       border-radius: 8px;
       font-weight: bold;
-      font-size: 0.86rem;
+      font-size: 0.88rem;
       display: inline-block;
     }
 
-    /* ファーストビュー：しっかり色味のあるミント背景 */
+    /* ファーストビュー：しっかり色味のある濃いミント・ベージュ */
     .hero-wrap {
-      background: linear-gradient(135deg, #DCECE3 0%, #EFE8DC 100%);
-      border-bottom: 1px solid #D3DDD6;
-      padding: 44px 20px;
+      background: linear-gradient(135deg, #B8CEC2 0%, #D8CBB8 100%);
+      border-bottom: 2px solid #A3B8AC;
+      padding: 48px 20px;
     }
     .hero {
       max-width: 940px;
@@ -87,71 +92,50 @@
     }
     .tag {
       display: inline-block;
-      background: #235843;
+      background: #1B4736;
       color: #FFFFFF;
-      padding: 4px 14px;
+      padding: 5px 14px;
       border-radius: 999px;
-      font-size: 0.78rem;
+      font-size: 0.8rem;
       font-weight: bold;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
     .hero h1 {
-      font-size: 2.3rem;
+      font-size: 2.35rem;
       line-height: 1.3;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
+      color: #151C19;
     }
-    .hero h1 span.green { color: #1E5A43; background: #BFE0D0; padding: 0 6px; border-radius: 4px; }
-    .hero h1 span.warn { color: #8A5516; background: #F6DCBA; padding: 0 6px; border-radius: 4px; }
-    .hero p { color: #3B4541; font-size: 0.94rem; margin-bottom: 16px; }
+    .hero h1 span.green { color: #FFFFFF; background: #235843; padding: 2px 8px; border-radius: 4px; }
+    .hero h1 span.warn { color: #FFFFFF; background: #B06D19; padding: 2px 8px; border-radius: 4px; }
+    .hero p { color: #2A332F; font-size: 0.96rem; font-weight: 500; margin-bottom: 18px; }
+    
     .free-banner {
-      background: #FFF7E8;
-      border: 1px solid #DFB570;
-      border-left: 5px solid #C58936;
+      background: #FFF8EB;
+      border: 2px solid #D99B3C;
+      border-left: 6px solid #B06D19;
       border-radius: 8px;
-      padding: 10px 14px;
-      margin-bottom: 18px;
-      font-size: 0.84rem;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      font-size: 0.85rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
     }
-    .free-banner strong { color: #8A5516; }
-    .hero-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+    .free-banner strong { color: #8A5516; font-size: 0.92rem; }
+    .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; }
 
     .hero-photo {
-      background: #FFFFFF;
-      border: 1px solid #CFD9D2;
+      background: #FAF8F5;
+      border: 2px solid #9EB0A6;
       border-radius: 12px;
       overflow: hidden;
-      box-shadow: 0 4px 14px rgba(35, 88, 67, 0.08);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
     }
     .hero-photo img { width: 100%; height: 240px; object-fit: cover; display: block; }
-    .hero-photo div { padding: 10px 14px; font-size: 0.82rem; font-weight: bold; color: #235843; background: #FFFFFF; }
+    .hero-photo div { padding: 12px 14px; font-size: 0.85rem; font-weight: bold; color: #1B4736; background: #FAF8F5; }
 
-    /* セクションごとに背景色の帯を交互に敷く */
-    .band-light { background: #FAF8F3; border-bottom: 1px solid #E3DFD5; }
-    .band-warm  { background: #EFE7D8; border-bottom: 1px solid #DFD4C0; }
-    .band-mint  { background: #E3EFE8; border-bottom: 1px solid #CEDFD5; }
+    /* セクションごとに濃いめの背景帯を交互配置 */
+    .band-base  { background: #E3DFD5; border-bottom: 1px solid #C7C1B4; }
+    .band-warm  { background: #DFCBB2; border-bottom: 1px solid #C4AE93; }
+    .band-mint  { background: #C2D4C9; border-bottom: 1px solid #A4B8AC; }
 
-    .inner { max-width: 940px; margin: 0 auto; padding: 40px 20px; }
-    h2 { font-size: 1.35rem; margin-bottom: 6px; color: #1F4D3B; }
-    .lead { color: #4E5954; font-size: 0.86rem; margin-bottom: 20px; }
-
-    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-
-    .card {
-      background: #FFFFFF;
-      border: 1px solid #DCD7CC;
-      border-radius: 12px;
-      padding: 20px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
-    }
-    .highlight-card {
-      background: #E7F2EC;
-      border: 1px solid #B8D4C5;
-      border-radius: 12px;
-      padding: 18px;
-    }
-    .highlight-card.warm {
-      background: #F9ECD9;
-      border-color: #E3C394;
-    }
-    .highlight-card h3 { font-size: 1.02rem; margin-bottom: 6px; color: #242B2
+    .inner { max-width: 9
