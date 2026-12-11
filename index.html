@@ -138,4 +138,233 @@
     .band-warm  { background: #DFCBB2; border-bottom: 1px solid #C4AE93; }
     .band-mint  { background: #C2D4C9; border-bottom: 1px solid #A4B8AC; }
 
-    .inner { max-width: 9
+    .inner { max-width: 940px; margin: 0 auto; padding: 44px 20px; }
+    h2 { font-size: 1.45rem; margin-bottom: 6px; color: #163B2D; border-left: 5px solid #235843; padding-left: 12px; }
+    .lead { color: #3B4540; font-size: 0.88rem; margin-bottom: 22px; padding-left: 17px; }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+
+    /* カードはオフホワイトにして枠線と影でくっきり浮かせる */
+    .card {
+      background: #FAF8F5;
+      border: 1px solid #B8B2A6;
+      border-radius: 12px;
+      padding: 22px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+    .highlight-card {
+      background: #FAF8F5;
+      border: 2px solid #7CA18E;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+    }
+    .highlight-card.warm {
+      background: #FAF8F5;
+      border-color: #C58936;
+    }
+    .highlight-card h3 { font-size: 1.05rem; margin-bottom: 8px; color: #1B4736; }
+    .highlight-card.warm h3 { color: #8A5516; }
+    .highlight-card p { font-size: 0.86rem; color: #333D38; }
+
+    .card-top { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+
+    .avatar {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      background: #D4E3DA;
+      border: 2px solid #235843;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 0.68rem;
+      font-weight: bold;
+      color: #1B4736;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+    .avatar.mama { background: #F2DFC4; border-color: #B06D19; color: #8A5516; }
+    .avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .price { display: inline-block; margin-top: 5px; padding: 4px 10px; border-radius: 6px; font-size: 0.82rem; font-weight: bold; }
+    .price.papa { background: #235843; color: #FFFFFF; }
+    .price.mama { background: #B06D19; color: #FFFFFF; }
+
+    ul.points { list-style: none; margin: 12px 0 18px; font-size: 0.86rem; }
+    ul.points li { padding-left: 16px; position: relative; margin-bottom: 6px; color: #2A332F; }
+    ul.points li::before { content: "■"; position: absolute; left: 0; color: #235843; font-size: 0.7rem; top: 2px; }
+
+    .menu-card { border-top: 4px solid #235843; }
+    .menu-card h3 { font-size: 1rem; margin-bottom: 6px; color: #1B4736; }
+    .menu-card p { font-size: 0.84rem; color: #3B4540; }
+
+    details {
+      background: #FAF8F5;
+      border: 1px solid #96ABA0;
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+    summary { font-weight: bold; cursor: pointer; font-size: 0.92rem; color: #163B2D; }
+    details p { margin-top: 10px; font-size: 0.85rem; color: #333D38; border-top: 1px dashed #C7D4CD; padding-top: 8px; }
+
+    footer {
+      background: #1B4736;
+      color: #D4E3DA;
+      padding: 26px 20px;
+      font-size: 0.78rem;
+    }
+    .foot-in { max-width: 940px; margin: 0 auto; }
+
+    @media (max-width: 760px) {
+      .hero, .grid-2, .grid-3 { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 1.75rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav">
+      <div class="brand">一条工務店 リアル公開相談室</div>
+      <a href="#staff" class="btn-header">予約する</a>
+    </div>
+  </header>
+
+  <div class="hero-wrap">
+    <div class="hero">
+      <div>
+        <div class="tag">営業なし・30分Zoom公開</div>
+        <h1><span class="warn">「後悔した一条の家」</span><br><span class="green">全部見せます。</span></h1>
+        <p>モデルハウスでは見られない「失敗箇所・リアルな費用や電気代・生活感そのままの室内」を画面越しに全公開します。</p>
+        <div class="free-banner">
+          <strong>【特典】一条工務店の「紹介制度」利用なら無料（0円）！</strong><br>
+          ※展示場来場前の方が対象。商談中の方は通常料金でご利用いただけます。
+        </div>
+        <div class="hero-btns">
+          <a href="#staff" class="btn-gold">空き日程を見て予約する</a>
+          <a href="#menu" class="btn-sub">見れる内容</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=900&q=80" alt="リビングのイメージ" />
+        <div>「ここ失敗した！」「リアルな数字」をそのまま公開</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band-base">
+    <div class="inner">
+      <div class="grid-3">
+        <div class="highlight-card warm">
+          <h3>1. 後悔ポイントを公開</h3>
+          <p>間取り・オプション・照明・収納など、住んでわかった失敗箇所を実物でお見せします。</p>
+        </div>
+        <div class="highlight-card">
+          <h3>2. 生データをそのまま公開</h3>
+          <p>オプション費用、電気代・売電実績、外構DIYの実費などリアルな数字をお見せします。</p>
+        </div>
+        <div class="highlight-card">
+          <h3>3. 見たい所を何でも案内</h3>
+          <p>完全1対1で気遣い不要。収納の中や細かい使い勝手もリクエスト通りにご案内します。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band-warm" id="staff">
+    <div class="inner">
+      <h2>相談プラン（各30分・Zoom）</h2>
+      <p class="lead">基本は平日昼間にママがご案内します。その場で答えられなかった部分は確認後メールで返信します。</p>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-top">
+            <div class="avatar mama">ママ写真<br>（後日追加）</div>
+            <div>
+              <h3>ママ枠（平日昼間メイン）</h3>
+              <div style="font-size:0.8rem; color:#4A5450;">子育て世帯 / 家事・収納・住み心地</div>
+              <span class="price mama">¥3,000（紹介利用で無料）</span>
+            </div>
+          </div>
+          <ul class="points">
+            <li>平日昼間中心で予約しやすいメイン枠</li>
+            <li>キッチン・洗面・収納のリアルな使い勝手と失敗点</li>
+          </ul>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLScIUvhDPCzfS50LexNjvsVxQB7WO-EbwRJyGT16eWzPzTa_zg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn-gold" style="width:100%; text-align:center; padding:13px;">ママ枠を予約する</a>
+        </div>
+
+        <div class="card">
+          <div class="card-top">
+            <div class="avatar">パパ写真<br>（後日追加）</div>
+            <div>
+              <h3>パパ枠（限定枠・要相談）</h3>
+              <div style="font-size:0.8rem; color:#4A5450;">家づくり主導 / 個人投資家 / FP3級 / 100坪外構DIY</div>
+              <span class="price papa">¥5,000（紹介利用で無料）</span>
+            </div>
+          </div>
+          <ul class="points">
+            <li>オプション・照明・リンクプラス・外構DIYの実費公開</li>
+            <li>打ち合わせ記録・トラブル対策・資金経験の共有</li>
+          </ul>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLScIUvhDPCzfS50LexNjvsVxQB7WO-EbwRJyGT16eWzPzTa_zg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn-green" style="width:100%; display:block; text-align:center; padding:13px;">パパ枠を予約する（フォームその他欄へ）</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band-base" id="menu">
+    <div class="inner">
+      <h2>相談できるテーマ例</h2>
+      <p class="lead">時間内なら自由に組み合わせてリクエストできます。</p>
+      <div class="grid-3">
+        <div class="card menu-card">
+          <h3>後悔ポイント＆本音相談</h3>
+          <p>失敗した点・良かった点を家を映しながら率直にお伝えします。</p>
+        </div>
+        <div class="card menu-card">
+          <h3>電気代・照明・リンクプラス</h3>
+          <p>実際の光熱費データや照明の明るさ、スマホ連携を実物で解説。</p>
+        </div>
+        <div class="card menu-card">
+          <h3>壁紙・クロス選び</h3>
+          <p>広い壁面の見え方や、汚れ・傷のつきやすさを実物で確認。</p>
+        </div>
+        <div class="card menu-card">
+          <h3>外構・人工芝DIY</h3>
+          <p>100坪の庭や人工芝を映しながら、実際にかかった費用を共有。</p>
+        </div>
+        <div class="card menu-card">
+          <h3>打合せ・トラブル対策</h3>
+          <p>記録の残し方や不具合・交渉時の進め方を体験ベースでお話しします。</p>
+        </div>
+        <div class="card menu-card">
+          <h3>住宅資金・投資の経験共有</h3>
+          <p>個人投資家としての実体験や制度活用をざっくばらんに共有。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band-mint">
+    <div class="inner">
+      <h2>よくある質問</h2>
+      <details><summary>無料になる条件は？</summary><p>展示場への来場前・担当営業がついていない方で、当方の「紹介制度」をご利用いただける場合は無料です。</p></details>
+      <details><summary>その場で答えられない質問があったら？</summary><p>仕様の細かい数字など確認が必要な点は、Zoom後に調べてメールでお返事します。</p></details>
+      <details><summary>営業担当に相談したことが伝わりますか？</summary><p>伝わりません（紹介制度をご希望の場合のみ、ご本人の同意のうえで手続きします）。</p></details>
+      <details><summary>カメラオフ（音声のみ）でも大丈夫ですか？</summary><p>大丈夫です。ご夫婦一緒の参加も歓迎します。</p></details>
+    </div>
+  </div>
+
+  <footer>
+    <div class="foot-in">
+      <strong>一条工務店 リアル公開相談室</strong>（個人オーナーによる情報共有・相談サービス）<br>
+      ※メーカー公式ではありません。トラブル相談は個人の経験共有であり法的代理・法律事務は行いません。投資・資金に関する話題は個人の経験共有であり、投資助言・売買推奨を行うものではありません。
+    </div>
+  </footer>
+
+</body>
+</html>
