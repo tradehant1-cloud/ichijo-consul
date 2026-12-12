@@ -259,9 +259,9 @@
     /* 我が家の紹介 */
     .house-grid {
       display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
+      grid-template-columns: 1.05fr 0.95fr;
       gap: 36px;
-      align-items: center;
+      align-items: start;
     }
     .house-box {
       background: #FFFFFF;
@@ -273,6 +273,11 @@
       color: #2C302D;
       line-height: 2.0;
     }
+    .house-media-col {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
     .house-photo {
       background: #FFFFFF;
       padding: 12px;
@@ -281,7 +286,7 @@
     }
     .house-photo img {
       width: 100%;
-      height: 245px;
+      height: 230px;
       object-fit: cover;
       display: block;
     }
@@ -289,6 +294,30 @@
       padding: 12px 4px 2px;
       font-size: 0.78rem;
       color: #5C615D;
+    }
+    .mini-thumbs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+    .mini-thumb {
+      background: #FFFFFF;
+      padding: 5px;
+      border: 1px solid #E2DFD7;
+    }
+    .mini-thumb img {
+      width: 100%;
+      height: 64px;
+      object-fit: cover;
+      display: block;
+    }
+    .mini-thumb span {
+      display: block;
+      font-size: 0.68rem;
+      color: #5C615D;
+      text-align: center;
+      margin-top: 4px;
+      line-height: 1.3;
     }
 
     /* テーマカード */
@@ -484,6 +513,7 @@
       .nav-links { gap: 12px; font-size: 0.78rem; }
       .plan-card { padding: 26px 20px; }
       .price-box { text-align: left; }
+      .mini-thumbs { grid-template-columns: repeat(2, 1fr); }
     }
   </style>
 </head>
@@ -531,7 +561,6 @@
   <div class="sec-light">
     <div class="inner">
       <div class="sec-head">
-        <span class="en-label">OUR HOME</span>
         <h2>相談で見られる一条の家はこちら</h2>
       </div>
       <div class="house-grid">
@@ -540,10 +569,31 @@
             4人家族で移住と家づくりを同時に行いました。正直・・・移住も家づくりも後悔してる部分があります。だからこそ、これから家づくりをされるみなさんの同じような後悔が少しでもなくせるようにお手伝いできたらと思っています。
           </p>
         </div>
-        <div class="house-photo">
-          <!-- ↓ご自身の家の写真URLに差し替えてください -->
-          <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80" alt="相談で見られる一条の家の写真" />
-          <div>i-cube・33坪・土地100坪・太陽光13kW・蓄電池7kWの住まい（写真差し替え可）</div>
+        <div class="house-media-col">
+          <div class="house-photo">
+            <!-- ↓ご自身の家の写真URLに差し替えてください -->
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80" alt="相談で見られる一条の家の写真" />
+            <div>i-cube・33坪・土地100坪・太陽光13kW・蓄電池7kWの住まい（写真差し替え可）</div>
+          </div>
+          <div class="mini-thumbs">
+            <!-- ↓小さな写真4枚（ご自身の写真URLに差し替えてください） -->
+            <div class="mini-thumb">
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=400&q=80" alt="内観写真1" />
+              <span>リビング</span>
+            </div>
+            <div class="mini-thumb">
+              <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=400&q=80" alt="内観写真2" />
+              <span>キッチン・設備</span>
+            </div>
+            <div class="mini-thumb">
+              <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=400&q=80" alt="内観写真3" />
+              <span>照明・クロス</span>
+            </div>
+            <div class="mini-thumb">
+              <img src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=400&q=80" alt="外構・庭写真4" />
+              <span>外構・庭</span>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -557,18 +607,18 @@
       <div class="grid-3">
         <div class="card menu-card">
           <span class="menu-num">01</span>
-          <h3>後悔ポイント＆本音相談</h3>
-          <p>住んでわかった失敗点・良かった点を、実物を映しながら率直にお伝えします。</p>
+          <h3>家づくり＆移住の後悔・本音相談</h3>
+          <p>住んでわかった失敗点や、移住と家づくりを同時に進めたからこそのリアルな本音をお伝えします。</p>
         </div>
         <div class="card menu-card">
           <span class="menu-num">02</span>
-          <h3>電気代・照明・リンクプラス</h3>
-          <p>実際の光熱費データや照明の明るさ、スマホ連携の使い勝手を解説します。</p>
+          <h3>費用総額・電気代・売電額</h3>
+          <p>家づくりの費用感や実際の光熱費・売電実績データをそのまま共有します。</p>
         </div>
         <div class="card menu-card">
           <span class="menu-num">03</span>
-          <h3>壁紙・クロス選び</h3>
-          <p>広い壁面での見え方や、汚れ・傷のつきやすさを実物でご確認いただけます。</p>
+          <h3>壁紙・クロス・照明・リンクプラス</h3>
+          <p>クロスの見え方や照明の明るさ、スマホ連携の使い勝手を実物でご確認いただけます。</p>
         </div>
         <div class="card menu-card">
           <span class="menu-num">04</span>
