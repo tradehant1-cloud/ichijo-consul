@@ -256,37 +256,30 @@
 
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 
-    /* 我が家の紹介 */
-    .house-grid {
-      display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
-      gap: 36px;
-      align-items: start;
-    }
-    .house-box {
-      background: #FFFFFF;
-      border: 1px solid #E2DFD7;
-      padding: 34px;
-    }
-    .house-desc {
-      font-size: 0.94rem;
-      color: #2C302D;
-      line-height: 2.0;
-    }
-    .house-media-col {
+    /* 我が家の紹介：左上に大きな写真・右に小さい写真・下に説明文 */
+    .house-layout {
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 20px;
+    }
+    .house-top-row {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 20px;
+      align-items: stretch;
     }
     .house-photo {
       background: #FFFFFF;
       padding: 12px;
       border: 1px solid #E2DFD7;
       box-shadow: 0 10px 28px rgba(24, 27, 25, 0.05);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
     .house-photo img {
       width: 100%;
-      height: 230px;
+      height: 290px;
       object-fit: cover;
       display: block;
     }
@@ -297,27 +290,41 @@
     }
     .mini-thumbs {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 10px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      align-content: stretch;
     }
     .mini-thumb {
       background: #FFFFFF;
-      padding: 5px;
+      padding: 6px;
       border: 1px solid #E2DFD7;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
     .mini-thumb img {
       width: 100%;
-      height: 64px;
+      height: 112px;
       object-fit: cover;
       display: block;
     }
     .mini-thumb span {
       display: block;
-      font-size: 0.68rem;
+      font-size: 0.72rem;
       color: #5C615D;
       text-align: center;
-      margin-top: 4px;
+      margin-top: 5px;
       line-height: 1.3;
+    }
+    .house-box {
+      background: #FFFFFF;
+      border: 1px solid #E2DFD7;
+      padding: 24px 30px;
+    }
+    .house-desc {
+      font-size: 0.96rem;
+      color: #2C302D;
+      line-height: 1.9;
     }
 
     /* テーマカード */
@@ -497,7 +504,7 @@
     }
 
     @media (max-width: 760px) {
-      .hero, .house-grid, .grid-3 { grid-template-columns: 1fr; }
+      .hero, .house-top-row, .grid-3 { grid-template-columns: 1fr; }
       .hero-wrap { padding: 48px 20px; }
       .hero h1 { font-size: 1.95rem; }
       .inner { padding: 54px 20px; }
@@ -506,7 +513,8 @@
       .nav-links { gap: 12px; font-size: 0.78rem; }
       .plan-card { padding: 26px 20px; }
       .price-box { text-align: left; }
-      .mini-thumbs { grid-template-columns: repeat(2, 1fr); }
+      .house-photo img { height: 220px; }
+      .house-box { padding: 20px; }
     }
   </style>
 </head>
@@ -556,15 +564,10 @@
       <div class="sec-head">
         <h2>相談で見られる一条の家はこちら</h2>
       </div>
-      <div class="house-grid">
-        <div class="house-box">
-          <p class="house-desc">
-            4人家族で移住と家づくりを同時に行いました。正直・・・移住も家づくりも後悔してる部分があります。だからこそ、これから家づくりをされるみなさんの同じような後悔が少しでもなくせるようにお手伝いできたらと思っています。
-          </p>
-        </div>
-        <div class="house-media-col">
+      <div class="house-layout">
+        <div class="house-top-row">
           <div class="house-photo">
-            <!-- ↓ご自身の家の写真URLに差し替えてください -->
+            <!-- ↓ご自身の家のメイン写真URLに差し替えてください -->
             <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80" alt="相談で見られる一条の家の写真" />
             <div>i-cube・33坪・土地100坪・太陽光13kW・蓄電池7kWの住まい（写真差し替え可）</div>
           </div>
@@ -587,6 +590,11 @@
               <span>外構・庭</span>
             </div>
           </div>
+        </div>
+        <div class="house-box">
+          <p class="house-desc">
+            我が家の失敗を見て、それを参考にして、後悔のない家づくりをしてください
+          </p>
         </div>
       </div>
     </div>
