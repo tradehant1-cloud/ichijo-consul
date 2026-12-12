@@ -124,10 +124,10 @@
       background: #8C6D46;
       color: #FFFFFF;
       border: 1px solid #8C6D46;
-      padding: 15px 30px;
+      padding: 16px 32px;
       border-radius: 2px;
       font-weight: 500;
-      font-size: 0.88rem;
+      font-size: 0.92rem;
       letter-spacing: 0.08em;
       cursor: pointer;
       display: inline-block;
@@ -254,7 +254,6 @@
       margin-top: 8px;
     }
 
-    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 
     /* 我が家の紹介 */
@@ -332,89 +331,88 @@
       line-height: 1.65;
     }
 
-    /* プランカード */
+    /* ワンプランカード */
+    .single-plan-wrap {
+      max-width: 720px;
+      margin: 0 auto;
+    }
     .plan-card {
       background: #FFFFFF;
       border: 1px solid #DDD7CB;
-      padding: 32px 28px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
+      padding: 38px 36px;
+      box-shadow: 0 10px 30px rgba(24, 27, 25, 0.04);
     }
     .card-top {
       display: flex;
+      justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
       gap: 16px;
-      padding-bottom: 20px;
+      padding-bottom: 22px;
       border-bottom: 1px solid #ECE9E2;
-      margin-bottom: 20px;
+      margin-bottom: 24px;
     }
-    .avatar {
-      width: 62px;
-      height: 62px;
-      border-radius: 50%;
-      background: #EFECE6;
-      border: 1px solid #C9C2B4;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: "Cormorant Garamond", serif;
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      color: #2C302D;
-      flex-shrink: 0;
-      overflow: hidden;
-    }
-    .avatar.mama {
-      background: #F5EFE6;
-      border-color: #C4A984;
-      color: #7A5C38;
-    }
-    .avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
-
     .plan-title {
       font-family: "Shippori Mincho", serif;
-      font-size: 1.18rem;
+      font-size: 1.32rem;
       font-weight: 600;
       color: #181B19;
     }
     .plan-sub {
-      font-size: 0.78rem;
+      font-size: 0.82rem;
       color: #666B67;
-      margin-top: 2px;
+      margin-top: 4px;
     }
-    .price-row {
-      margin-bottom: 18px;
+    .price-box {
+      text-align: right;
     }
     .price-val {
       font-family: "Shippori Mincho", serif;
-      font-size: 1.35rem;
+      font-size: 1.65rem;
       font-weight: 700;
       color: #181B19;
+      display: block;
+      line-height: 1.2;
     }
     .price-note {
       display: inline-block;
-      margin-left: 8px;
+      margin-top: 6px;
       font-size: 0.78rem;
       color: #8C6D46;
       background: #F7F3EC;
       border: 1px solid #E0D3BF;
-      padding: 2px 10px;
+      padding: 3px 10px;
     }
 
-    ul.points { list-style: none; margin-bottom: 26px; font-size: 0.86rem; }
+    ul.points { list-style: none; margin-bottom: 24px; font-size: 0.9rem; }
     ul.points li {
-      padding-left: 18px;
+      padding-left: 20px;
       position: relative;
-      margin-bottom: 10px;
-      color: #363A37;
+      margin-bottom: 12px;
+      color: #2C302D;
+      line-height: 1.8;
     }
     ul.points li::before {
       content: "—";
       position: absolute;
       left: 0;
       color: #8C6D46;
+    }
+
+    .follow-box {
+      background: #F8F7F4;
+      border: 1px solid #E6E3DC;
+      padding: 16px 20px;
+      margin-bottom: 28px;
+      font-size: 0.84rem;
+      color: #454946;
+      line-height: 1.8;
+    }
+    .follow-box strong {
+      color: #181B19;
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.88rem;
     }
 
     /* FAQ */
@@ -471,13 +469,15 @@
     }
 
     @media (max-width: 760px) {
-      .hero, .house-grid, .grid-2, .grid-3 { grid-template-columns: 1fr; }
+      .hero, .house-grid, .grid-3 { grid-template-columns: 1fr; }
       .hero-wrap { padding: 48px 20px; }
       .hero h1 { font-size: 1.95rem; }
       .inner { padding: 54px 20px; }
       .nav { flex-wrap: wrap; }
       .brand { font-size: 1rem; }
       .nav-links { gap: 12px; font-size: 0.78rem; }
+      .plan-card { padding: 26px 20px; }
+      .price-box { text-align: left; }
     }
   </style>
 </head>
@@ -587,51 +587,31 @@
   <div class="sec-light" id="staff">
     <div class="inner">
       <div class="sec-head">
-        <span class="en-label">PLANS &amp; RESERVATION</span>
-        <h2>相談プラン（各30分・ZOOM）</h2>
-        <p class="lead">基本は平日昼間にママ枠をご案内しています。その場で答えられなかった点は確認後メールで返信します。</p>
+        <span class="en-label">PLAN &amp; RESERVATION</span>
+        <h2>相談プラン</h2>
       </div>
-      <div class="grid-2">
+      <div class="single-plan-wrap">
         <div class="plan-card">
-          <div>
-            <div class="card-top">
-              <div class="avatar mama">MAMA</div>
-              <div>
-                <div class="plan-title">ママ枠（平日昼間メイン）</div>
-                <div class="plan-sub">子育て世帯 / 家事動線・収納・住み心地</div>
-              </div>
+          <div class="card-top">
+            <div>
+              <div class="plan-title">30分 ZOOMお家見学・個別相談</div>
+              <div class="plan-sub">基本は平日昼間にママがご案内（土日・夜間は要相談）</div>
             </div>
-            <div class="price-row">
+            <div class="price-box">
               <span class="price-val">¥3,000</span>
               <span class="price-note">紹介制度利用で無料</span>
             </div>
-            <ul class="points">
-              <li>平日昼間中心で予約しやすいメインプラン</li>
-              <li>キッチン・洗面・収納のリアルな使い勝手と失敗点</li>
-            </ul>
           </div>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLScIUvhDPCzfS50LexNjvsVxQB7WO-EbwRJyGT16eWzPzTa_zg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn-bronze" style="width:100%;">予約する</a>
-        </div>
-
-        <div class="plan-card">
-          <div>
-            <div class="card-top">
-              <div class="avatar">PAPA</div>
-              <div>
-                <div class="plan-title">パパ枠（限定枠・要相談）</div>
-                <div class="plan-sub">家づくり主導 / 個人投資家 / 100坪外構DIY</div>
-              </div>
-            </div>
-            <div class="price-row">
-              <span class="price-val">¥5,000</span>
-              <span class="price-note">紹介制度利用で無料</span>
-            </div>
-            <ul class="points">
-              <li>オプション・照明・リンクプラス・外構DIYの実費公開</li>
-              <li>打ち合わせ記録・トラブル対策・お金の話（助言不可）</li>
-            </ul>
+          <ul class="points">
+            <li>家事動線・収納・住み心地など、ママ目線のリアルな使い勝手や後悔ポイント</li>
+            <li>電気代・オプション・照明・リンクプラス・外構DIYの実費や体験談の共有</li>
+            <li>個人投資家としての実体験やお金の話も対応可能（※投資助言・銘柄推奨は不可）</li>
+          </ul>
+          <div class="follow-box">
+            <strong>夫婦連携でしっかりフォローいたします</strong>
+            基本は平日昼間にママがご案内いたしますが、照明・外構DIY・トラブル対策・お金の話など専門的なご質問については、<strong>都合が合えばパパが途中から参加、または確認後にメールにて詳しくご説明</strong>いたします。土日・夜間やパパ同席をご希望の場合は、予約フォームの備考欄にてお気軽にお知らせください。
           </div>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLScIUvhDPCzfS50LexNjvsVxQB7WO-EbwRJyGT16eWzPzTa_zg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width:100%;">パパ枠を予約する（フォームその他欄へ）</a>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLScIUvhDPCzfS50LexNjvsVxQB7WO-EbwRJyGT16eWzPzTa_zg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn-bronze" style="width:100%;">予約フォームへ進む</a>
         </div>
       </div>
     </div>
