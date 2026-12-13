@@ -6,81 +6,96 @@
   <title>一条工務店 リアル公開相談室 | 30分ZOOMお家見学</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
-      background: #F8F7F4;
-      color: #242725;
-      line-height: 1.85;
-      letter-spacing: 0.03em;
+      background: #F9F8F5;
+      color: #222523;
+      line-height: 1.9;
+      letter-spacing: 0.04em;
       -webkit-font-smoothing: antialiased;
     }
     a { color: inherit; text-decoration: none; }
 
-    /* 見出し用明朝体 */
     .serif {
       font-family: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
     }
     .en-label {
       display: block;
       font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: 0.82rem;
+      font-size: 0.85rem;
       font-weight: 600;
-      letter-spacing: 0.22em;
+      letter-spacing: 0.24em;
       color: #8C6D46;
       text-transform: uppercase;
-      margin-bottom: 6px;
+      margin-bottom: 8px;
     }
 
     /* ヘッダー */
     header {
-      background: rgba(248, 247, 244, 0.94);
-      backdrop-filter: blur(8px);
-      color: #1D201E;
-      padding: 16px 24px;
+      background: rgba(249, 248, 245, 0.92);
+      backdrop-filter: blur(10px);
+      color: #1A1D1B;
+      padding: 18px 28px;
       position: sticky;
       top: 0;
       z-index: 20;
-      border-bottom: 1px solid #E2DFD7;
+      border-bottom: 1px solid #E5E1D8;
     }
     .nav {
-      max-width: 1020px;
+      max-width: 1040px;
       margin: 0 auto;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 16px;
+      gap: 20px;
     }
     .brand {
       font-family: "Shippori Mincho", serif;
       font-weight: 600;
-      font-size: 1.15rem;
-      color: #1A1D1B;
-      letter-spacing: 0.08em;
+      font-size: 1.12rem;
+      color: #181B19;
+      letter-spacing: 0.1em;
     }
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 24px;
-      font-size: 0.82rem;
+      gap: 26px;
+      font-size: 0.8rem;
       font-weight: 500;
-      color: #4A4E4B;
+      color: #4F5450;
+      letter-spacing: 0.06em;
     }
     .nav-links a.link-item {
+      position: relative;
+      padding-bottom: 2px;
       transition: color 0.25s;
     }
+    .nav-links a.link-item::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 1px;
+      background: #8C6D46;
+      transition: width 0.25s ease;
+    }
     .nav-links a.link-item:hover {
-      color: #8C6D46;
+      color: #181B19;
+    }
+    .nav-links a.link-item:hover::after {
+      width: 100%;
     }
     .insta-link {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      color: #4A4E4B;
-      font-size: 0.82rem;
+      color: #4F5450;
+      font-size: 0.8rem;
       transition: color 0.25s;
     }
     .insta-link:hover {
@@ -89,160 +104,162 @@
 
     /* ボタン類 */
     .btn-header {
-      background: #1E2421;
+      background: #1B201D;
       color: #FFFFFF;
-      padding: 9px 20px;
-      border-radius: 2px;
+      padding: 10px 22px;
+      border-radius: 1px;
       font-weight: 500;
-      font-size: 0.8rem;
-      letter-spacing: 0.08em;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
       white-space: nowrap;
       transition: background 0.25s;
     }
-    .btn-header:hover { background: #37403B; }
+    .btn-header:hover { background: #363E39; }
 
     .btn-primary {
-      background: #1E2421;
+      background: #1B201D;
       color: #FFFFFF;
-      border: 1px solid #1E2421;
-      padding: 15px 30px;
-      border-radius: 2px;
+      border: 1px solid #1B201D;
+      padding: 15px 32px;
+      border-radius: 1px;
       font-weight: 500;
-      font-size: 0.88rem;
-      letter-spacing: 0.08em;
+      font-size: 0.86rem;
+      letter-spacing: 0.1em;
       cursor: pointer;
       display: inline-block;
       text-align: center;
       transition: all 0.25s;
     }
     .btn-primary:hover {
-      background: #363F3A;
-      border-color: #363F3A;
+      background: #343C37;
+      border-color: #343C37;
     }
 
     .btn-bronze {
       background: #8C6D46;
       color: #FFFFFF;
       border: 1px solid #8C6D46;
-      padding: 16px 32px;
-      border-radius: 2px;
+      padding: 17px 34px;
+      border-radius: 1px;
       font-weight: 500;
-      font-size: 0.92rem;
-      letter-spacing: 0.08em;
+      font-size: 0.9rem;
+      letter-spacing: 0.1em;
       cursor: pointer;
       display: inline-block;
       text-align: center;
       transition: all 0.25s;
     }
     .btn-bronze:hover {
-      background: #755A38;
-      border-color: #755A38;
+      background: #775B38;
+      border-color: #775B38;
     }
 
     .btn-outline {
       background: transparent;
-      color: #1E2421;
-      border: 1px solid #B8B3A8;
-      padding: 14px 26px;
-      border-radius: 2px;
+      color: #1B201D;
+      border: 1px solid #C5C0B5;
+      padding: 15px 28px;
+      border-radius: 1px;
       font-weight: 500;
-      font-size: 0.86rem;
-      letter-spacing: 0.06em;
+      font-size: 0.84rem;
+      letter-spacing: 0.08em;
       display: inline-block;
       transition: all 0.25s;
     }
     .btn-outline:hover {
-      border-color: #1E2421;
+      border-color: #1B201D;
       background: #FFFFFF;
     }
 
     /* ファーストビュー */
     .hero-wrap {
-      background: #F2EFE9;
-      border-bottom: 1px solid #E2DFD7;
-      padding: 72px 24px;
+      background: #F3F0EA;
+      border-bottom: 1px solid #E5E1D8;
+      padding: 84px 28px;
     }
     .hero {
-      max-width: 1020px;
+      max-width: 1040px;
       margin: 0 auto;
       display: grid;
-      grid-template-columns: 1.08fr 0.92fr;
-      gap: 48px;
+      grid-template-columns: 1.06fr 0.94fr;
+      gap: 56px;
       align-items: center;
     }
     .hero h1 {
       font-family: "Shippori Mincho", serif;
-      font-size: 2.32rem;
+      font-size: 2.35rem;
       font-weight: 600;
-      line-height: 1.38;
-      margin-bottom: 18px;
-      color: #181B19;
-      letter-spacing: 0.04em;
+      line-height: 1.36;
+      margin-bottom: 22px;
+      color: #161917;
+      letter-spacing: 0.05em;
     }
     .hero-lead {
-      margin-bottom: 26px;
-      line-height: 1.85;
+      margin-bottom: 28px;
+      line-height: 1.9;
     }
     .hero-lead-sub {
       display: block;
-      color: #5A5F5B;
-      font-size: 0.84rem;
+      color: #5C625E;
+      font-size: 0.82rem;
       font-weight: 400;
-      margin-bottom: 10px;
-      line-height: 1.8;
+      margin-bottom: 14px;
+      line-height: 1.85;
     }
     .hero-lead-main {
       display: block;
-      color: #181B19;
+      color: #161917;
       font-size: 0.96rem;
       font-weight: 700;
       line-height: 1.75;
     }
 
     .free-banner {
-      background: #FFFFFF;
-      border: 1px solid #DDD7CB;
-      border-left: 3px solid #8C6D46;
-      padding: 14px 18px;
-      margin-bottom: 24px;
-      font-size: 0.84rem;
-      color: #454946;
+      background: #FAF9F6;
+      border: 1px solid #E2DDD2;
+      border-left: 2px solid #8C6D46;
+      padding: 15px 20px;
+      margin-bottom: 28px;
+      font-size: 0.82rem;
+      color: #4D524E;
     }
     .free-banner strong {
-      color: #1E2421;
+      color: #181B19;
       font-weight: 700;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       display: block;
-      margin-bottom: 2px;
+      margin-bottom: 3px;
+      letter-spacing: 0.04em;
     }
     .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
     .hero-note {
-      margin-top: 14px;
-      font-size: 0.76rem;
-      color: #6B706C;
+      margin-top: 16px;
+      font-size: 0.74rem;
+      color: #727773;
       letter-spacing: 0.04em;
     }
 
     .hero-photo {
       background: #FFFFFF;
-      padding: 12px;
-      border: 1px solid #E2DFD7;
-      box-shadow: 0 14px 34px rgba(24, 27, 25, 0.06);
+      padding: 14px;
+      border: 1px solid #E4DFD5;
     }
-    .hero-photo img { width: 100%; height: 290px; object-fit: cover; display: block; }
+    .hero-photo img { width: 100%; height: 300px; object-fit: cover; display: block; }
     .hero-photo div {
-      padding: 12px 4px 2px;
-      font-size: 0.78rem;
-      color: #5C615D;
-      letter-spacing: 0.04em;
+      padding: 14px 4px 2px;
+      font-size: 0.76rem;
+      color: #606561;
+      letter-spacing: 0.05em;
+      border-top: 1px solid #F0EDE6;
+      margin-top: 12px;
     }
 
     /* セクション共通 */
-    .sec-light { background: #F8F7F4; border-bottom: 1px solid #E6E3DC; }
-    .sec-stone { background: #F1EFEA; border-bottom: 1px solid #E2DFD7; }
+    .sec-light { background: #F9F8F5; border-bottom: 1px solid #E7E3DA; }
+    .sec-stone { background: #F2EFE9; border-bottom: 1px solid #E5E1D8; }
 
-    .inner { max-width: 1020px; margin: 0 auto; padding: 76px 24px; }
-    .sec-head { margin-bottom: 36px; }
+    .inner { max-width: 1040px; margin: 0 auto; padding: 88px 28px; }
+    .sec-head { margin-bottom: 42px; }
     .sec-head-flex {
       display: flex;
       justify-content: space-between;
@@ -251,23 +268,18 @@
       gap: 12px 24px;
     }
     .sec-sub-note {
-      font-size: 0.85rem;
-      color: #555A56;
+      font-size: 0.84rem;
+      color: #5C625E;
     }
     h2 {
       font-family: "Shippori Mincho", serif;
-      font-size: 1.65rem;
+      font-size: 1.62rem;
       font-weight: 600;
-      color: #181B19;
-      letter-spacing: 0.06em;
-    }
-    .lead {
-      color: #555A56;
-      font-size: 0.88rem;
-      margin-top: 8px;
+      color: #161917;
+      letter-spacing: 0.08em;
     }
 
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 
     /* 我が家の紹介：左上に大きな写真・右に小さい写真・下に説明文 */
     .house-layout {
@@ -277,40 +289,42 @@
     }
     .house-top-row {
       display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
+      grid-template-columns: 1.24fr 0.76fr;
       gap: 20px;
       align-items: stretch;
     }
     .house-photo {
       background: #FFFFFF;
-      padding: 12px;
-      border: 1px solid #E2DFD7;
-      box-shadow: 0 10px 28px rgba(24, 27, 25, 0.05);
+      padding: 14px;
+      border: 1px solid #E4DFD5;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
     }
     .house-photo img {
       width: 100%;
-      height: 290px;
+      height: 296px;
       object-fit: cover;
       display: block;
     }
     .house-photo div {
-      padding: 12px 4px 2px;
-      font-size: 0.78rem;
-      color: #5C615D;
+      padding: 13px 4px 2px;
+      margin-top: 12px;
+      border-top: 1px solid #F0EDE6;
+      font-size: 0.76rem;
+      color: #606561;
+      letter-spacing: 0.05em;
     }
     .mini-thumbs {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
+      gap: 14px;
       align-content: stretch;
     }
     .mini-thumb {
       background: #FFFFFF;
-      padding: 6px;
-      border: 1px solid #E2DFD7;
+      padding: 8px;
+      border: 1px solid #E4DFD5;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -324,67 +338,67 @@
     .mini-thumb span {
       display: block;
       font-size: 0.72rem;
-      color: #5C615D;
+      color: #606561;
       text-align: center;
-      margin-top: 5px;
-      line-height: 1.3;
+      margin-top: 7px;
+      letter-spacing: 0.04em;
     }
     .house-box {
       background: #FFFFFF;
-      border: 1px solid #E2DFD7;
-      padding: 24px 30px;
+      border: 1px solid #E4DFD5;
+      padding: 26px 32px;
     }
     .house-desc {
-      font-size: 0.96rem;
-      color: #2C302D;
-      line-height: 1.9;
+      font-size: 0.92rem;
+      color: #2A2E2B;
+      line-height: 1.95;
     }
 
     /* テーマカード（主婦キャラアイコン＋吹き出し風） */
     .menu-card {
       background: #FFFFFF;
-      border: 1px solid #E2DFD7;
-      padding: 18px 18px 16px;
+      border: 1px solid #E4DFD5;
+      padding: 20px 20px 18px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      transition: transform 0.25s, box-shadow 0.25s;
+      transition: border-color 0.25s, transform 0.25s;
     }
     .menu-card:hover {
+      border-color: #CBBBA2;
       transform: translateY(-2px);
-      box-shadow: 0 10px 24px rgba(24, 27, 25, 0.05);
     }
     .menu-top {
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
     .menu-num {
       font-family: "Cormorant Garamond", serif;
       font-size: 0.92rem;
       color: #8C6D46;
       font-weight: 600;
-      letter-spacing: 0.1em;
-      margin-bottom: 2px;
+      letter-spacing: 0.14em;
+      margin-bottom: 3px;
       display: block;
     }
     .menu-card h3 {
       font-family: "Shippori Mincho", serif;
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       font-weight: 600;
-      color: #181B19;
-      line-height: 1.4;
+      color: #161917;
+      line-height: 1.45;
     }
     .voice-row {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 11px;
       margin-top: auto;
     }
     .avatar-circle {
       width: 36px;
       height: 36px;
       border-radius: 50%;
-      background: #F4EFE6;
-      border: 1px solid #DFD4C3;
+      background: #F6F3EC;
+      border: 1px solid #E2D7C5;
       color: #8C6D46;
       display: flex;
       align-items: center;
@@ -393,13 +407,13 @@
     }
     .speech-bubble {
       position: relative;
-      background: #F8F7F4;
-      border: 1px solid #E4E0D7;
-      border-radius: 4px;
-      padding: 8px 11px;
-      font-size: 0.78rem;
-      color: #3B403D;
-      line-height: 1.5;
+      background: #F9F8F5;
+      border: 1px solid #E6E2D9;
+      border-radius: 2px;
+      padding: 8px 12px;
+      font-size: 0.76rem;
+      color: #3E4340;
+      line-height: 1.55;
       flex: 1;
     }
     .speech-bubble::before {
@@ -410,7 +424,7 @@
       transform: translateY(-50%);
       border-style: solid;
       border-width: 5px 6px 5px 0;
-      border-color: transparent #E4E0D7 transparent transparent;
+      border-color: transparent #E6E2D9 transparent transparent;
     }
     .speech-bubble::after {
       content: "";
@@ -420,40 +434,40 @@
       transform: translateY(-50%);
       border-style: solid;
       border-width: 4px 5px 4px 0;
-      border-color: transparent #F8F7F4 transparent transparent;
+      border-color: transparent #F9F8F5 transparent transparent;
     }
 
     /* ワンプランカード */
     .single-plan-wrap {
-      max-width: 720px;
+      max-width: 740px;
       margin: 0 auto;
     }
     .plan-card {
       background: #FFFFFF;
-      border: 1px solid #DDD7CB;
-      padding: 38px 36px;
-      box-shadow: 0 10px 30px rgba(24, 27, 25, 0.04);
+      border: 1px solid #E2DDD2;
+      padding: 44px 40px;
     }
     .card-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 16px;
-      padding-bottom: 22px;
-      border-bottom: 1px solid #ECE9E2;
-      margin-bottom: 24px;
+      gap: 18px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid #ECE8E0;
+      margin-bottom: 26px;
     }
     .plan-title {
       font-family: "Shippori Mincho", serif;
-      font-size: 1.32rem;
+      font-size: 1.3rem;
       font-weight: 600;
-      color: #181B19;
+      color: #161917;
+      letter-spacing: 0.05em;
     }
     .plan-sub {
-      font-size: 0.82rem;
-      color: #666B67;
-      margin-top: 4px;
+      font-size: 0.8rem;
+      color: #6B706C;
+      margin-top: 5px;
     }
     .price-box {
       text-align: right;
@@ -462,27 +476,28 @@
       font-family: "Shippori Mincho", serif;
       font-size: 1.65rem;
       font-weight: 700;
-      color: #181B19;
+      color: #161917;
       display: block;
       line-height: 1.2;
     }
     .price-note {
       display: inline-block;
       margin-top: 6px;
-      font-size: 0.78rem;
+      font-size: 0.74rem;
       color: #8C6D46;
-      background: #F7F3EC;
-      border: 1px solid #E0D3BF;
+      background: #FAF7F2;
+      border: 1px solid #E4D8C5;
       padding: 3px 10px;
+      letter-spacing: 0.05em;
     }
 
-    ul.points { list-style: none; margin-bottom: 24px; font-size: 0.9rem; }
+    ul.points { list-style: none; margin-bottom: 26px; font-size: 0.88rem; }
     ul.points li {
-      padding-left: 20px;
+      padding-left: 22px;
       position: relative;
-      margin-bottom: 12px;
-      color: #2C302D;
-      line-height: 1.8;
+      margin-bottom: 13px;
+      color: #2A2E2B;
+      line-height: 1.85;
     }
     ul.points li::before {
       content: "—";
@@ -492,92 +507,95 @@
     }
 
     .follow-box {
-      background: #F8F7F4;
-      border: 1px solid #E6E3DC;
-      padding: 16px 20px;
-      margin-bottom: 28px;
-      font-size: 0.84rem;
-      color: #454946;
-      line-height: 1.8;
+      background: #F9F8F5;
+      border: 1px solid #E7E3DA;
+      padding: 18px 22px;
+      margin-bottom: 30px;
+      font-size: 0.82rem;
+      color: #4D524E;
+      line-height: 1.85;
     }
     .follow-box strong {
-      color: #181B19;
+      color: #161917;
       display: block;
-      margin-bottom: 4px;
-      font-size: 0.88rem;
+      margin-bottom: 5px;
+      font-size: 0.86rem;
+      letter-spacing: 0.04em;
     }
     .follow-box .mask-line {
       display: block;
-      margin-top: 8px;
-      font-size: 0.78rem;
-      color: #6B706C;
+      margin-top: 9px;
+      font-size: 0.75rem;
+      color: #727773;
     }
 
     /* FAQ */
     details {
       background: #FFFFFF;
-      border: 1px solid #E2DFD7;
-      padding: 18px 22px;
+      border: 1px solid #E4DFD5;
+      padding: 20px 24px;
       margin-bottom: 12px;
     }
     summary {
-      font-weight: 600;
+      font-weight: 500;
       cursor: pointer;
-      font-size: 0.92rem;
-      color: #181B19;
+      font-size: 0.9rem;
+      color: #161917;
       list-style: none;
       display: flex;
       justify-content: space-between;
       align-items: center;
+      letter-spacing: 0.03em;
     }
     summary::-webkit-details-marker { display: none; }
     summary::after {
       content: "+";
       font-family: "Cormorant Garamond", serif;
-      font-size: 1.3rem;
+      font-size: 1.35rem;
       color: #8C6D46;
+      line-height: 1;
     }
     details[open] summary::after {
       content: "−";
     }
     details p {
-      margin-top: 14px;
-      font-size: 0.86rem;
-      color: #4D524E;
-      border-top: 1px solid #EFECE6;
-      padding-top: 14px;
-      line-height: 1.85;
+      margin-top: 15px;
+      font-size: 0.84rem;
+      color: #525753;
+      border-top: 1px solid #F0EDE6;
+      padding-top: 15px;
+      line-height: 1.9;
     }
 
     /* フッター */
     footer {
-      background: #1A1D1B;
-      color: #B4B8B5;
-      padding: 40px 24px;
-      font-size: 0.76rem;
+      background: #171A18;
+      color: #A8ADAA;
+      padding: 46px 28px;
+      font-size: 0.74rem;
     }
-    .foot-in { max-width: 1020px; margin: 0 auto; line-height: 1.9; }
+    .foot-in { max-width: 1040px; margin: 0 auto; line-height: 1.95; }
     .foot-brand {
       font-family: "Shippori Mincho", serif;
       color: #FFFFFF;
-      font-size: 0.98rem;
-      letter-spacing: 0.08em;
+      font-size: 0.96rem;
+      letter-spacing: 0.1em;
       display: block;
       margin-bottom: 8px;
     }
 
     @media (max-width: 760px) {
       .hero, .house-top-row, .grid-3 { grid-template-columns: 1fr; }
-      .hero-wrap { padding: 48px 20px; }
-      .hero h1 { font-size: 1.9rem; }
-      .inner { padding: 54px 20px; }
+      .hero-wrap { padding: 52px 22px; }
+      .hero h1 { font-size: 1.92rem; }
+      .inner { padding: 60px 22px; }
       .nav { flex-wrap: wrap; }
       .brand { font-size: 1rem; }
-      .nav-links { gap: 12px; font-size: 0.78rem; }
-      .plan-card { padding: 26px 20px; }
+      .nav-links { gap: 14px; font-size: 0.76rem; }
+      .plan-card { padding: 28px 22px; }
       .price-box { text-align: left; }
-      .house-photo img { height: 220px; }
-      .house-box { padding: 20px; }
+      .house-photo img { height: 224px; }
+      .house-box { padding: 22px; }
     }
   </style>
 </head>
@@ -591,7 +609,7 @@
         <a href="#staff" class="link-item">相談プラン</a>
         <a href="#faq" class="link-item">よくある質問</a>
         <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="insta-link">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
           Instagram
         </a>
         <a href="#staff" class="btn-header">予約する</a>
