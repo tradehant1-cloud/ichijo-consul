@@ -170,24 +170,14 @@
       gap: 48px;
       align-items: center;
     }
-    .tag {
-      display: inline-block;
-      color: #8C6D46;
-      border-bottom: 1px solid #8C6D46;
-      padding-bottom: 3px;
-      font-size: 0.78rem;
-      font-weight: 500;
-      letter-spacing: 0.14em;
-      margin-bottom: 20px;
-    }
     .hero h1 {
       font-family: "Shippori Mincho", serif;
-      font-size: 2.55rem;
+      font-size: 2.32rem;
       font-weight: 600;
       line-height: 1.38;
       margin-bottom: 18px;
       color: #181B19;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.04em;
     }
     .hero p {
       color: #4D524E;
@@ -327,38 +317,87 @@
       line-height: 1.9;
     }
 
-    /* テーマカード */
+    /* テーマカード（キャラアイコン＋吹き出し風） */
     .menu-card {
       background: #FFFFFF;
       border: 1px solid #E2DFD7;
-      padding: 20px 18px;
+      padding: 18px 18px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
       transition: transform 0.25s, box-shadow 0.25s;
     }
     .menu-card:hover {
       transform: translateY(-2px);
       box-shadow: 0 10px 24px rgba(24, 27, 25, 0.05);
     }
+    .menu-top {
+      margin-bottom: 12px;
+    }
     .menu-num {
       font-family: "Cormorant Garamond", serif;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       color: #8C6D46;
       font-weight: 600;
       letter-spacing: 0.1em;
-      margin-bottom: 3px;
+      margin-bottom: 2px;
       display: block;
     }
     .menu-card h3 {
       font-family: "Shippori Mincho", serif;
-      font-size: 1rem;
+      font-size: 0.98rem;
       font-weight: 600;
-      margin-bottom: 6px;
       color: #181B19;
-      line-height: 1.45;
+      line-height: 1.4;
     }
-    .menu-card p {
-      font-size: 0.8rem;
-      color: #555A56;
-      line-height: 1.65;
+    .voice-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: auto;
+    }
+    .avatar-circle {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #F4EFE6;
+      border: 1px solid #DFD4C3;
+      color: #8C6D46;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .speech-bubble {
+      position: relative;
+      background: #F8F7F4;
+      border: 1px solid #E4E0D7;
+      border-radius: 4px;
+      padding: 8px 11px;
+      font-size: 0.78rem;
+      color: #3B403D;
+      line-height: 1.5;
+      flex: 1;
+    }
+    .speech-bubble::before {
+      content: "";
+      position: absolute;
+      left: -6px;
+      top: 50%;
+      transform: translateY(-50%);
+      border-style: solid;
+      border-width: 5px 6px 5px 0;
+      border-color: transparent #E4E0D7 transparent transparent;
+    }
+    .speech-bubble::after {
+      content: "";
+      position: absolute;
+      left: -5px;
+      top: 50%;
+      transform: translateY(-50%);
+      border-style: solid;
+      border-width: 4px 5px 4px 0;
+      border-color: transparent #F8F7F4 transparent transparent;
     }
 
     /* ワンプランカード */
@@ -507,7 +546,7 @@
     @media (max-width: 760px) {
       .hero, .house-top-row, .grid-3 { grid-template-columns: 1fr; }
       .hero-wrap { padding: 48px 20px; }
-      .hero h1 { font-size: 1.95rem; }
+      .hero h1 { font-size: 1.9rem; }
       .inner { padding: 54px 20px; }
       .nav { flex-wrap: wrap; }
       .brand { font-size: 1rem; }
@@ -540,9 +579,8 @@
   <div class="hero-wrap">
     <div class="hero">
       <div>
-        <div class="tag">30 MIN ZOOM HOUSE TOUR</div>
         <h1>一条の家 全部見せます。</h1>
-        <p>画面越しに一条の家の見たい所をリクエスト<br>電気代などの費用もチェック</p>
+        <p>画面越しに一条の家の見たい所をリクエスト<br>電気代などの費用もチェック<br>30分・3,000円（紹介制度ご利用で無料）でZOOM相談を受け付けています。</p>
         <div class="free-banner">
           <strong>一条工務店の「紹介制度」ご利用で相談料無料（0円）</strong>
           ※展示場ご来場前の方が対象となります。
@@ -570,7 +608,7 @@
           <div class="house-photo">
             <!-- ↓ご自身の家のメイン写真URLに差し替えてください -->
             <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80" alt="相談で見られる一条の家の写真" />
-            <div>i-cube・33坪・土地100坪・太陽光13kW・蓄電池7kWの住まい（写真差し替え可）</div>
+            <div>i-cube・33坪・土地100坪・太陽光13kW・蓄電池7kWの住まい</div>
           </div>
           <div class="mini-thumbs">
             <!-- ↓小さな写真4枚（ご自身の写真URLに差し替えてください） -->
@@ -594,7 +632,7 @@
         </div>
         <div class="house-box">
           <p class="house-desc">
-            我が家の失敗を見て、それを参考にして、後悔のない家づくりをしてください
+            住んで実感した心地よさも、後悔している点も、ありのままにお伝えします。これからの家づくりの参考になれば幸いです。
           </p>
         </div>
       </div>
@@ -608,49 +646,120 @@
       </div>
       <div class="grid-3">
         <div class="card menu-card">
-          <span class="menu-num">01</span>
-          <h3>後悔ポイント＆本音相談</h3>
-          <p>失敗点・良かった点を実物を見せながら率直に共有。</p>
+          <div class="menu-top">
+            <span class="menu-num">01</span>
+            <h3>後悔ポイント＆本音相談</h3>
+          </div>
+          <div class="voice-row">
+            <div class="avatar-circle" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 20c0-3.8 3.1-7 7-7s7 3.2 7 7"/></svg>
+            </div>
+            <div class="speech-bubble">正直、一番後悔している場所はどこ？</div>
+          </div>
         </div>
+
         <div class="card menu-card">
-          <span class="menu-num">02</span>
-          <h3>費用総額・電気代・売電額</h3>
-          <p>総額の目安や光熱費・売電実績をそのまま公開。</p>
+          <div class="menu-top">
+            <span class="menu-num">02</span>
+            <h3>費用総額・電気代・売電額</h3>
+          </div>
+          <div class="voice-row">
+            <div class="avatar-circle" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 20c0-3.8 3.1-7 7-7s7 3.2 7 7"/></svg>
+            </div>
+            <div class="speech-bubble">総額や毎月の電気代・売電はリアルにいくら？</div>
+          </div>
         </div>
+
         <div class="card menu-card">
-          <span class="menu-num">03</span>
-          <h3>間取り・家事動線・収納</h3>
-          <p>33坪の空間使い方や家事動線・収納の使い勝手を案内。</p>
+          <div class="menu-top">
+            <span class="menu-num">03</span>
+            <h3>間取り・家事動線・収納</h3>
+          </div>
+          <div class="voice-row">
+            <div class="avatar-circle" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M6 20c0-3.5 2.7-6.5 6-6.5s6 3 6 6.5"/><path d="M8 7.5c0-2.5 8-2.5 8 0"/></svg>
+            </div>
+            <div class="speech-bubble">33坪の広さや家事動線、収納は足りてる？</div>
+          </div>
         </div>
+
         <div class="card menu-card">
-          <span class="menu-num">04</span>
-          <h3>全館空調・室温・快適性</h3>
-          <p>季節ごとの室温体感や空調・換気の住み心地を共有。</p>
+          <div class="menu-top">
+            <span class="menu-num">04</span>
+            <h3>全館空調・室温・快適性</h3>
+          </div>
+          <div class="voice-row">
+            <div class="avatar-circle" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 20c0-3.8 3.1-7 7-7s7 3.2 7 7"/></svg>
+            </div>
+            <div class="speech-bubble">冬や夏の室温の体感、乾燥や電気代はどう？</div>
+          </div>
         </div>
+
         <div class="card menu-card">
-          <span class="menu-num">05</span>
-          <h3>オプション選び（採用・見送り）</h3>
-          <p>採用してよかった設備・見送った理由や費用感を解説。</p>
+          <div class="menu-top">
+            <span class="menu-num">05</span>
+            <h3>オプション選び（採用・見送り）</h3>
+          </div>
+          <div class="voice-row">
+            <div class="avatar-circle" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M6 20c0-3.5 2.7-6.5 6-6.5s6 3 6 6.5"/><path d="M8 7.5c0-2.5 8-2.5 8 0"/></svg>
+            </div>
+            <div class="speech-bubble">付けて正解だった設備・いらなかったものは？</div>
+          </div>
         </div>
+
         <div class="card menu-card">
-          <span class="menu-num">06</span>
-          <h3>壁紙・クロス・照明・リンクプラス</h3>
-          <p>クロスの質感や照明、スマホ連携の使い勝手を実物確認。</p>
+          <div class="menu-top">
+            <span class="menu-num">06</span>
+            <h3>壁紙・クロス・照明・リンクプラス</h3>
+          </div>
+          <div class="voice-row">
+            <div class="avatar-circle" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 20c0-3.8 3.1-7 7-7s7 3.2 7 7"/></svg>
+            </div>
+            <div class="speech-bubble">標準クロスの質感やリンクプラスの使い勝手は？</div>
+          </div>
         </div>
+
         <div class="card menu-card">
-          <span class="menu-num">07</span>
-          <h3>外構・植栽・人工芝など</h3>
-          <p>100坪の庭・人工芝を映し、費用やDIYの工夫を共有。</p>
+          <div class="menu-top">
+            <span class="menu-num">07</span>
+            <h3>外構・植栽・人工芝など</h3>
+          </div>
+          <div class="voice-row">
+            <div class="avatar-circle" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 20c0-3.8 3.1-7 7-7s7 3.2 7 7"/></svg>
+            </div>
+            <div class="speech-bubble">100坪の庭や人工芝DIY、いくらかかった？</div>
+          </div>
         </div>
+
         <div class="card menu-card">
-          <span class="menu-num">08</span>
-          <h3>打合せ・トラブル対策</h3>
-          <p>記録の残し方や不具合・交渉の進め方を実体験で共有。</p>
+          <div class="menu-top">
+            <span class="menu-num">08</span>
+            <h3>打合せ・トラブル対策</h3>
+          </div>
+          <div class="voice-row">
+            <div class="avatar-circle" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M6 20c0-3.5 2.7-6.5 6-6.5s6 3 6 6.5"/><path d="M8 7.5c0-2.5 8-2.5 8 0"/></svg>
+            </div>
+            <div class="speech-bubble">打合せの記録方法や不具合時の対処法を知りたい</div>
+          </div>
         </div>
+
         <div class="card menu-card">
-          <span class="menu-num">09</span>
-          <h3>移住の後悔・本音</h3>
-          <p>移住と家づくりを同時進行したリアルな本音をお話し。</p>
+          <div class="menu-top">
+            <span class="menu-num">09</span>
+            <h3>移住の後悔・本音</h3>
+          </div>
+          <div class="voice-row">
+            <div class="avatar-circle" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 20c0-3.8 3.1-7 7-7s7 3.2 7 7"/></svg>
+            </div>
+            <div class="speech-bubble">移住と家づくりを同時に進めて大変だったことは？</div>
+          </div>
         </div>
       </div>
     </div>
