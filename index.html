@@ -179,12 +179,24 @@
       color: #181B19;
       letter-spacing: 0.04em;
     }
-    .hero p {
-      color: #4D524E;
-      font-size: 0.94rem;
-      font-weight: 400;
+    .hero-lead {
       margin-bottom: 26px;
-      line-height: 1.9;
+      line-height: 1.85;
+    }
+    .hero-lead-sub {
+      display: block;
+      color: #5A5F5B;
+      font-size: 0.84rem;
+      font-weight: 400;
+      margin-bottom: 10px;
+      line-height: 1.8;
+    }
+    .hero-lead-main {
+      display: block;
+      color: #181B19;
+      font-size: 0.96rem;
+      font-weight: 700;
+      line-height: 1.75;
     }
 
     .free-banner {
@@ -591,7 +603,10 @@
     <div class="hero">
       <div>
         <h1>一条の家 全部見せます</h1>
-        <p>メーカーや営業への忖度なし。<br>画面越しに一条の家の見たい所をリクエスト。費用総額、電気代などもチェック。<br>30分・3,000円（紹介制度ご利用で無料）でZOOM相談</p>
+        <div class="hero-lead">
+          <span class="hero-lead-sub">メーカーや営業への忖度なし。<br>画面越しに一条の家の見たい所をリクエスト。費用総額、電気代などもチェック。</span>
+          <span class="hero-lead-main">30分・3,000円（紹介制度ご利用で無料）でZOOM相談</span>
+        </div>
         <div class="free-banner">
           <strong>一条工務店の「紹介制度」ご利用で相談料無料（0円）</strong>
           ※展示場ご来場前の方が対象となります。
