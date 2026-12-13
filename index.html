@@ -231,6 +231,17 @@
 
     .inner { max-width: 1020px; margin: 0 auto; padding: 76px 24px; }
     .sec-head { margin-bottom: 36px; }
+    .sec-head-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+    }
+    .sec-sub-note {
+      font-size: 0.85rem;
+      color: #555A56;
+    }
     h2 {
       font-family: "Shippori Mincho", serif;
       font-size: 1.65rem;
@@ -317,7 +328,7 @@
       line-height: 1.9;
     }
 
-    /* テーマカード（キャラアイコン＋吹き出し風） */
+    /* テーマカード（主婦キャラアイコン＋吹き出し風） */
     .menu-card {
       background: #FFFFFF;
       border: 1px solid #E2DFD7;
@@ -357,8 +368,8 @@
       margin-top: auto;
     }
     .avatar-circle {
-      width: 34px;
-      height: 34px;
+      width: 36px;
+      height: 36px;
       border-radius: 50%;
       background: #F4EFE6;
       border: 1px solid #DFD4C3;
@@ -641,10 +652,12 @@
 
   <div class="sec-stone" id="menu">
     <div class="inner">
-      <div class="sec-head">
+      <div class="sec-head sec-head-flex">
         <h2>相談例</h2>
+        <p class="sec-sub-note">掲載のテーマ以外にも、気になる点があれば何でもご相談ください。</p>
       </div>
       <div class="grid-3">
+        <!-- 01 主婦ボブヘア -->
         <div class="card menu-card">
           <div class="menu-top">
             <span class="menu-num">01</span>
@@ -652,12 +665,13 @@
           </div>
           <div class="voice-row">
             <div class="avatar-circle" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 20c0-3.8 3.1-7 7-7s7 3.2 7 7"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 13.5C7 11.5 7 9.5 7.5 7.5C8.2 5 10.2 4 12 4s3.8 1 4.5 3.5c.5 2 .5 4 0 6"/><circle cx="12" cy="9.2" r="3.2"/><path d="M6.2 20c.5-3 2.8-5 5.8-5s5.3 2 5.8 5"/></svg>
             </div>
             <div class="speech-bubble">正直、一番後悔している場所はどこ？</div>
           </div>
         </div>
 
+        <!-- 02 主婦まとめ髪 -->
         <div class="card menu-card">
           <div class="menu-top">
             <span class="menu-num">02</span>
@@ -665,12 +679,13 @@
           </div>
           <div class="voice-row">
             <div class="avatar-circle" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 20c0-3.8 3.1-7 7-7s7 3.2 7 7"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="3.6" r="1.6"/><circle cx="12" cy="9.2" r="3.3"/><path d="M8.7 8.8c1-.8 2.2-1.1 3.3-1.1s2.3.3 3.3 1.1"/><path d="M6.2 20c.5-3 2.8-5 5.8-5s5.3 2 5.8 5"/></svg>
             </div>
             <div class="speech-bubble">総額や毎月の電気代・売電はリアルにいくら？</div>
           </div>
         </div>
 
+        <!-- 03 主婦ボブヘア -->
         <div class="card menu-card">
           <div class="menu-top">
             <span class="menu-num">03</span>
@@ -678,12 +693,13 @@
           </div>
           <div class="voice-row">
             <div class="avatar-circle" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M6 20c0-3.5 2.7-6.5 6-6.5s6 3 6 6.5"/><path d="M8 7.5c0-2.5 8-2.5 8 0"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 13.5C7 11.5 7 9.5 7.5 7.5C8.2 5 10.2 4 12 4s3.8 1 4.5 3.5c.5 2 .5 4 0 6"/><circle cx="12" cy="9.2" r="3.2"/><path d="M6.2 20c.5-3 2.8-5 5.8-5s5.3 2 5.8 5"/></svg>
             </div>
             <div class="speech-bubble">33坪の広さや家事動線、収納は足りてる？</div>
           </div>
         </div>
 
+        <!-- 04 主婦まとめ髪 -->
         <div class="card menu-card">
           <div class="menu-top">
             <span class="menu-num">04</span>
@@ -691,12 +707,13 @@
           </div>
           <div class="voice-row">
             <div class="avatar-circle" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 20c0-3.8 3.1-7 7-7s7 3.2 7 7"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="3.6" r="1.6"/><circle cx="12" cy="9.2" r="3.3"/><path d="M8.7 8.8c1-.8 2.2-1.1 3.3-1.1s2.3.3 3.3 1.1"/><path d="M6.2 20c.5-3 2.8-5 5.8-5s5.3 2 5.8 5"/></svg>
             </div>
             <div class="speech-bubble">冬や夏の室温の体感、乾燥や電気代はどう？</div>
           </div>
         </div>
 
+        <!-- 05 主婦ボブヘア -->
         <div class="card menu-card">
           <div class="menu-top">
             <span class="menu-num">05</span>
@@ -704,12 +721,13 @@
           </div>
           <div class="voice-row">
             <div class="avatar-circle" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M6 20c0-3.5 2.7-6.5 6-6.5s6 3 6 6.5"/><path d="M8 7.5c0-2.5 8-2.5 8 0"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 13.5C7 11.5 7 9.5 7.5 7.5C8.2 5 10.2 4 12 4s3.8 1 4.5 3.5c.5 2 .5 4 0 6"/><circle cx="12" cy="9.2" r="3.2"/><path d="M6.2 20c.5-3 2.8-5 5.8-5s5.3 2 5.8 5"/></svg>
             </div>
             <div class="speech-bubble">付けて正解だった設備・いらなかったものは？</div>
           </div>
         </div>
 
+        <!-- 06 主婦まとめ髪 -->
         <div class="card menu-card">
           <div class="menu-top">
             <span class="menu-num">06</span>
@@ -717,12 +735,13 @@
           </div>
           <div class="voice-row">
             <div class="avatar-circle" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 20c0-3.8 3.1-7 7-7s7 3.2 7 7"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="3.6" r="1.6"/><circle cx="12" cy="9.2" r="3.3"/><path d="M8.7 8.8c1-.8 2.2-1.1 3.3-1.1s2.3.3 3.3 1.1"/><path d="M6.2 20c.5-3 2.8-5 5.8-5s5.3 2 5.8 5"/></svg>
             </div>
             <div class="speech-bubble">標準クロスの質感やリンクプラスの使い勝手は？</div>
           </div>
         </div>
 
+        <!-- 07 主婦ボブヘア -->
         <div class="card menu-card">
           <div class="menu-top">
             <span class="menu-num">07</span>
@@ -730,12 +749,13 @@
           </div>
           <div class="voice-row">
             <div class="avatar-circle" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 20c0-3.8 3.1-7 7-7s7 3.2 7 7"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 13.5C7 11.5 7 9.5 7.5 7.5C8.2 5 10.2 4 12 4s3.8 1 4.5 3.5c.5 2 .5 4 0 6"/><circle cx="12" cy="9.2" r="3.2"/><path d="M6.2 20c.5-3 2.8-5 5.8-5s5.3 2 5.8 5"/></svg>
             </div>
             <div class="speech-bubble">100坪の庭や人工芝DIY、いくらかかった？</div>
           </div>
         </div>
 
+        <!-- 08 主婦まとめ髪 -->
         <div class="card menu-card">
           <div class="menu-top">
             <span class="menu-num">08</span>
@@ -743,12 +763,13 @@
           </div>
           <div class="voice-row">
             <div class="avatar-circle" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M6 20c0-3.5 2.7-6.5 6-6.5s6 3 6 6.5"/><path d="M8 7.5c0-2.5 8-2.5 8 0"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="3.6" r="1.6"/><circle cx="12" cy="9.2" r="3.3"/><path d="M8.7 8.8c1-.8 2.2-1.1 3.3-1.1s2.3.3 3.3 1.1"/><path d="M6.2 20c.5-3 2.8-5 5.8-5s5.3 2 5.8 5"/></svg>
             </div>
             <div class="speech-bubble">打合せの記録方法や不具合時の対処法を知りたい</div>
           </div>
         </div>
 
+        <!-- 09 主婦ボブヘア -->
         <div class="card menu-card">
           <div class="menu-top">
             <span class="menu-num">09</span>
@@ -756,7 +777,7 @@
           </div>
           <div class="voice-row">
             <div class="avatar-circle" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 20c0-3.8 3.1-7 7-7s7 3.2 7 7"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 13.5C7 11.5 7 9.5 7.5 7.5C8.2 5 10.2 4 12 4s3.8 1 4.5 3.5c.5 2 .5 4 0 6"/><circle cx="12" cy="9.2" r="3.2"/><path d="M6.2 20c.5-3 2.8-5 5.8-5s5.3 2 5.8 5"/></svg>
             </div>
             <div class="speech-bubble">移住と家づくりを同時に進めて大変だったことは？</div>
           </div>
