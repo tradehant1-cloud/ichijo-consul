@@ -83,6 +83,26 @@
     .insta-link:hover {
       color: #8C6D46;
     }
+    .plan-insta-wrap {
+      margin-top: 16px;
+      text-align: center;
+    }
+    .plan-insta-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.8rem;
+      color: #525753;
+      padding: 8px 14px;
+      border: 1px solid #DFD9CD;
+      border-radius: 2px;
+      background: #FAF9F6;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .plan-insta-link:hover {
+      border-color: #8C6D46;
+      color: #8C6D46;
+    }
     .btn-header {
       background: #1A1D1B;
       color: #FFFFFF;
@@ -729,6 +749,11 @@
       max-width: 1080px;
       margin: 0 auto;
       line-height: 1.95;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 20px;
     }
     .foot-brand {
       font-family: "Shippori Mincho", serif;
@@ -737,6 +762,12 @@
       letter-spacing: 0.12em;
       display: block;
       margin-bottom: 8px;
+    }
+    .foot-insta {
+      color: #D2D6D3;
+    }
+    .foot-insta:hover {
+      color: #FFFFFF;
     }
 
     @media (max-width: 820px) {
@@ -779,8 +810,8 @@
         <a href="#staff" class="link-item">相談プラン</a>
         <a href="#faq" class="link-item">よくある質問</a>
         <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="insta-link">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-          Instagram
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          <span>Instagram</span>
         </a>
         <a href="#staff" class="btn-header">予約する</a>
       </div>
@@ -1035,6 +1066,12 @@
             <span class="mask-line">※マスク着用でご案内します。録画・録音・スクショはご遠慮ください。</span>
           </div>
           <a href="https://docs.google.com/forms/d/e/1FAIpQLScIUvhDPCzfS50LexNjvsVxQB7WO-EbwRJyGT16eWzPzTa_zg/viewform" target="_blank" rel="noopener noreferrer" class="btn-bronze" style="width:100%;">予約フォームへ進む</a>
+          <div class="plan-insta-wrap">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="plan-insta-link">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              <span>Instagram</span>
+            </a>
+          </div>
         </div>
       </div>
     </div>
@@ -1058,9 +1095,15 @@
 
   <footer>
     <div class="foot-in">
-      <span class="foot-brand">一条工務店 リアル公開相談室</span>
-      個人オーナーによる情報共有・相談サービスです。メーカー公式ではありません。<br>
-      ※トラブル相談は個人の経験共有であり、法的代理・法律事務は行いません。
+      <div>
+        <span class="foot-brand">一条工務店 リアル公開相談室</span>
+        個人オーナーによる情報共有・相談サービスです。メーカー公式ではありません。<br>
+        ※トラブル相談は個人の経験共有であり、法的代理・法律事務は行いません。
+      </div>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="insta-link foot-insta">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        <span>Instagram</span>
+      </a>
     </div>
   </footer>
 
