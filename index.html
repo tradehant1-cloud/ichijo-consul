@@ -95,26 +95,34 @@
     }
     .btn-header:hover { background: #8C6D46; }
 
-    /* ファーストビュー */
+    /* ファーストビュー（タイトル → 画像 → うたい文句 → 説明文） */
     .hero-wrap {
       background: #EFECE6;
       border-bottom: 1px solid #E2DDD3;
-      padding: 58px 32px 72px;
+      padding: 56px 32px 72px;
     }
-    .hero {
-      max-width: 1080px;
+    .hero-stack {
+      max-width: 820px;
       margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1.12fr 0.88fr;
-      gap: 48px;
-      align-items: start;
+    }
+    .hero-head {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    .hero-head h1 {
+      font-family: "Shippori Mincho", serif;
+      font-size: 2.55rem;
+      font-weight: 600;
+      line-height: 1.32;
+      color: #151716;
+      letter-spacing: 0.08em;
     }
     .hero-media {
-      position: relative;
+      margin-bottom: 28px;
     }
     .hero-media img {
       width: 100%;
-      height: 360px;
+      height: 410px;
       object-fit: cover;
       display: block;
       border-radius: 2px;
@@ -129,70 +137,63 @@
       gap: 12px;
     }
     .hero-killer-callout {
-      margin-top: 16px;
       background: #FAF6EF;
       border: 1px solid #DFD1BC;
       border-left: 3px solid #8C6D46;
       border-radius: 2px;
-      padding: 14px 18px;
-      font-size: 0.78rem;
+      padding: 18px 24px;
+      margin-bottom: 28px;
+      font-size: 0.85rem;
       color: #262A28;
-      line-height: 1.75;
+      line-height: 1.85;
     }
     .hero-killer-callout strong {
       display: block;
       font-family: "Shippori Mincho", serif;
-      font-size: 0.9rem;
+      font-size: 0.98rem;
       color: #8C6D46;
-      margin-bottom: 4px;
+      margin-bottom: 6px;
     }
-    .hero-content {
-      padding: 4px 0;
-    }
-    .hero h1 {
-      font-family: "Shippori Mincho", serif;
-      font-size: 2.35rem;
-      font-weight: 600;
-      line-height: 1.35;
-      margin-bottom: 20px;
-      color: #151716;
-      letter-spacing: 0.05em;
+    .hero-desc-area {
+      background: #FAF9F6;
+      border: 1px solid #E2DDD3;
+      border-radius: 2px;
+      padding: 28px 32px;
     }
     .hero-lead {
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
     .hero-lead-sub {
       display: block;
-      color: #5E6460;
-      font-size: 0.8rem;
+      color: #4D524E;
+      font-size: 0.86rem;
       font-weight: 400;
-      line-height: 1.85;
+      line-height: 1.9;
       margin-bottom: 14px;
     }
     .hero-lead-main {
       display: block;
       color: #151716;
-      font-size: 0.98rem;
+      font-size: 1.04rem;
       font-weight: 700;
       line-height: 1.75;
       padding-left: 14px;
       border-left: 2px solid #8C6D46;
     }
-
     .free-banner {
-      background: #FAF9F6;
+      background: #F4F1EA;
       border: 1px solid #DFD9CD;
       border-radius: 2px;
-      padding: 12px 16px;
-      margin-bottom: 26px;
-      font-size: 0.72rem;
-      line-height: 1.65;
+      padding: 13px 18px;
+      margin-bottom: 24px;
+      font-size: 0.75rem;
+      line-height: 1.7;
       color: #4D524E;
     }
     .free-banner strong {
       color: #151716;
       font-weight: 700;
-      font-size: 0.8rem;
+      font-size: 0.84rem;
       display: block;
       margin-bottom: 2px;
     }
@@ -205,7 +206,7 @@
       background: #1A1D1B;
       color: #FFFFFF;
       border: 1px solid #1A1D1B;
-      padding: 15px 30px;
+      padding: 15px 34px;
       border-radius: 2px;
       font-size: 0.84rem;
       letter-spacing: 0.1em;
@@ -219,10 +220,10 @@
       border-color: #8C6D46;
     }
     .btn-outline {
-      background: #FAF9F6;
+      background: #FFFFFF;
       color: #1A1D1B;
       border: 1px solid #CFC9BC;
-      padding: 15px 24px;
+      padding: 15px 26px;
       border-radius: 2px;
       font-size: 0.82rem;
       letter-spacing: 0.08em;
@@ -721,10 +722,11 @@
     }
 
     @media (max-width: 820px) {
-      .hero, .house-grid, .profile-box, .grid-3, .grid-3-compact { grid-template-columns: 1fr; }
-      .hero-wrap { padding: 40px 22px 52px; }
-      .hero-media img { height: 260px; }
-      .hero h1 { font-size: 1.95rem; }
+      .house-grid, .profile-box, .grid-3, .grid-3-compact { grid-template-columns: 1fr; }
+      .hero-wrap { padding: 38px 20px 52px; }
+      .hero-head h1 { font-size: 2.0rem; }
+      .hero-media img { height: 250px; }
+      .hero-desc-area { padding: 22px 20px; }
       .inner { padding: 64px 22px; }
       .nav { flex-wrap: wrap; padding-inline: 0; }
       header { padding: 16px 20px; }
@@ -754,23 +756,32 @@
   </header>
 
   <div class="hero-wrap">
-    <div class="hero">
+    <div class="hero-stack">
+      <!-- 1. タイトル -->
+      <div class="hero-head">
+        <span class="en-label">PRIVATE HOUSE TOUR</span>
+        <h1>一条の家 全部見せます</h1>
+      </div>
+
+      <!-- 2. 画像 -->
       <div class="hero-media">
         <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1000&q=80" alt="リビングのイメージ" />
         <div class="hero-caption">
-          <span>PRIVATE HOUSE TOUR</span>
+          <span>i-cube ／ 33坪 ／ 土地100坪</span>
           <span>忖度なしの後悔ポイント・費用データを公開</span>
-        </div>
-        <div class="hero-killer-callout">
-          <strong>【ZOOM相談限定】SNSでは書けない「家づくりの盲点」をお伝えします</strong>
-          カタログにも載らず、営業やSNSでもほとんど触れられないけれど、住み心地を大きく左右する「ほぼ誰も気にしていない重要なポイント」があります。これから間取りや設備を決める方には、相談時に直接お伝えいたします。
         </div>
       </div>
 
-      <div class="hero-content">
-        <h1>一条の家 全部見せます</h1>
+      <!-- 3. うたい文句 -->
+      <div class="hero-killer-callout">
+        <strong>【ZOOM相談限定】SNSでは書けない「家づくりの盲点」をお伝えします</strong>
+        カタログにも載らず、営業やSNSでもほとんど触れられないけれど、住み心地を大きく左右する「ほぼ誰も気にしていない重要なポイント」があります。これから間取りや設備を決める方には、相談時に直接お伝えいたします。
+      </div>
+
+      <!-- 4. 説明文 -->
+      <div class="hero-desc-area">
         <div class="hero-lead">
-          <span class="hero-lead-sub">メーカーや営業への忖度なし。<br>画面越しに一条の家の見たい所をリクエスト。<br>費用総額、電気代などもチェック。</span>
+          <span class="hero-lead-sub">メーカーや営業への忖度なし。画面越しに一条の家の見たい所をリクエスト。費用総額、電気代などもチェック。</span>
           <span class="hero-lead-main">30分・3,000円でZOOM相談</span>
         </div>
         <div class="free-banner">
