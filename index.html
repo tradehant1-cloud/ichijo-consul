@@ -354,54 +354,46 @@
       line-height: 1.8;
     }
 
-    /* 自己紹介・きっかけブロック */
+    /* 自己紹介＋きっかけ統合ブロック（左：画像／右：文章2つ） */
     .profile-box {
       margin-top: 22px;
       background: #FAF9F6;
       border: 1px solid #E3DED3;
       border-radius: 2px;
-      padding: 20px 24px;
+      padding: 22px 24px;
       display: grid;
-      grid-template-columns: 180px 1fr;
-      gap: 20px;
+      grid-template-columns: 200px 1fr;
+      gap: 24px;
       align-items: center;
     }
     .profile-photo {
       width: 100%;
-      height: 120px;
+      height: 156px;
       object-fit: cover;
       border-radius: 2px;
       display: block;
       border: 1px solid #E3DED3;
     }
-    .profile-body {
+    .profile-content {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .profile-item {
       font-size: 0.84rem;
       color: #3A3F3C;
       line-height: 1.85;
     }
-    .profile-body strong {
+    .profile-item + .profile-item {
+      padding-top: 14px;
+      border-top: 1px solid #E6E1D6;
+    }
+    .profile-item strong {
       display: block;
       font-family: "Shippori Mincho", serif;
       font-size: 0.96rem;
       color: #151716;
-      margin-bottom: 6px;
-    }
-    .origin-box {
-      margin-top: 14px;
-      background: #FAF9F6;
-      border: 1px solid #E3DED3;
-      border-radius: 2px;
-      padding: 18px 24px;
-      font-size: 0.84rem;
-      color: #3A3F3C;
-      line-height: 1.85;
-    }
-    .origin-box strong {
-      display: block;
-      font-family: "Shippori Mincho", serif;
-      font-size: 0.96rem;
-      color: #151716;
-      margin-bottom: 6px;
+      margin-bottom: 4px;
     }
 
     /* 相談例（メイン01〜03） */
@@ -764,6 +756,7 @@
       .hero-killer-callout { order: 4; margin-top: 0; }
 
       .house-grid, .profile-box, .grid-3, .grid-3-compact { grid-template-columns: 1fr; }
+      .profile-photo { height: 180px; }
       .hero-wrap { padding: 38px 22px 52px; }
       .hero-title-box h1 { font-size: 1.95rem; margin-bottom: 16px; }
       .inner { padding: 64px 22px; }
@@ -883,15 +876,16 @@
       <div class="profile-box">
         <!-- ↓夫婦や家族の雰囲気写真URLに差し替えてください -->
         <img src="https://images.unsplash.com/photo-1511895466327-4a761c5f93e3?auto=format&fit=crop&w=600&q=80" alt="案内する夫婦・家族のイメージ" class="profile-photo" />
-        <div class="profile-body">
-          <strong>案内する夫婦について（子ども二人：7歳・5歳）</strong>
-          平日昼間はママが案内し、外構DIY・お金・盲点などの専門的な話は都合が合えばパパも途中参加。忖度なしで本音をお伝えします。
+        <div class="profile-content">
+          <div class="profile-item">
+            <strong>案内する夫婦について（子ども二人：7歳・5歳）</strong>
+            平日昼間はママが案内し、外構DIY・お金・盲点などの専門的な話は都合が合えばパパも途中参加。忖度なしで本音をお伝えします。
+          </div>
+          <div class="profile-item">
+            <strong>この相談室を始めたきっかけ</strong>
+            SNSや展示場だけでは分からないリアルな声や後悔ポイントを事前に知りたかったのがきっかけです。納得して選ぶ材料になればと思い始めました。
+          </div>
         </div>
-      </div>
-
-      <div class="origin-box">
-        <strong>この相談室を始めたきっかけ</strong>
-        SNSや展示場だけでは分からないリアルな声や後悔ポイントを事前に知りたかったのがきっかけです。納得して選ぶ材料になればと思い始めました。
       </div>
     </div>
   </div>
