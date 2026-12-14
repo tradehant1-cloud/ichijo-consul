@@ -95,36 +95,40 @@
     }
     .btn-header:hover { background: #8C6D46; }
 
-    /* ファーストビュー（左右2カラム） */
+    /* ファーストビュー（左右2カラム・高さバランス調整） */
     .hero-wrap {
       background: #EFECE6;
       border-bottom: 1px solid #E2DDD3;
-      padding: 58px 32px 72px;
+      padding: 54px 32px 66px;
     }
     .hero {
       max-width: 1080px;
       margin: 0 auto;
       display: grid;
-      grid-template-columns: 1.12fr 0.88fr;
+      grid-template-columns: 1.08fr 0.92fr;
       gap: 48px;
-      align-items: start;
+      align-items: stretch;
     }
     .hero-left {
       display: flex;
       flex-direction: column;
     }
     .hero-media {
-      position: relative;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
     }
     .hero-media img {
       width: 100%;
-      height: 360px;
+      flex: 1;
+      min-height: 360px;
+      max-height: 460px;
       object-fit: cover;
       display: block;
       border-radius: 2px;
     }
     .hero-caption {
-      margin-top: 10px;
+      margin-top: 12px;
       font-size: 0.74rem;
       color: #676C68;
       letter-spacing: 0.06em;
@@ -132,55 +136,37 @@
       justify-content: space-between;
       gap: 12px;
     }
-    .hero-killer-callout {
-      margin-top: 16px;
-      background: #FAF6EF;
-      border: 1px solid #DFD1BC;
-      border-left: 3px solid #8C6D46;
-      border-radius: 2px;
-      padding: 15px 18px;
-      font-size: 0.78rem;
-      color: #262A28;
-      line-height: 1.78;
-    }
-    .hero-killer-callout strong {
-      display: block;
-      font-family: "Shippori Mincho", serif;
-      font-size: 0.9rem;
-      color: #8C6D46;
-      margin-bottom: 4px;
-    }
     .hero-right {
       display: flex;
       flex-direction: column;
-      padding: 4px 0;
+      justify-content: space-between;
     }
     .hero-title-box h1 {
       font-family: "Shippori Mincho", serif;
       font-size: 2.35rem;
       font-weight: 600;
-      line-height: 1.35;
-      margin-bottom: 20px;
+      line-height: 1.32;
+      margin-bottom: 18px;
       color: #151716;
       letter-spacing: 0.05em;
     }
     .hero-lead {
-      margin-bottom: 24px;
+      margin-bottom: 20px;
     }
     .hero-lead-sub {
       display: block;
       color: #5E6460;
       font-size: 0.8rem;
       font-weight: 400;
-      line-height: 1.85;
-      margin-bottom: 14px;
+      line-height: 1.82;
+      margin-bottom: 12px;
     }
     .hero-lead-main {
       display: block;
       color: #151716;
       font-size: 0.98rem;
       font-weight: 700;
-      line-height: 1.75;
+      line-height: 1.7;
       padding-left: 14px;
       border-left: 2px solid #8C6D46;
     }
@@ -189,8 +175,8 @@
       background: #FAF9F6;
       border: 1px solid #DFD9CD;
       border-radius: 2px;
-      padding: 12px 16px;
-      margin-bottom: 26px;
+      padding: 11px 16px;
+      margin-bottom: 20px;
       font-size: 0.72rem;
       line-height: 1.65;
       color: #4D524E;
@@ -211,7 +197,7 @@
       background: #1A1D1B;
       color: #FFFFFF;
       border: 1px solid #1A1D1B;
-      padding: 15px 30px;
+      padding: 14px 28px;
       border-radius: 2px;
       font-size: 0.84rem;
       letter-spacing: 0.1em;
@@ -228,7 +214,7 @@
       background: #FAF9F6;
       color: #1A1D1B;
       border: 1px solid #CFC9BC;
-      padding: 15px 24px;
+      padding: 14px 22px;
       border-radius: 2px;
       font-size: 0.82rem;
       letter-spacing: 0.08em;
@@ -239,9 +225,27 @@
       border-color: #1A1D1B;
     }
     .hero-note {
-      margin-top: 14px;
-      font-size: 0.73rem;
+      margin-top: 10px;
+      font-size: 0.72rem;
       color: #727773;
+    }
+    .hero-killer-callout {
+      margin-top: 16px;
+      background: #FAF6EF;
+      border: 1px solid #DFD1BC;
+      border-left: 3px solid #8C6D46;
+      border-radius: 2px;
+      padding: 13px 16px;
+      font-size: 0.76rem;
+      color: #262A28;
+      line-height: 1.72;
+    }
+    .hero-killer-callout strong {
+      display: block;
+      font-family: "Shippori Mincho", serif;
+      font-size: 0.88rem;
+      color: #8C6D46;
+      margin-bottom: 3px;
     }
 
     /* セクション共通 */
@@ -730,20 +734,21 @@
       .hero {
         grid-template-columns: 1fr;
         gap: 0;
+        align-items: start;
       }
       .hero-left, .hero-right {
         display: contents;
       }
-      /* スマホ時は タイトル → 画像 → うたい文句 → 説明文 の順に並べる */
+      /* スマホ時は タイトル → 画像 → 説明文 → うたい文句 の順に並べる */
       .hero-title-box { order: 1; }
-      .hero-media { order: 2; margin-bottom: 16px; }
-      .hero-killer-callout { order: 3; margin-top: 0; margin-bottom: 22px; }
-      .hero-desc-box { order: 4; }
+      .hero-media { order: 2; margin-bottom: 18px; }
+      .hero-media img { flex: none; height: 250px; min-height: 0; }
+      .hero-desc-box { order: 3; margin-bottom: 18px; }
+      .hero-killer-callout { order: 4; margin-top: 0; }
 
       .house-grid, .profile-box, .grid-3, .grid-3-compact { grid-template-columns: 1fr; }
       .hero-wrap { padding: 38px 22px 52px; }
-      .hero-media img { height: 260px; }
-      .hero-title-box h1 { font-size: 1.95rem; margin-bottom: 18px; }
+      .hero-title-box h1 { font-size: 1.95rem; margin-bottom: 16px; }
       .inner { padding: 64px 22px; }
       .nav { flex-wrap: wrap; padding-inline: 0; }
       header { padding: 16px 20px; }
@@ -774,7 +779,7 @@
 
   <div class="hero-wrap">
     <div class="hero">
-      <!-- 左カラム：画像 ＋ うたい文句 -->
+      <!-- 左カラム：画像 ＋ キャプション（右カラムの高さに合わせて伸びる） -->
       <div class="hero-left">
         <div class="hero-media">
           <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1000&q=80" alt="リビングのイメージ" />
@@ -783,20 +788,14 @@
             <span>忖度なしの後悔ポイント・費用データを公開</span>
           </div>
         </div>
-
-        <div class="hero-killer-callout">
-          <strong>【ZOOM相談限定】SNSでは書けない「家づくりの盲点」をお伝えします</strong>
-          カタログにも載らず、営業やSNSでもほとんど触れられないけれど、住み心地を大きく左右する「ほぼ誰も気にしていない重要なポイント」があります。これから間取りや設備を決める方には、相談時に直接お伝えいたします。
-        </div>
       </div>
 
-      <!-- 右カラム：タイトル ＋ 説明文 -->
+      <!-- 右カラム：タイトル ＋ 説明文 ＋ 右下にうたい文句 -->
       <div class="hero-right">
-        <div class="hero-title-box">
-          <h1>一条の家 全部見せます</h1>
-        </div>
-
         <div class="hero-desc-box">
+          <div class="hero-title-box">
+            <h1>一条の家 全部見せます</h1>
+          </div>
           <div class="hero-lead">
             <span class="hero-lead-sub">メーカーや営業への忖度なし。<br>画面越しに一条の家の見たい所をリクエスト。<br>費用総額、電気代などもチェック。</span>
             <span class="hero-lead-main">30分・3,000円でZOOM相談</span>
@@ -810,6 +809,11 @@
             <a href="#menu" class="btn-outline">相談例を見る</a>
           </div>
           <div class="hero-note">※プライバシー保護のため、当日はマスク着用にてご案内いたします。</div>
+        </div>
+
+        <div class="hero-killer-callout">
+          <strong>【ZOOM相談限定】SNSでは書けない「家づくりの盲点」をお伝えします</strong>
+          カタログにも載らず、営業やSNSでもほとんど触れられないけれど、住み心地を大きく左右する「ほぼ誰も気にしていない重要なポイント」があります。これから間取りや設備を決める方には、相談時に直接お伝えいたします。
         </div>
       </div>
     </div>
