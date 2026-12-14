@@ -76,12 +76,13 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      color: #525753;
+      color: #3A3F3C;
       font-size: 0.8rem;
-      transition: color 0.2s;
+      font-weight: 500;
+      transition: opacity 0.2s;
     }
     .insta-link:hover {
-      color: #8C6D46;
+      opacity: 0.78;
     }
     .plan-insta-wrap {
       margin-top: 16px;
@@ -92,16 +93,17 @@
       align-items: center;
       gap: 7px;
       font-size: 0.8rem;
-      color: #525753;
-      padding: 8px 14px;
+      font-weight: 500;
+      color: #3A3F3C;
+      padding: 8px 16px;
       border: 1px solid #DFD9CD;
       border-radius: 2px;
       background: #FAF9F6;
-      transition: border-color 0.2s, color 0.2s;
+      transition: border-color 0.2s, opacity 0.2s;
     }
     .plan-insta-link:hover {
-      border-color: #8C6D46;
-      color: #8C6D46;
+      border-color: #DD2A7B;
+      opacity: 0.88;
     }
     .btn-header {
       background: #1A1D1B;
@@ -764,10 +766,10 @@
       margin-bottom: 8px;
     }
     .foot-insta {
-      color: #D2D6D3;
+      color: #FFFFFF;
     }
     .foot-insta:hover {
-      color: #FFFFFF;
+      opacity: 0.78;
     }
 
     @media (max-width: 820px) {
@@ -810,7 +812,19 @@
         <a href="#staff" class="link-item">相談プラン</a>
         <a href="#faq" class="link-item">よくある質問</a>
         <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="insta-link">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <defs>
+              <linearGradient id="igGradHeader" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#F58529" />
+                <stop offset="40%" stop-color="#DD2A7B" />
+                <stop offset="75%" stop-color="#8134AF" />
+                <stop offset="100%" stop-color="#515BD4" />
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="url(#igGradHeader)"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" stroke="url(#igGradHeader)"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="url(#igGradHeader)"></line>
+          </svg>
           <span>Instagram</span>
         </a>
         <a href="#staff" class="btn-header">予約する</a>
@@ -1068,7 +1082,19 @@
           <a href="https://docs.google.com/forms/d/e/1FAIpQLScIUvhDPCzfS50LexNjvsVxQB7WO-EbwRJyGT16eWzPzTa_zg/viewform" target="_blank" rel="noopener noreferrer" class="btn-bronze" style="width:100%;">予約フォームへ進む</a>
           <div class="plan-insta-wrap">
             <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="plan-insta-link">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <defs>
+                  <linearGradient id="igGradPlan" x1="0%" y1="100%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#F58529" />
+                    <stop offset="40%" stop-color="#DD2A7B" />
+                    <stop offset="75%" stop-color="#8134AF" />
+                    <stop offset="100%" stop-color="#515BD4" />
+                  </linearGradient>
+                </defs>
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="url(#igGradPlan)"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" stroke="url(#igGradPlan)"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="url(#igGradPlan)"></line>
+              </svg>
               <span>Instagram</span>
             </a>
           </div>
@@ -1101,7 +1127,19 @@
         ※トラブル相談は個人の経験共有であり、法的代理・法律事務は行いません。
       </div>
       <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="insta-link foot-insta">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <defs>
+            <linearGradient id="igGradFooter" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#F58529" />
+              <stop offset="40%" stop-color="#DD2A7B" />
+              <stop offset="75%" stop-color="#8134AF" />
+              <stop offset="100%" stop-color="#515BD4" />
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="url(#igGradFooter)"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" stroke="url(#igGradFooter)"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="url(#igGradFooter)"></line>
+        </svg>
         <span>Instagram</span>
       </a>
     </div>
